@@ -1,5 +1,136 @@
 # Changelog
 
+## 0.23.0 beta (2026-11-29)
+
+**0.23 in short.** Touge gets a focused 90s JDM touge refresh — a calm contoured backdrop, 2.5D route silhouettes showing elevation alongside the road, a Chassis MFD instrument frame with mechanical detent sliders, an upgraded HUD overlay with a 300 px COMPACT mode, redesigned live Chassis charts, a sticky corner minimap in Analyse, and paddock micro-details across Tune and Share.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.22, with one addition:**
+
+```text
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  one notebook file per car
+    Runs\<route>\Deleted\  runs you deleted, kept for 30 days so you can restore them
+```
+
+**New**
+- **Restore from a backup:** Settings › Data and backups › Restore from a backup lists the copies Touge keeps of your setups, run times and app data (the previous save and one copy per day), each with its date, size and how many setups or runs it holds. **Restore** first keeps the current file as a copy, so nothing is lost, then loads the backup.
+- **Run trash:** **Delete** on a row of Latest runs works for every run, also analysed ones. **Undo** brings it back for 9 seconds, and after that **Trash · N** keeps it for 30 days with **Restore**, which puts back its time, telemetry and analysis. A deleted run leaves the leaderboard, Analyse and the car notebook, and its number is never given to a new run.
+- **◐ Not saved to file yet:** a quiet mark next to the Setup button shows while a change is waiting to be written to the Data folder, or when the last save failed. Click it to open Settings › Data and backups.
+- **First run card on Drive:** until your first run reaches the finish, Time › Drive opens with one card: **1 Choose your car**, **2 Start the game timer**, **3 Drive**. Each step ticks itself off when it is done (car chosen, timer running, run in progress), its button uses the same action as elsewhere in Touge, and the card goes away after your first finished run. It replaces the first-run list in the readiness column.
+- **Limiter warning on every route:** in Adjust › Gearing, **Limiter on route** now also checks routes without game measurements. There the target band comes from your own runs with this car on the route (their top speed × 1.04–1.06, ◐), and a line under the cell names the source: game data ●, your runs ◐ or model ◐. Runs you drive during the session reach the band within a minute.
+- **Preload feel window:** under the diff in Gearing and in My view's diff card, Touge shows the preload range that suits the car's driven-axle load ("Preload feel window 0–132 Nm ◐"), and the preload slider shades the part above it. Preload is a feel setting: no lap-time claim, and a value you set yourself is kept.
+- **Lift-off warning:** on rear-drive cars, when preload plus lock on deceleration is low for the car, the diff shows "Rear may get nervous on lift ◐" with the lift-off lock against its target. Raise lock on deceleration first, then preload inside the window (game physics run outside the game, not game-tested).
+- **Glance:** a small second window for beside the game or on a second screen. **Open Glance** in the Drive session row, **G** on the Time tab or Settings › Timing. It shows the clock and gap, your splits, the open test's progress (Before 2 · After 3), the next step and the latest verdict; without an open test, your latest run and what changed from the run before. It opens where you left it, does not take the focus from the game, and **Keep on top** (off by default, remembered) holds it over a borderless or windowed game. When Touge has not read your newest run yet, Glance says so instead of showing an old step.
+- **Time › Notebook:** the car notebook has its own tab in Time. Every judged setup change is listed newest first with what changed, the verdict per corner class (● full, ◐ estimate or direction), the lap difference and your Feel note, which you can write or edit right there. Filter by route, setting, verdict and feel notes; a change you made and later undid on the same route shows as an A → B → A pair. **Open in Notebook** in Analyse and on Symptom's notebook line takes you there.
+- **Restore from the notebook:** **Restore** on either side of a change puts that setup back without ever overwriting a saved setup. If the setup you used then still has the same values, Touge opens it; otherwise it saves a new setup named "setup name · run N", with **Undo**. Runs do not store tyre size, so a restore keeps your current tyres and says so.
+- **2.5D route silhouettes (Build, Drive & Share Card):** routes with 3D geometry now render as an oriented 2.5D silhouette showing both the road shape and relative elevation from sage to cream, with loop routes automatically drawn top-down (`0°`). Drive places your live car (sodium), ghost (teal), and split labels directly on the silhouette.
+- **Redesigned Chassis charts & MFD frame (02 Tune › Chassis):**
+  - **Character card** displays all six handling measures in two clean groups (`◐`).
+  - **Body Roll** and **Alignment Jig** update live as you drag springs, ARBs, spring length, camber, or toe, framed inside a unified MFD bezel with `LIVE` / `HOLD` readout and mechanical detent graduations on Tune sliders.
+- **Sticky corner minimap (03 Time › Analyse):** scrolling through corner-by-corner time loss keeps a compact route minimap pinned in view (`Follow` / `Full` and `↑ Map`) with the active corner highlighted.
+- **Upgraded HUD overlay & 300 px COMPACT mode:** adds status lights, a short startup self-test, a zero-centred delta bar, a route progress ribbon, and a `COMPACT` toggle (in the HUD and Settings › Timing) that remembers both compact state and window position.
+- **Share Card route badge & trust stamp:** exported setup cards now include the route's 2.5D silhouette, elevation span, `車走道` footer strip, cassette tag, record sticker, and an honest timing stamp (`TIMED IN GAME` only for game-timer runs; `◐ MANUAL TIME` or `◐ MODEL SPEC` otherwise).
+- **Paddock micro-details:**
+  - **Overview `SET` stamp & progress bridge:** check off rows as you type them into CarX Street.
+  - **Corner CAD stamp (`◐`):** compact corner arc with turn angle from route geometry and three-phase braking / turn-in / exit timing in Analyse.
+  - **Cassette-spine setup shelf & `REV` badge:** quick visual switching between saved setups (with spine stripes remaining visible in the table on narrow windows).
+  - **Shift-light cue (`◐`):** brief cream shift flash at model shift points during Gearing acceleration playback.
+
+**Changed**
+- **Readiness check** also says when Touge cannot save to its Data folder (for example inside Program Files or on a full drive) and when a data file could not be read and was kept as a `.broken` copy, with a link to the restore list.
+- **Newer files are protected for setups and run times too:** `tunes.json` and `run-times.json` now carry a format version, and a file written by a newer Project Touge is never overwritten by an older one. Run times also get a daily backup copy in `Data\Tunes\History`.
+- **No leftover game physics processes:** if Touge crashes or is ended from Task Manager while the game physics bench or Optimizer is running, Windows now ends its helper processes too, so nothing keeps the CPU busy or blocks the next update.
+- **Safer updates:** the release version is now part of the signed update file, and Update now checks it against the release before installing.
+- **Tune has three modes:** Symptom · Adjust · Overview. **My view** is now a view inside Adjust: switch between **All** and **My view** at the right end of the folder row, and Touge remembers it. Old links and the start page Tune › My view open Adjust with My view.
+- **Touge night backdrop & tactile buttons:** static six-curve sage contour backdrop masked cleanly behind content; primary actions use an 8° cut matching `峠`, and saving a setup triggers a single 180 ms headlight brightness flash (disabled when Windows reduces motion).
+- **HUD colour rules:** the timer overlay now matches the main app — `ARMED` and `NEW RECORD` in sodium orange, warnings prefixed with `⚠` in cream, move/unlock mode in sage, and no yellow (reserved strictly for unsaved setup changes).
+- **Consistent secondary series colour:** rear axle curves in Chassis and ghost traces in Drive/Analyse share the same teal (`#61bdb2`) across the app.
+
+**Fixed**
+- **Reset in Chassis HOLD:** Reset now stays available while Chassis MFD is in `HOLD`.
+
+## 0.22.0 beta (2026-11-28)
+
+**0.22 in short.** The race engineer now calibrates its noise limits from your own runs, so a clear verdict can become a full ● verdict, and it only counts runs whose car Touge confirmed from the gear ratios. The test card shows how far you are from a verdict and draws it as a chart, Apply walks you to the right game page, and the leaderboard shows every car. ◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.21:**
+
+```text
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  one notebook file per car (rebuilt once after updating)
+```
+
+**New**
+- **Race engineer: noise limits from your own runs:** Did the change help? now calibrates its corner-class noise limits for each car and route from your own timed runs, together with the spread of the runs in the comparison itself. The test card shows **Route calibration 3/8 repeat runs from other setups (2 setups needed)** ◐ until the car has enough history on the route from setups other than the two being compared (at least 2 setups with 2 or more runs each, 8 runs beyond the first of each setup, and one setup with 4 runs), then ●. From then on, a clear verdict is a full ● verdict and can steer the next suggestion through the car notebook. Only runs whose car Touge confirmed from the gear ratios count, and a comparison with a run that could not be confirmed (no engine rpm recorded) stays ◐. Until then verdicts stay ◐ estimates, and their limits are never tighter than in 0.21. Why › Your run says where the limits came from. The first analysis after updating reads each analysed run once more to store its corner windows.
+- **Leaderboard for every car:** the route leaderboard on Drive and Analyse now shows all your times on the route with every car by default, fastest first, with the car in its own column. A switch between **All cars** and the open car appears when the route has runs with more than one car, and Touge remembers your choice.
+- **Progress to a verdict:** the test card and the Next bar show how far an open test is from a time verdict ("To a verdict: before 2/2, after 1/3 runs"), and say when removing driver errors left a corner class short of runs.
+- **Typing aid after Apply:** applying a single symptom or race engineer change highlights that row in Overview and names its game page and section ("Game page 3/4 · SUSPENSION · REAR SUSPENSION ARMS"). The Next bar first says what to type into the game, then "Drive 3 runs to test it". The highlight clears itself once a run shows the new value.
+- **Time verdict as a chart:** the test card shows the corner-class verdict as a compact bar chart: the bar is the difference, the shaded band is that class's noise, and a clear difference is filled. Every row also says the result in words.
+- **Feel shortcuts:** the car notebook's Feel field has quick picks (calmer, more nervous, understeers, oversteers, no difference).
+- **Optimizer winner confirmed (game physics):** the fastest significant candidate is run again on fresh repeats next to the base setup, and the row says whether it held up ("confirmed" or "no difference after confirmation"). This adds about 12 % to an Optimizer run.
+
+**Changed**
+- **My view:** the Character card fills the column on wide windows instead of shrinking, and splits into meters and the phase chart side by side when there is room.
+- **Spring length** sits directly under **Springs** in Adjust › Chassis and in My view's slider picker, and a slider you pin lands next to its neighbours instead of at the end.
+- **Hidden suggestions stay visible:** a symptom change the car notebook would hide (tried twice with no effect) now shows folded as "Hidden: tried 2×, no effect · show anyway" instead of disappearing.
+- **Readiness lines** come from the text catalog, so they appear in Finnish when Touge is in Finnish.
+
+## 0.21.0 beta (2026-11-28)
+
+**0.21 in short.** The race engineer now judges a change corner class by corner class, explains multi-value changes and keeps a notebook for each car. The Symptom page asks one question and gives one answer, the Time tab is reworked, and a full code, calculation and UX review before this release fixed what it found. ◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.20.1:**
+
+```text
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  new: one notebook file per car
+    Runs\<route>\History\  new: daily copies of your run history
+```
+
+**New**
+- **Race engineer: time per corner class (◐):** "Did the change help?" no longer waits for a whole lap to be 0.5 s faster. It compares your runs before and after a change in hairpins, medium corners, fast corners and straights separately, against how much the same setup varies between runs. A class that is clearly faster with the symptom unchanged reads **Faster, symptom stayed**, and a class that is clearly slower turns a helped change into a **Trade-off**. Corners lost to a driver error are left out, but never so many that the verdict rests on one run, and a consistency line tells you when the dropped runs all come from one side. With fewer than 2 + 3 runs you get the direction only.
+- **Noise limits measured honestly (◐):** a check of how much the same setup varies between runs showed the first limits were far too tight, so they were raised and now scale with the number of corners of each class on the route. Until the limits are confirmed with your own runs (planned for 0.22), every verdict is marked ◐, "Faster" reads as an estimate, and verdicts do not steer suggestions.
+- **Race engineer: packages (◐):** when you change more than one value at once, a Package block shows the measured class differences for the whole package, how the package changed the car's behaviour, and which values most likely did the work. Values the model cannot tell apart are named as such instead of being split by guesswork.
+- **Car notebook:** every setup switch on a car is remembered with its corner-class verdict, and you can add a short **Feel** note ("rear calmer on lift"). A suggestion for a knob you already tried shows what happened last time,; clear ● results will steer the next suggestion once verdicts are confirmed with your own runs (planned for 0.22). Notes are kept when the notebook is rebuilt. The notebook lives in `Data\Tunes\Notebook\`.
+- **Time tab:** Practice charts, a Leaderboard with all your times, Run details and a car card, with Drive split into tabs.
+- **Gearing Effect card:** shows the route time against the previous calculation and warns when the top gear would sit on the route's limiter (on routes without a game measurement the warning is marked ◐).
+- **Calculation can be cancelled:** cancelling a long calculation now stops it in Touge itself, not only on the page, and a calculation waiting behind another says **Waiting for the previous calculation…** instead of looking stuck.
+
+**Changed**
+- **Symptom page:** one question, one answer. An open test or the most expensive symptom (**Start here**) comes first, with one suggested change and one **Apply**; every reason sits behind one closed **Why** panel. In Adjust and My view the chosen symptom stays as one compact row (symptom · change · Apply · Open Symptom) instead of the whole answer.
+- **Diff symptoms** suggest the diff change first.
+- **Preload (ADR 0034, ◐):** the old cap of 3 % of engine torque is gone. The base setup keeps preload within a limit that scales with the weight on the driven axle, and symptom suggestions move preload in steps of that size, only in the direction the symptom allows (steady-throttle understeer lowers it, a nervous rear while pumping the throttle raises it, bumps never raise it, and a rear stepping out on lift raises coast lock first). Touge makes no lap-time claim for preload, and a preload you set yourself is never changed or clipped.
+- **Game physics Optimizer:** a difference under 0.3 s (or two standard errors, whichever is larger) is shown as **no difference**, after a study of how often two test drivers agreed. Candidates that stop early read **no improvement** instead of "slower".
+- **Layout and readability:** clearer Drive, Analyse and Routes pages, text no smaller than 12 px, Finnish decimals and dates used consistently, game names for every setting, and a Drive page that puts the first steps before the map on narrower windows.
+- **User guide** updated for the new race engineer, packages and the car notebook.
+
+**Fixed**
+- **Route model gear choice (◐):** in a corner the model now always uses the best gear for the corner speed, instead of a gear left over from before braking. A tiny change in slope or corner radius could make the model time jump by up to 70 ms; slope jumps are now below 4 ms. Route times move by up to about ±0.7 s on long routes (Sunset Speedway up to +1.0 s) and agree slightly better with the game's physics (RMS 0.91 → 0.90 %).
+- **Route model on slopes (◐):** the slope force no longer uses the rotating-mass-inflated mass, so uphill sections are a little slower (Lighthouse Run about +0.4 s).
+- **Your run history is safer:** run history, run files and analyses are written with a flush to disk, a previous copy and daily copies are kept, a damaged file is kept aside and read from the copy, and a new run never reuses an old run's number. Settings and app data that fail to read are also kept aside instead of being overwritten.
+- **Newer files are protected:** if a file was written by a newer Touge, this version refuses to overwrite it and tells you to update.
+- Deleting your last run or a setup now sticks, also when you close Touge right after.
+- A long calculation no longer gets cancelled because it waited in line behind another one.
+- First start no longer shows a TOYOTA AE86 as your car on Drive.
+- Analyse counts only runs that have telemetry when it says how many runs it will analyse.
+- The car notebook's Feel field shows a clear error and keeps your text if saving fails.
+- Package and notebook rows no longer show internal names, and the same setting has one name everywhere.
+- Two internal requests could show a crash window; every request is now caught and logged.
+
 ## 0.20.1 beta (2026-11-27)
 
 **0.16 → 0.20.1 in short.** 0.18 and 0.20.0 were never published on their own, so 0.20.1 carries them all:

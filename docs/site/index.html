@@ -49,14 +49,16 @@
 </section>
 <section class="files" id="new">
   <h2>New in 0.23</h2>
-  <p class="sub">Highlights in 0.23 beta (plus 0.21–0.22). The whole list is in the <a href="https://github.com/aaturaty/project-touge/blob/main/CHANGELOG.md">changelog</a>.</p>
+  <p class="sub">Highlights in 0.23 beta, with the race engineer work from 0.21 and 0.22. The whole list is in the <a href="https://github.com/aaturaty/project-touge/blob/main/CHANGELOG.md">changelog</a>.</p>
   <div class="rules">
-    <div class="rule"><b>90s JDM theme &amp; 2.5D S1 routes</b><span>Static sage topo backdrop, 8° primary actions, and 2.5D route silhouettes showing elevation in Build, Drive and Share cards. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
-    <div class="rule"><b>Chassis MFD &amp; live charts ◐</b><span>Unified MFD bezel with LIVE / HOLD, mechanical detent sliders, two-group Character card, live Body Roll and draggable Alignment Jig. <a href="guide/index.html#en-52-adjust">Guide 5.2</a></span></div>
-    <div class="rule"><b>Upgraded HUD &amp; 300 px COMPACT</b><span>Status lights, startup self-test, centre-zero gap bar, route strip with splits, consistent sodium/sage colours and a 300 px COMPACT mode. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
-    <div class="rule"><b>Sticky minimap &amp; Corner CAD ◐</b><span>Analyse keeps a pinned minimap (Follow / Full) while you scroll and draws a three-phase corner CAD trace with turn angle. <a href="guide/index.html#en-62-analyse">Guide 6.2</a></span></div>
-    <div class="rule"><b>Share Card &amp; paddock tools</b><span>Exported setup cards carry the S1 route plate and honest timing stamp (TIMED IN GAME vs ◐ MODEL SPEC); Overview adds SET stamps and a cassette setup shelf. <a href="sharing/index.html">Sharing</a></span></div>
-    <div class="rule"><b>Race engineer &amp; all-car board</b><span>Corner noise limits calibrate from your own timed runs, Apply walks you to the exact game page, and the leaderboard shows every car. <a href="guide/index.html#en-51-symptom">Guide 5.1</a></span></div>
+    <div class="rule"><b>90s JDM theme &amp; 2.5D routes</b><span>A calm contoured night backdrop, 8° primary actions and 2.5D route silhouettes that show elevation in Build, Drive and Share cards. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
+    <div class="rule"><b>Glance</b><span>A small second window beside the game: clock, gap, splits, the open test's progress and the next step. It never takes focus from the game, and Keep on top is one click. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
+    <div class="rule"><b>Time › Notebook</b><span>Every judged setup change for the car, newest first, with the verdict per corner class and your Feel note. Restore puts an old setup back without overwriting a saved one. <a href="guide/index.html#en-6-time-drive-time-and-analyse">Guide 6</a></span></div>
+    <div class="rule"><b>Run trash &amp; backups</b><span>Deleted runs wait 30 days in Trash with Restore, and Settings › Data and backups restores your setups, run times or app data from a dated copy. <a href="guide/index.html#en-9-your-data">Guide 9</a></span></div>
+    <div class="rule"><b>Chassis MFD &amp; live charts ◐</b><span>One MFD frame with LIVE / HOLD and detent sliders, a two-group Character card, and live Body Roll and Alignment Jig while you drag. <a href="guide/index.html#en-52-adjust">Guide 5.2</a></span></div>
+    <div class="rule"><b>HUD, minimap &amp; corner CAD ◐</b><span>The timer HUD gains status lights, a centre-zero gap bar and a 300 px COMPACT mode; Analyse keeps a pinned minimap and draws each corner's three phases with its turn angle. <a href="guide/index.html#en-63-analyse">Guide 6.3</a></span></div>
+    <div class="rule"><b>Share Card &amp; paddock tools</b><span>Setup cards carry the route plate and an honest timing stamp (TIMED IN GAME or ◐ MODEL SPEC); Overview adds SET stamps and a cassette setup shelf. <a href="sharing/index.html">Sharing</a></span></div>
+    <div class="rule"><b>Race engineer (0.21–0.22) ◐</b><span>Verdicts per corner class, noise limits calibrated from your own runs, a car notebook, and Apply that names the exact game page. The leaderboard shows every car. <a href="guide/index.html#en-51-symptom">Guide 5.1</a></span></div>
   </div>
 </section>
 <section class="files" id="files">
@@ -70,10 +72,12 @@
 └─ <b>Data\</b>                 <i>everything Touge keeps for itself</i>
    ├─ settings.json      <i>window, timer and reader settings</i>
    ├─ <b>Tunes\</b>             <i>your setups, presets, notes and calibrations</i>
-   │  └─ History\        <i>automatic backup, one copy per day for 14 days</i>
+   │  ├─ History\        <i>automatic backup, one copy per day for 14 days</i>
+   │  └─ Notebook\       <i>one car notebook per car</i>
    ├─ <b>Routes\</b>            <i>the six included routes and your own</i>
    ├─ <b>Runs\</b>              <i>timed runs and their analysis, one folder per route</i>
-   │  └─ Ghosts\         <i>ghosts you have added</i>
+   │  ├─ Ghosts\         <i>ghosts you have added</i>
+   │  └─ &lt;route&gt;\Deleted\ <i>runs you deleted, kept 30 days so you can restore them</i>
    ├─ <b>Logs\</b>              <i>attach these when you report a problem</i>
    ├─ Cache\             <i>temporary files (normally empty)</i>
    └─ Legacy\            <i>files from older versions that Touge no longer reads</i></pre>

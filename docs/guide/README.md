@@ -94,11 +94,11 @@ The route list shows the verified game routes first plus any routes of your own.
 ![Enter pre-existing build](img/en/04-enter-from-game.webp)
 
 1. In CarX Street, open the car's **Part Setup** and take a screenshot of each screen: engine, gearbox, body and aero, suspension, tyres and Component features.
-2. Paste them with **Ctrl+V**, drop them on the box, or use **Choose files**. Images are read on your computer and not stored. Rows read from the images replace the base values; the base is your previous setup for this car if you have one.
-3. Or enter the build by hand. Every row stays on screen in game order: the engine with a **Search engines…** box and one tap per part on the tier row (S Stock, St Street, Sp Sport, R Racing, E Elite, U Ultimate, P Prototype), the gearbox ratios exactly as the game shows them, the body kit, the suspension with front and rear side by side, and the tyres as **width / profile / rim** for front and rear. Sections you leave alone keep the model values.
-4. Under **Basics**, below the parts, check **Weight**, **Weight Distribution in Front** and **Center of Mass Height** against the game. They come after the parts because the engine and gearbox change the weight. These three readings decide how the car is modelled, so it pays to copy them exactly.
-5. The **Check** row lists anything Touge could not read or is unsure of, in game order.
-6. Give the build a name and press **Save** at the bottom (or **Ctrl+S**). Saving opens the Tune page. If the save says **Saved in this browser only**, the Touge program was not running: the setup is safe in this window, and **Export all setups** moves it to a file.
+1. Paste them with **Ctrl+V**, drop them on the box, or use **Choose files**. Images are read on your computer and not stored. Rows read from the images replace the base values; the base is your previous setup for this car if you have one.
+1. Or enter the build by hand. The steps are cards in game order; each card's header shows a one-line summary (engine, gearbox, mass, tyres). Engine is open first, and after reading images every card with read or uncertain rows opens; **Expand all** opens them all, and the step links above jump to a card and open it. Inside: the engine with a **Search engines…** box and one tap per part on the tier row (S Stock, St Street, Sp Sport, R Racing, E Elite, U Ultimate, P Prototype), the gearbox ratios exactly as the game shows them, the body kit, the suspension with front and rear side by side, and the tyres as **width / profile / rim** for front and rear. Sections you leave alone keep the model values.
+1. Under **Basics**, below the parts, check **Weight**, **Weight Distribution in Front** and **Center of Mass Height** against the game. They come after the parts because the engine and gearbox change the weight. These three readings decide how the car is modelled, so it pays to copy them exactly.
+1. The **Check** row lists anything Touge could not read or is unsure of, in game order.
+1. Give the build a name and press **Save** at the bottom (or **Ctrl+S**). Saving opens the Tune page. If the save says **Saved in this browser only**, the Touge program was not running: the setup is safe in this window, and **Export all setups** moves it to a file.
 
 From now on Tune works on *your* build, not on a model car.
 
@@ -136,9 +136,9 @@ The step row shows your choice under each step (**Custom**, **Defaults** or **Mo
 
 **Result.**
 
-![Result: estimated time gain, the selected build and the candidates](img/en/05c-wizard-result.webp)
+![Result: model time difference, the selected build and the candidates](img/en/05c-wizard-result.webp)
 
-- **Estimated time gain** on the route against the stock car on stock tyres (or against your saved build or the previous result, picked under it). It is a difference between builds, not a lap-time prediction, and the screen says so: real times live on the Time tab. **Set as reference** makes this build the one later results compare against.
+- **Model time difference** on the route against the stock car on stock tyres (or against your saved build or the previous result, picked under it). It is a difference between builds, not a lap-time prediction, and the screen says so: real times live on the Time tab. **Set as reference** makes this build the one later results compare against.
 - **Selected build** lists car and class, engine, drivetrain, body and aero and tyres, with mass, power, 0–100 km/h and weight distribution.
 - **Candidates** lists the best engine and gearbox combinations, best first. **Select** swaps to another one, and **Show all engines** lists the rest.
 - **← Edit choices** goes back to the steps. Name the build and press **Save & open 02 Tune**.
@@ -215,6 +215,7 @@ Press **Ctrl+S** (or **Save** in the top bar). The first save asks for a name an
 - Pick a car from the **All cars** list to see only its setups, search by name or car, and sort by any column. **Best run** counts only finished runs on the setup's route.
 - Click a setup to see it on the right: **Open**, **Duplicate** and **Rename** (F2) first, then power and weight, engine, gearbox, tyres and the number of runs, and how it differs from the open setup. Double-click or **Enter** opens it, and Ctrl- or Shift-click selects several. **Delete** (Del) moves it to **Trash** first.
 - **Import…**, **Export…** and **Trash** are menus: import a file or pasted text, export the selected setups or all of them, and bring back deleted setups.
+- With up to 12 setups, a **cassette shelf** sits above the table: one spine per setup with its car and **REV** number. Click a spine to select the setup and double-click to open it, like a row. Every save over a setup raises its REV (R01, R02…), so you can tell which version you have open.
 - **Import a tune…** in the Setup menu reads a tuning template or a tune table into a new setup (see [3.3](#33-import-a-tune-from-a-file)).
 
 Setups are saved in the Project Touge folder as files, with dated backup copies. If Touge starts with an empty page (a new computer or a moved folder) but finds your saved setups, it opens the newest one.
@@ -238,37 +239,38 @@ Applying a preset changes **only the parts it covers**: a chassis-and-diff prese
 
 ## 5. Tune: fix what you feel
 
-The Tune tab has four views: **Symptom**, **Adjust** and **Overview** in the order you usually need them, and **My view** with the sliders and numbers you pick yourself. Adjust has its own **View** menu (**Settings only**, **Simple**, **Advanced**) that decides how much detail you see there; Simple is a good start. Symptom and Overview always show everything. Once the car has your own build or a saved setup, Tune opens in Overview. Without a car, Tune shows a **Choose car** button.
+The Tune tab has three views: **Symptom**, **Adjust** and **Overview**, in the order you usually need them. Adjust has a switch at the right end of its folder row: **All** shows every setting by folder, **My view** shows only the sliders and numbers you pick yourself (5.5). Touge remembers your choice. Adjust also has its own **View** menu (**Settings only**, **Simple**, **Advanced**) that decides how much detail you see there; Simple is a good start. Symptom and Overview always show everything. Once the car has your own build or a saved setup, Tune opens in Overview. Without a car, Tune shows a **Choose car** button.
 
-The **Preset** picker sits at the top: **Model** is Touge's own result and **CalcX by StepUnique** the community calculator's formulas; changing the preset replaces the chassis and diff values. Your own presets are at the end of the list. The bottom of each Tune page has **Back** and **Next** buttons that run **Symptom → Parts → Chassis → Gearing → Other → Overview**, and **Done · save** is on Overview. While Tune works on a model car, a line at the top says so, and **Enter build** takes you to the Build tab to enter your own. Sliders show the game's slider limits as marks, so you can see how much room is left.
+The **Preset** picker sits at the top: **Model** is Touge's own result and **CalcX by StepUnique** the community calculator's formulas; changing the preset replaces the chassis and diff values. Your own presets are at the end of the list. The bottom of each Adjust and Overview page has **Back** and **Next** buttons that run **Parts → Chassis → Gearing → Other → Overview**, and **Done · save** is on Overview. While Tune works on a model car, a line at the top says so, and **Enter build** takes you to the Build tab to enter your own. Sliders show the game's slider limits as marks, so you can see how much room is left.
 
 ### 5.1 Symptom
 
 ![Symptom](img/en/10-symptom.webp)
 
-1. Pick where in the corner the car misbehaves: **Braking**, **Turn-in**, **Mid corner** or **Exit**.
-2. Pick the symptom that matches what you feel, for example *Turn-in – understeer*. The corner diagram shows where it happens.
-3. **What changes** opens next to the list. New in 0.20, its top card **For this car & setup ◐** gives up to three concrete changes for *your* car and setup, one per group (springs and bars, geometry, diff, tyres/brakes/aero, dampers). Each is one game step, shows old → new value, what it does to the symptom, and its **side effects** on the other character measures (entry rotation, exit wheelspin, body roll, inner-wheel load). A change that would cut off at a slider limit, or a diff lock under 0.22, is never suggested.
-4. Press **Apply** on the change you want to try. Touge follows a one-change-at-a-time rule, so you can time a run before the next one, and every change can be undone.
-5. Under the cards, **choriso's Tuning Bible** gives the background: what to try first and next, with links to the chapters. **Fallback: general rules** opens the older rule-based list for when the car-specific move does not fit. **What the change does** draws the effect over the corner phase, and **Dampers: if you feel this** gives a damper fix with **Apply** and **Show setting**.
+Symptom answers one question at a time: what does the car do, what do I change first, and did it help.
 
-![What changes: three changes for this car, each with its side effects](img/en/17-what-changes.webp)
+1. **First card.** If a change is being tested, its result **Did the change help?** is always the first thing on the page. Without an open test, and once you have timed runs, **Start here** names the symptom that cost you the most in your last run, with **Show fix**.
+1. **Pick where it happens.** One row of tabs: **Braking**, **Turn-in**, **Mid corner**, **Exit** and **Whole car** (overall understeer or oversteer, bumps and kerbs, the straight). A **!** on Whole car means the bump-stop margin is under 10 mm; the tab then says so above its symptoms.
+1. **Pick the symptom** that matches what you feel, for example *Turn-in – understeer*.
+1. **One answer.** The card under it shows one change to try first, with its old → new value, what it does to the symptom and its side effects, and one **Apply**. It comes from the **race engineer ◐** (this car's bench model); when the race engineer has no move for the car, the card uses the general symptom rule instead and says so. A symptom marked **diff** answers with the diff rule first, and the race engineer's chassis moves for it are under **Why › Chassis moves**. **N other options** folds the rest. The small corner diagram shows the symptom.
+1. **Apply** puts the one value in and turns the card into **Testing**: set it in the game, time a run, and Touge tells you at the top of the page whether it helped. One change at a time is always on; **Skip test** keeps the change, closes the card and lets you move on without timing, and **Undo** takes the change back.
+1. **Why** (closed until you open it) holds the reasons in tabs: **Tuning Bible** (choriso's what to try first and next, with links), **Suspension** (what the change does over the corner phase), **Dampers**, **General rules** (the rule-based list), **Why these** and **Your run**. Nothing in Why has its own Apply.
 
-**Car bottoming out or bouncing over bumps?** The line at the top shows the bump-stop margin front and rear. When it is under 10 mm, a **bottoming** chip warns you before anything else.
+![The answer card: one change to try first, two other options, and the Why panel](img/en/17-what-changes.webp)
 
-**From your run: the race engineer (◐, new in 0.20).** Once you have timed runs with the current car, the Symptom view lists the symptoms that repeated in your runs:
+**Your run: the race engineer (◐).** Once you have timed runs with the current car, the full list of what repeated is under **Why › Your run** (and folded under the symptoms before you pick one):
 
 - Symptoms are **sorted by the seconds they cost**, and the most expensive one is marked **Start here**. Each row shows the time lost and in how many corners it happened (for example *0.45 s · 8/26 corners*).
 - Understeer is judged **against your own runs in this car**, not against a fixed limit.
 - Corners lost to a **driving error** (contact, a late brake, a tighter line, at least 0.10 s lost) are listed separately and do not count as a car symptom. A symptom in only one corner points you to your line in Analyse instead.
 - Suggestions weigh the **corner phase and speed**: mechanical grip and the diff in slow corners, bars and springs in fast ones, no dampers at the apex, no brake bias on exit.
-- **Did the change help?** After you apply a suggested change and drive, Touge pools up to five timed runs before and after it on the same values. The card says **Helped**, **Trade-off** or **Did not help**, and offers **Keep the change**, **Keep and take another step** (when the symptom still repeats), **Undo**, or **Undo and try option #2**. The **Next** bar shows an open test until you have driven it.
+- **Did the change help?** After you apply a suggested change and drive, Touge compares your timed runs before and after it on the same values. The race engineer judges the change **in the corners it touches** (the symptom's corners, else corner classes: hairpins, medium and fast corners, straights), not by lap time alone: each class says *clearly faster*, *clearly slower* or *within noise*, with the noise limit for that class. A full verdict needs **2 runs before and 3 after**; with fewer runs the card shows a direction only (◐). The card says **Helped**, **Trade-off** (faster in one class, slower in another), **Faster, symptom stayed** (clearly faster in a corner class, but the symptom did not drop) or **Did not help**, and offers **Keep the change**, **Keep and take another step** (when the symptom still repeats), **Undo**, or **Undo and try option #2**. The **Next** bar shows an open test until you have driven it.
+- **Package.** If you changed several values at once in the game, the card judges them as one **package** and lists its values: which ones most likely made the measured difference and why (◐, the split between values comes from the model; the measured difference belongs to the whole package). Values that pull the same corners the same way share one row marked *cannot be separated*.
+- **Car notebook.** Every judged change is written to this car's notebook (**Data\Tunes\Notebook**): what changed, the effect per corner class, and how sure it is (● full verdict, ◐ direction only). Suggestions favour directions that worked for you and put tried directions that did not help last; only ● rows steer them. The **Feel (optional)** field under the verdict keeps one short note of how the car felt; press Enter or leave the field to save it. At the bottom of Symptom, **Notebook (N) ›** opens the whole notebook in **Time › Notebook** (6.5), and a “tried before” line has **Open in Notebook**.
 - **Tried changes** lists what you decided for this car (kept, another step, undone), also after a restart, and changes that did not help are listed last for that symptom. **Reset tried changes for this car** clears the list.
 - A run that sits on the limiter in top gear, or at low revs at the corner bottoms, suggests a **gearing** change and links to Adjust › Gearing.
 
-If you have changed values since the run, a note says so: the findings describe the run's values until you time the new ones.
-
-**Whole car**, on the right, covers symptoms that are not tied to one corner phase: overall understeer or oversteer, bouncing over bumps, kerbs and gutters, and a limiter or no acceleration on the straights.
+If you have changed values since the run, a note says so: the findings describe the run's values until you time the new ones. The timeline, the page buttons and More settings are not shown on Symptom; they are on Adjust. In Adjust, Overview and My view a symptom you picked follows as one row: the suggested change, **Apply** and **Open Symptom**.
 
 At the bottom, **Car feels good?** links to **Overview** for all the values, or to Adjust if you already know what to change.
 
@@ -293,18 +295,19 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 ![Adjust: Chassis, with the Character tab on the right](img/en/11-adjust-chassis.webp)
 
 - **Axle** picks **Front**, **Rear** or **Both**.
-- **Settings** (left): **General** folds into a one-line summary (weight, front weight, brake balance, pressures). **Springs** and **Anti-roll bars** are open first, then **Dampers**, **Spring length** and **Camber & toe**, in game order. Open **How this works** under a group for the mechanism behind it. Spring-length sliders show the bump-stop zone, and every slider steps and stops like the game's own slider.
+- **Settings** (left): **General** folds into a one-line summary (weight, front weight, brake balance, pressures). **Springs** are open first with **Spring length** right under them, then **Anti-roll bars** (open), **Dampers** and **Camber & toe**. Open **How this works** under a group for the mechanism behind it. Spring-length sliders show the bump-stop zone, and every slider steps and stops like the game's own slider.
 - **Character & balance** (right) has your **monitors** on top and two tabs:
-  - **Character ◐** (new in 0.20) shows how your setup changes the car across six traits measured on the game-physics bench for this car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and travel to the bump stop. The bars follow your drag live, the mark shows where you started this Tune session, and the **entry / mid-corner / exit** chart draws the same per corner phase.
+  - **Character ◐** (new in 0.20) shows how your setup changes the car across six traits measured on the game-physics bench for this car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and travel to the bump stop. The rows are in two groups, **Corner phases** (entry, mid-corner, exit) and **Chassis** (body roll, inner wheel, bump stop). The bars follow your drag live: the centre line is where you started this Tune session, the bar is the change now and the thin tick is the model's own setup.
+  - The right column is one instrument unit: your monitors are MFD cells, and **LIVE / HOLD** in its header picks what the sliders and Character compare against. **LIVE** compares with the start of this Tune session; **HOLD** locks the current values, so you can try several sliders against them. **Reset** still goes back to the start of the session, and saving, a preset or another car releases the hold. Under each slider track, faint detent ticks mark the steps.
   - **Balance & numbers** keeps the suspension values (damping ratios, roll gradient, roll stiffness, ride frequency), the **LLTD** bar and the front/rear **balance** meters for springs, slow bump and fast bump. Drag the LLTD bar or a meter line to move the front/rear split while keeping the total stiffness.
 
 ![Balance & numbers](img/en/84-balance-numbers.webp)
 
-**Character base setup ◐** (under the character chart) solves a base chassis and diff for this car from its own physics model: a bump-stop floor, a diff preload cap of 3 % of drive torque, and springs and dampers scaled to the build's weight, so a heavy and a light build of the same car keep the same character. It keeps the settings you made yourself, and on a saved setup it leaves the values locked unless you press **Suggest for saved values too**. The proposal lists what changes in the car and every game value old → new; **Apply changes** takes it and **Undo** brings your values back.
+**Character base setup ◐** (under the character chart) solves a base chassis and diff for this car from its own physics model: a bump-stop floor and springs and dampers scaled to the build's weight, so a heavy and a light build of the same car keep the same character. It keeps the settings you made yourself, and on a saved setup it leaves the values locked unless you press **Suggest for saved values too**. The proposal lists what changes in the car and every game value old → new; **Apply changes** takes it and **Undo** brings your values back.
 
 ![Character base setup: proposed changes against the current setup](img/en/85-base-setup.webp)
 
-- **Save as preset** keeps this chassis as a preset you can pick again later (all your presets are in the Setups window's **Presets** tab, [4.1](#41-presets)). **Read from image** fills the values from a screenshot.
+- The Settings header holds **Axle** (Front, Rear, Both), the change count and a **More** menu. In it, **Save as preset** keeps this chassis as a preset you can pick again later (all your presets are in the Setups window's **Presets** tab, [4.1](#41-presets)). **Read from image** fills the values from a screenshot.
 - The LLTD target route setting is gone in 0.20: the table behind it disagreed with later physics tests, so the route time no longer depends on it.
 
 **What the model used.** Chassis and Gearing both show a line such as *Calculated with 305/30 R17 · BM13 1.3L R (DX8) · 920 kg · 50.0 %*: the tyres, engine, mass and front weight the calculation used. When you change tyres, the engine or its parts after that, the line turns yellow (**Parts changed since the calculation**) and the gears or chassis values are stale. **Recalculate** runs the calculation again with the current parts. In Gearing it replaces your own gear changes; in Chassis it replaces your own chassis changes, and **Undo** brings them back.
@@ -322,10 +325,12 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 - Drag the **◂ 1–3 ▸ pill** to move the whole range at once.
 - Drag one of the **end bars** at the bottom to change the spacing: that end moves and the other stays, and the gears in between keep the same proportions.
 - **Close up** and **Spread** tighten or open the range: its top gear stays and the lower gears move toward it or away from it. You see the change before you take it.
-- **Both**, **Rpm** and **Tractive force** choose the charts. Tractive force shows the pull of each gear against speed with the grip limit; **Accelerate** plays a full-throttle run through the gears.
+- **Both**, **Rpm** and **Tractive force** choose the charts. Tractive force shows the pull of each gear against speed with the grip limit; **Accelerate** plays a full-throttle run through the gears. A small light beside it flashes at each model shift point (◐); it stays off when Windows reduces motion.
 - The big numbers under the chart are the game's gear ratios, with the overall ratio and the rpm drop under each.
-- **Final drive** has its own wide slider under the chart. On the right, the **gearing profile** and a compact **shift time**. **Effect** gives top speed, 0–100 km/h, how many shifts land in the power band and the rpm drop for each shift.
+- **Final drive** has its own wide slider under the chart. On the right, the **gearing profile** and a compact **shift time**. **Effect** gives two top speeds (on this route, and on a long flat straight), 0–100 km/h, how many shifts land in the power band, and one **Steps & drops** table with each shift's step (gear / next gear, with the reference shape) and its rpm drop from the limiter.
+- **Limiter on route** warns when the top gear runs out before the route's fastest stretch. On routes with game measurements the target band comes from them (●); on other routes Touge uses your own runs with this car on the route: their top speed × 1.04–1.06 (◐). The line under the cell names the source: *game data*, *your runs* or *model*. Without runs on an unmeasured route there is no band.
 - The **diff** sits below: lock on acceleration, lock on deceleration and preload. Drag the arcs on the wheel diagram, or use the sliders.
+- **Preload feel window ◐**: under the diff, Touge shows the preload range that suits this car's driven-axle load (0 to P_max), and the preload slider shades the part above it. Above the window the car understeers more in tight corners. Preload is a feel setting: Touge makes no lap-time claim for it, and a value you set yourself is kept. If the lift-off lock (preload + lock on deceleration × engine braking) is low for the car, **Rear may get nervous on lift ◐** appears: raise lock on deceleration first, then preload inside the window. The warning covers rear-drive cars (native simulation, not game-tested).
 - Changes update the route time automatically (press **Save** in the top bar to keep them); **Reset** restores the original ratios.
 
 **Other**
@@ -348,7 +353,9 @@ Overview is the list you follow with the game open next to Touge.
 4. **Next: Transmission** moves to the next page.
 5. **Check in game** rows (weight, front weight) are readings: type the game's number into Touge so the model matches your car.
 
-**Share build as image** makes a picture of the build for posting; you can add your own banner and drag and zoom it into place. **Read from image** reads a Part Setup screenshot back in. The clipboard button copies the list as text.
+A row you have marked shows a small **SET** stamp next to its value. Under the status line, a bridge **TOUGE — SET N VALUES — GAME** counts the values still to set and closes to **ALL SET IN GAME** when the page is done.
+
+**Share build as image** makes a picture of the build for posting; you can add your own banner and drag and zoom it into place. The bottom row of the picture carries the route's 2.5D silhouette with its length and elevation, and a timing stamp: **TIMED IN GAME** only for a run timed by the game timer, otherwise **◐ MANUAL TIME** or **◐ MODEL SPEC**. A game-timed record adds a **PERSONAL BEST** sticker. **Read from image** reads a Part Setup screenshot back in. The clipboard button copies the list as text.
 
 ### 5.4 Views and dragging
 
@@ -362,7 +369,7 @@ Overview is the list you follow with the game open next to Touge.
 
 ![Advanced view: Chassis](img/en/16-view-advanced.webp)
 
-In **Advanced**, the chart in column B follows the group you open: springs, spring length, anti-roll bars, dampers, or camber and toe.
+In **Advanced**, the chart in column B follows the group you open: springs, spring length, anti-roll bars, dampers, or camber and toe. With springs, anti-roll bars and dampers it starts with the **situation** view: pick **Brake**, **Trail**, **Turn-in**, **Apex** or **Exit** and drag across the front share chart (or use the arrow keys on it) to move through time; the car, the wheel loads and the damper point follow. Anti-roll bars add the body from behind in a 2 g corner (roll drawn ×4) and the front/rear roll stiffness split. Camber and toe show the wheels from the front and from above side by side, with light rays that cross ahead on toe-in; **Preview 1.5 g corner roll** ◐ draws the camber relative to the road in a corner.
 
 **Moving panels.** Panels with a **⠿ handle** in their header can be moved. Drag the handle to another column, or down to the bottom row to make the panel full width. Clicking the handle (or Enter) opens a menu with the same moves and **Reset to the default order**. **–** folds a panel and **×** hides it. The order is remembered per view.
 
@@ -376,7 +383,8 @@ In **Advanced**, the chart in column B follows the group you open: springs, spri
 | Weight, front weight, final drive, shift time | the row's slider | the same as − and + |
 | Chassis · Character & balance › Balance & numbers · **LLTD** | the bar | moves the anti-roll bar split front to rear with the total kept |
 | Chassis · **Balance chart** | a line | moves the front/rear split of springs or dampers with the axle sum kept |
-| Camber & toe chart (Advanced) | a wheel | front view tilts it for camber, top view turns it for toe |
+| Camber & toe chart (Advanced) | a wheel or its knob | front view tilts it for camber, top view turns it for toe; **Shift** = fine, arrow keys 0.1° |
+| Situation · front share chart (Advanced) | anywhere on the chart | moves through the situation in time |
 | Gearing · sawtooth | gear circle, range pill, end bars | see Gearing above |
 | Gearing · diff | the arcs | outer arc lock on acceleration, inner arc lock on deceleration |
 | Panels | the ⠿ handle | moves the panel |
@@ -391,12 +399,12 @@ Values go to the game list when you let go, and the model time updates without r
 
 ![My view](img/en/70-my-view.webp)
 
-**My view** puts the sliders, numbers and charts you use most on one page, your own cockpit for tuning. It is the same for every car, so the sliders you set every time are always in the same place.
+**My view** puts the sliders, numbers and charts you use most on one page, your own cockpit for tuning. Open it with **My view** at the right end of Adjust's folder row; **All** brings the folders back. It is the same for every car, so the sliders you set every time are always in the same place.
 
 - **My sliders** on the left work like the sliders in Adjust. By default they are the springs, the anti-roll bars, the slow bump dampers, the diff locks, the final drive and the wheel offsets. Add or remove any slider with its pin.
 - **My monitors** on top of the right column are a strip of numbers to watch, for example the model reference time, roll stiffness front share, roll gradient, ride frequency and top speed. The same strip shows at the top of Character & balance in Adjust.
 - **Widgets** below are the bigger pictures: **Car character ◐**, **Balance & numbers**, a low **Gearing · sawtooth** chart and a **Differential lock** card whose arcs you can drag.
-- **Auto-Focus Lens** follows the last slider you touched and shows the numbers that slider moves, so one view is enough while you tune: springs and bars show roll gradient, ride frequency and front roll-stiffness share; dampers a bump force line and damping ratios; spring length the bump-stop margin; diff sliders the lock split and preload against the 3 % limit; final drive the limiter in top gear and top speed; wheel offsets the room left inside the fender.
+- **Auto-Focus Lens** follows the last slider you touched and shows the numbers that slider moves, so one view is enough while you tune: springs and bars show roll gradient, ride frequency and front roll-stiffness share; dampers a bump force line and damping ratios; spring length the bump-stop margin; diff sliders the lock split and preload; final drive the limiter in top gear and top speed; wheel offsets the room left inside the fender.
 - To add a slider, press the pin on its row in Adjust.
 - **Edit** opens the list of everything you can add, grouped as **Actions**, **Widgets** and **Monitors**. Tick what you want, remove with **×**, and drag the ⠿ handle (or use the arrow keys on it) to change the order. **Reset to default** brings back the starting set, and **Done** closes the editor.
 
@@ -406,16 +414,18 @@ Values go to the game list when you let go, and the model time updates without r
 
 ### 6.1 Drive
 
-Drive fits on one screen in three columns: the clock and its splits on the left, the route map and your latest runs in the middle, and the readiness check on the right. The **session row** above them holds the route, **Race against** (your record with this car, the route record, your median or the model), the car and setup, and your record, median and number of runs. **Timer settings** sits at the right end of the row.
+Drive fits on one screen in three columns: the clock and its splits on the left, the route map and your latest runs in the middle (**This car** or **All cars**; All cars compares with the route record and names the car on each row), and the readiness check on the right. The **session row** above them holds the route, **Race against** (your record with this car, the route record, your median or the model), the car and setup, and your record, median and number of runs. **Timer settings** sits at the right end of the row.
 
-**Ready to time?** Before you start, Drive checks what timing needs: the game timer, the screen reader, the window mode, the controller and free disk space. From 0.20 it no longer asks for the game's folder or files. Only the rows that need work are listed, each with a button that fixes it or takes you there; the rest fold into one line such as **4 checks passed**. If the game is not found the clock says so, and **Time by hand** starts the in-app stopwatch instead. The same rows are in Settings › Timing.
+**First run.** Until your first run reaches the finish, Drive opens with one **First run** card above the clock: **1 Choose your car** (**Choose car** takes you to 01 Build), **2 Start the game timer** (**Start game timer**) and **3 Drive** (open CarX, stop at the start and press **F9**, then **F11** on the finish line). Each step gets a ✓ by itself when it is done, and step 3 follows the timer: waiting for the game, ready, run in progress. After your first finished run the card goes away for good.
+
+**Ready to time?** Before you start, Drive checks what timing needs: the game timer, the screen reader, the window mode, the controller, free disk space, whether Touge can save to its Data folder and whether a data file could not be read. From 0.20 it no longer asks for the game's folder or files. Only the rows that need work are listed, each with a button that fixes it or takes you there; the rest fold into one line such as **4 checks passed**. If the game is not found the clock says so, and **Time by hand** starts the in-app stopwatch instead. The same rows are in Settings › Timing.
 
 ![Ready to time?](img/en/76-readiness.webp)
 
 1. Pick the route in the session row. The map and splits follow it.
-2. Open CarX Street in a borderless window with the default HUD and drive to the start. Touge reads the speedometer and minimap from the screen, so they must be visible.
-3. Stop at the start and press **F9** (or your controller button). The timer starts when the car moves; auto splits mark the sections.
-4. **F10** splits by hand, **F11** finishes. **Space** runs the in-app stopwatch when the game timer is not running.
+1. Open CarX Street in a borderless window with the default HUD and drive to the start. Touge reads the speedometer and minimap from the screen, so they must be visible.
+1. Stop at the start and press **F9** (or your controller button). The timer starts when the car moves; auto splits mark the sections.
+1. **F10** splits by hand, **F11** finishes. **Space** runs the in-app stopwatch when the game timer is not running.
 
 **During a run** the big number is your gap to the run you race against (current-run distance is scaled like saved runs, so live split gaps compare at the same place on the route), and between splits it follows the car (from the autosplit position, or from the game's odometer when there is no reference run yet). The **Split** button names the next split point, and on the last one it becomes **Finish**. Every split in the list has the route's name for it, with its distance, time and gap. On the map a filled dot is you and a dashed ring is the run you race against at the same moment. A shared ghost's gap shows under the clock.
 
@@ -429,9 +439,17 @@ Drive fits on one screen in three columns: the clock and its splits on the left,
 
 ![Result card](img/en/78-result-card.webp)
 
-Under the map, **Latest runs on this route** lists your last runs with their time, gap to record, setup and how they ended (Finish, or Aborted at a split). **Analyse** opens one; **All in Analyse** opens the list. Once you have a finished run, the line at the bottom of the page offers **Analyse run N** as the next step.
+**Car card.** Under the shortcuts, a card in the clock's style shows the car and setup the next run is saved to, with its power, mass, front weight and drive. Pick another saved setup there before you start, so a run is never timed with the wrong car. The card is locked while the clock runs.
+
+Under the map, two tabs: **Latest runs on this route** lists your last runs with their time, gap to record, setup and how they ended (Finish, or Aborted at a split), and **Leaderboard** ranks your finished runs (see 6.2). **Analyse** opens one; **All in Analyse** opens the list. Once you have a finished run, the line at the bottom of the page offers **Analyse run N** as the next step.
+
+**Delete a run.** **Delete** on a row of Latest runs removes the run, and **Undo** brings it back for 9 seconds. After that it waits in the trash for 30 days: **Trash · N** in the list header shows the deleted runs with their time, route, setup and how many days are left, and **Restore** puts the run back with its data and analysis. The run's number is never given to a new run. Deleting also takes the run out of the leaderboard, Analyse and the notebook. In the browser version (without the Touge program) there is only the 9-second Undo.
+
+**Glance.** **Open Glance** in the Drive session row (or **G** on the Time tab, or Settings › Timing) opens a small second window for beside the game or on a second screen: the clock and gap, your splits, the open test's progress (Before 2 · After 3), the next step and the latest verdict. Without an open test it shows your latest run and what changed from the run before. It opens where you left it, at the size you left it, and does not take the focus from the game. **Keep on top** in its header holds it over a borderless or windowed game and is remembered; exclusive fullscreen still covers it. If Touge has not caught up with your newest run yet, Glance says so instead of showing an old step. Closing Touge closes Glance too.
 
 The game timer starts by itself while Touge is open, and its small timer window stays on top of the game. **F8** hides and shows it, and **Ctrl+F8** lets you move it. If the window says **NO GAME DETECTED**, Touge cannot see the game's HUD; F8 or the window's **X** hides it.
+
+The timer window has status lights **READY ARMED RUN PAUSE FIN** (the current one lit), the clock, and the gap to your record or ghost with **AHEAD ▶** or **◀ BEHIND**. A bar along its top edge grows right when you are ahead and left when you are behind, and a route strip shows the split ticks and where the car is. It runs a short light test when it opens. **COMPACT** (the window's ▭ button, or **Timer window size** in Settings › Timing) shrinks it to 300 px with only the bar, lights, clock and gap; Touge remembers the choice and the window position.
 
 **choriso's reference run.** The fastest North Touge v2 run (6:07.36, RX-7 FD) comes with Touge as a ghost, so you can race and compare against it from your first run. Like every shared run it is marked unverified (see [8.5](#85-routes-and-ghosts)).
 
@@ -451,7 +469,7 @@ The chip next to the Drive, Analyse and Routes tabs says what the game timer is 
 
 ![Leaderboard](img/en/22-leaderboard.webp)
 
-The leaderboard is now a tab of the corner table on Analyse (see 6.3): record, median, the average of your last five and your progress, **Top 10** with car and setup, **Progress in run order**, and **Cars and setups** side by side.
+The leaderboard is a tab on Drive under the map and in the corner table on Analyse (see 6.3): record, median, the average of your last five and your progress, **Top 10** with car and setup, **Progress in run order**, and **Cars and setups** side by side. **Show all times** lists every finished run instead of the top 10. It is the route's all-time board: **All cars** is the default and the car column says who drove each time; the button with the open car's name narrows it to that car, and the choice is remembered.
 
 ### 6.3 Analyse
 
@@ -462,7 +480,7 @@ After a finished run, open **Analyse**. It compares the run against your own rec
 - The **session row** at the top is the same as on Drive: route, the **Run** you look at, **Compare with**, the car filter, the gap and the time available. Change the route here without going back to Drive.
 - The **map** colours each corner green (faster) or red (slower) than the comparison, turned to fill its box. Under it, the **corner strip** shows the same as bars, and the **time gap** and **speed** charts follow on the same distance axis.
 - Hover a corner anywhere (strip, map, list or chart) and the same corner lights up in all of them.
-- The right column holds the verdict, **Next** (one thing to do: practise a corner with **Open corner**, or, when a car symptom repeats across your runs, **Try a setup change** with the same one change the symptom advisor gives and **Open Tune**, which opens that symptom), **Where this run lost time** and **Target**. When the big map scrolls out of view, a mini map stays at the top of the column.
+- The right column holds the verdict, **Next** (one thing to do: practise a corner with **Open corner**, or, when a car symptom repeats across your runs, **Try a setup change** with the same one change the symptom advisor gives and **Open Tune**, which opens that symptom), **Where this run lost time** and **Target**. Above **Most lost to the median**, a small **corner stamp** draws the run's worst corner from the route geometry with its turn angle, its three phases (braking, turn-in, exit) and the apex, and marks the phase that lost most to the median in red (◐). When the big map scrolls out of view, a mini map stays at the top of the column under the tab bar. Its dot follows the chart you hover, with the dashed ring for the comparison run, and beside it the corner, distance, both speeds and the gap. **Follow** zooms in around the dot and **Full** shows the whole route; Touge remembers your choice. **↑ Map**, or a click on the mini map, scrolls back to the big map and selects the corner under the dot.
 - When the run is the same as the one you compare with (your only run, for example), Analyse shows the run's own numbers and suggests comparing with the median or another run instead of a column of ±0.00.
 
 ![Speed on route](img/en/26-speed-on-route.webp)
@@ -475,13 +493,13 @@ After a finished run, open **Analyse**. It compares the run against your own rec
 
 ![Run comparison](img/en/29-run-comparison.webp)
 
-When A and B were driven on different setups, **What changed between A and B** lists the game values that differ, next to the time difference.
+**More channels: gear, rpm and inputs** opens right under the charts. Below it, **Run details** (folded at first) holds three tabs: **Practice** (the corners where your median run loses most to your best; mark one **Practised** when you have worked on it), **This run** (the per-corner table for the chosen run) and **What changed**: when A and B were driven on different setups, it lists the game values that differ, next to the time difference.
 
 ![Latest run](img/en/77-latest-run.webp)
 
 Below it, the **latest run** card sums up the run in words, and **Next** names one thing to do: usually the corner to practise first (**Open corner** zooms straight to it), or a setup change when the same pattern repeats across your runs (**Open Tune**).
 
-**Corners, runs and model** is one table under the charts, folded at first. Its tabs switch what it lists: **Practice** (the corners where your median run loses most to your best; mark one **Practised** when you have worked on it), **This run** (the per-corner table for the chosen run), **All corners** (time and median speeds through every corner), **Splits**, **Model and game** (where the route model gets its corner radii, and how the model time compares with your runs) and **Leaderboard**. **Open the table** under the losses goes straight to it.
+**Corners, runs and model** is one table under the charts, folded at first. Its tabs switch what it lists: **All corners** (time and median speeds through every corner), **Splits**, **Model and game** (where the route model gets its corner radii, and how the model time compares with your runs) and **Leaderboard**. **Open the table** under the losses goes straight to it.
 
 ![Practice list](img/en/24-practice.webp)
 
@@ -515,6 +533,14 @@ Write a **Description** (where the start is, tricky corners, where the gutters w
 
 Your own routes are saved in the `Routes` folder.
 
+### 6.5 Notebook
+
+**Notebook** is the fourth tab in Time, next to Routes. It lists every setup change this car's notebook has judged, newest first: what you changed, the verdict per corner class (● full verdict, ◐ estimate or direction), the median lap difference and your **Feel** note, which you can write or edit right there. Open it also from **Open in Notebook** next to **Refresh** in Analyse or from the notebook link on Symptom.
+
+- **Filters**: route (the current route, or all routes), the setting that changed, **Full** or **Estimate** verdicts, and rows with feel notes. Touge remembers them; **Clear filters** shows everything again.
+- **A → B → A**: when you changed a value and later changed it back on the same route, the two rows are shown as a pair. They are two separate verdicts side by side, not one combined test.
+- **Restore** on side A (before) or B (after) puts that setup back. It **never overwrites a saved setup**: if the setup you used then still has the same values, Touge opens it; otherwise it makes a new setup named *setup name · run N*, and **Undo** moves the new setup to the trash and opens your previous one again. Runs do not store tyre size, so a restore keeps your current tyres and says so.
+
 ## 7. Settings and help
 
 ![Settings](img/en/30-settings.webp)
@@ -545,6 +571,7 @@ Your own routes are saved in the `Routes` folder.
 | Ctrl+O | Setups window (Setups and Presets) |
 | F9 · F10 · F11 | Game timer: start, split, finish |
 | F8 · Ctrl+F8 | Timer window: show or hide, move |
+| G | Glance window: open or close (Time) |
 | F1 | Help |
 
 ## 8. Share tunes, routes and runs
@@ -653,7 +680,7 @@ A shared time cannot be verified, so ghosts are marked **unverified** and never 
 
 Project Touge is one folder. Everything it saves stays inside it: what you share in `Shared`, everything else in `Data` (new in 0.13):
 
-```text
+```
 Project Touge\
 ├─ Project Touge.exe     the whole program
 ├─ README.txt
@@ -662,10 +689,12 @@ Project Touge\
 └─ Data\                 everything Touge keeps for itself
    ├─ settings.json      window, timer and reader settings
    ├─ Tunes\             your setups, presets, notes and calibrations
-   │  └─ History\        automatic backup, one copy per day for 14 days
+   │  ├─ History\        automatic backup, one copy per day for 14 days
+   │  └─ Notebook\       one car notebook per car
    ├─ Routes\            the six included routes and your own
    ├─ Runs\              timed runs and their analysis, one folder per route
-   │  └─ Ghosts\         ghosts you have added
+   │  ├─ Ghosts\         ghosts you have added
+   │  └─ <route>\Deleted\  runs you deleted, kept 30 days so you can restore them
    ├─ Logs\              attach these when you report a problem
    │  └─ Reader\         screen reader logs; minimap images only if turned on
    ├─ Cache\             temporary files (normally empty)
@@ -677,6 +706,10 @@ Project Touge\
 - **Updating keeps everything.** The first start of 0.13 moves your tunes, runs, routes and settings into `Data` and lists every move in `Data\Logs\migration.txt`. Nothing is deleted, files Touge no longer reads go to `Data\Legacy`, and an older version cannot read the new folder.
 - **Earlier versions are only read.** On first start Touge looks for an earlier Project Touge next to it and on your Desktop, Downloads and Documents and copies your data from it. The old folder stays as it was.
 - **The game is not touched.** Touge never writes to the game or its folder, and from 0.20 Game physics needs no file from the game at all.
+
+**Restore a backup.** Touge keeps the previous save of your setups, run times and app data, and one copy per day in `History`. **Settings › Data and backups › Restore from a backup** lists them per file with the date, size and how many setups or runs each holds. **Restore** first keeps the current file as a copy (`… .before-restore-<time>.json`), so nothing is lost and you can go back, then loads the copy and reloads the page. Files Touge could not read are kept as `.broken` copies and listed there too; the readiness check says so and links to this list.
+
+**◐ Not saved to file yet.** This mark appears next to the Setup button while a change is waiting to be written to the Data folder, or when the last save failed. Your change is kept in the window and Touge tries again; the mark goes away once the file is written. Click it to open Settings › Data and backups.
 
 **Update**: press **Update now**, or replace `Project Touge.exe` and keep `Data` and `Shared` (see [Updating from 0.9.x](#1-before-you-start)). **Move or back up**: copy the whole folder. **Uninstall**: delete the folder, and the cache folder above if you want it gone too.
 

@@ -86,8 +86,8 @@ def main(out):
     shutil.copytree(SHARING, os.path.join(out, 'sharing'))
     shutil.copytree(os.path.join(GUIDE, 'assets'), os.path.join(out, 'assets'))
     back = ('<a href="../index.html" style="position:fixed;left:12px;bottom:12px;z-index:50;padding:6px 12px;'
-            'background:#03120e;border:1px solid #3d4a43;color:#c9d2b8;font:400 13px \'IBM Plex Mono\',monospace;'
-            'text-decoration:none">← All guides</a>')
+            'background:#1a1d1a;border:1px solid #3d4a43;color:#c9d2b8;font:400 12px \'VCR OSD Mono\',\'IBM Plex Mono\',monospace;'
+            'letter-spacing:.04em;text-transform:uppercase;text-decoration:none">← All guides</a>')
     for sub in ('guide', 'sharing'):          # the guide and sharing pages are standalone; give them a way back to the landing
         f = os.path.join(out, sub, 'index.html')
         t = open(f, encoding='utf-8').read()

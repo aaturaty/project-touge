@@ -21,7 +21,8 @@
   --viiva:#2a312c; --viiva-2:#3d4a43;
   --kerma:#fffdf7; --sumu:#c3c8b6; --himmea:#9aa58b;
   --korostus:#839073; --korostus-hi:#a9b597; --korostus-kirkas:#c9d2b8; --salvia-vaalea:#b9c3a6;
-  --keltainen:#ffd84a; --natrium:#fb9f44;
+  --keltainen:#ffd84a; --natrium:#fb9f44; --sarja-b:#61bdb2;
+  --haze:rgba(38,65,60,.55); --haze2:rgba(131,144,115,.08);
   --display:"VCR OSD Mono","IBM Plex Mono",ui-monospace,monospace;
   --body:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
   --sym:"Segoe UI Symbol","Noto Sans Symbols 2","DejaVu Sans",sans-serif;
@@ -29,10 +30,17 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-body{margin:0;background:var(--yo);color:var(--kerma);font:400 15px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition-duration:0s!important}}
+body{margin:0;color:var(--kerma);font:400 15px/1.65 var(--body);-webkit-font-smoothing:antialiased;
+  background:
+    radial-gradient(1100px 520px at 12% -120px,var(--haze),transparent 70%),
+    radial-gradient(900px 600px at 105% 110%,var(--haze2),transparent 70%),
+    radial-gradient(ellipse 68% 60% at 50% 48%,rgba(3,18,14,.96),rgba(3,18,14,.70) 66%,transparent),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1000 320' preserveAspectRatio='none'%3E%3Cg fill='none' stroke='%23839073' stroke-width='1.1' opacity='.16'%3E%3Cpath d='M-40 280C140 220 260 60 480 40S820 140 1040 50'/%3E%3Cpath d='M-40 230C120 175 250 30 460 15S810 110 1040 15'/%3E%3Cpath d='M-40 330C160 270 290 110 510 90S840 190 1040 100'/%3E%3Cpath d='M-20 150C90 120 180 20 310-20'/%3E%3Cpath d='M620 340C740 260 860 230 1040 175'/%3E%3Cpath d='M710 340C810 285 900 260 1040 220'/%3E%3C/g%3E%3C/svg%3E") center/100% 100% no-repeat,
+    var(--yo);
+  background-attachment:fixed}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;
-  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.12) 2px 3px);mix-blend-mode:multiply}
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.10) 2px 3px);mix-blend-mode:multiply}
 a{color:var(--korostus-kirkas);text-underline-offset:3px;text-decoration-thickness:1px}
 a:hover{color:var(--kerma)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--korostus-hi);outline-offset:2px}
@@ -86,14 +94,17 @@ main code{font:500 13px var(--body);background:var(--hiili-2);border:1px solid v
 main pre.code{font:500 13px/1.6 var(--body);background:var(--hiili-2);border:1px solid var(--viiva);padding:12px 14px;margin:0 0 16px;color:var(--korostus-kirkas);overflow-x:auto;white-space:pre}
 .mk{font-family:var(--sym);color:var(--sumu)}
 
-section.ch{padding-top:20px;margin-top:22px;border-top:1px solid var(--viiva)}
+section.ch{position:relative;padding-top:20px;margin-top:22px;border-top:1px solid var(--viiva-2)}
+section.ch::before{content:"";position:absolute;left:0;right:0;top:-1px;height:5px;background:repeating-linear-gradient(90deg,var(--viiva-2) 0 1px,transparent 1px 24px);pointer-events:none}
 section.ch:first-of-type{border-top:0;margin-top:0}
+section.ch:first-of-type::before{display:none}
 .band{height:120px;margin:4px 0 18px;background:center 55%/cover no-repeat;position:relative;filter:saturate(.6) brightness(.7);
   border:1px solid var(--viiva-2)}
 .band::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,18,14,.85),rgba(3,18,14,.2) 70%),
   repeating-linear-gradient(to bottom,rgba(255,255,255,.04) 0 1px,rgba(0,0,0,0) 1px 4px)}
 h2{font:400 26px/1.2 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:6px 0 16px;display:flex;gap:14px;align-items:baseline}
-h2 .no{font-size:14px;color:var(--yo);background:var(--korostus);padding:3px 7px 2px;letter-spacing:.06em;transform:translateY(-3px)}
+h2 .no{font-size:14px;color:var(--yo);background:var(--korostus);padding:3px 10px 2px;letter-spacing:.04em;transform:translateY(-3px);
+  clip-path:polygon(4px 0,100% 0,calc(100% - 4px) 100%,0 100%)}
 h3{font:400 18px var(--display);letter-spacing:.06em;text-transform:uppercase;margin:30px 0 12px;color:var(--korostus-kirkas)}
 main ol,main ul{margin:0 0 16px;padding-left:22px;max-width:72ch;color:var(--sumu)}
 main li{margin:5px 0}
@@ -150,7 +161,7 @@ html[lang="en"] main[data-l="en"],html[lang="fi"] main[data-l="fi"]{display:bloc
     <div class="brand"><span class="kanji" aria-hidden="true">峠</span><div><small>user guide</small><h1>Project Touge</h1></div></div>
     <p class="tag"><b>One gutter away from being the fastest on the touge.</b></p>
   </div>
-  <div class="stamp" aria-hidden="true">v0.20.1 BETA</div>
+  <div class="stamp" aria-hidden="true">v0.23.0 BETA</div>
 </header>
 <div class="bar"><div class="bar-in">
   <a class="mini" href="#top"><span>峠</span>Project Touge</a>

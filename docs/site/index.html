@@ -1,22 +1,29 @@
 <style>
 .land{padding:44px 0 30px}
+.land-top{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 24px}
 .land h1{font:400 clamp(30px,6vw,50px)/1.05 var(--display);letter-spacing:.03em;text-transform:uppercase;margin:0 0 12px;text-wrap:balance}
 .land h1 em{font-style:normal;color:var(--korostus-kirkas)}
 .land p.lead{max-width:60ch;color:var(--sumu);margin:0;font-size:16px}
+/* K5: 8 deg primary action cut matching 峠 */
+.cta{display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 20px;background:var(--korostus);color:var(--yo);text-decoration:none;
+  font:400 14px var(--display);letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;
+  clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+.cta:hover{background:var(--korostus-hi);color:var(--yo)}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:30px 0 26px}
-.card{display:flex;flex-direction:column;gap:8px;border:1px solid var(--viiva-2);background:var(--hiili);padding:18px 20px;text-decoration:none;color:inherit;position:relative}
-.card:hover{border-color:var(--korostus);background:var(--hiili-2)}
-.card .k{font:400 12px var(--display);letter-spacing:.14em;text-transform:uppercase;color:var(--himmea)}
-.card b{font:400 21px var(--display);letter-spacing:.05em;text-transform:uppercase;color:var(--kerma);font-weight:400}
+.card{display:flex;flex-direction:column;gap:8px;border:1px solid var(--viiva-2);border-top:3px solid var(--korostus);background:rgba(26,29,26,.92);padding:18px 20px;text-decoration:none;color:inherit;position:relative;box-shadow:inset 0 1px 0 rgba(255,255,255,.05)}
+.card:hover{border-color:var(--korostus-hi);background:var(--hiili-2)}
+.card .k{font:400 12px var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--himmea)}
+.card b{font:400 21px var(--display);letter-spacing:.04em;text-transform:uppercase;color:var(--kerma);font-weight:400}
 .card span{color:var(--sumu);font-size:14px}
-.card .go{margin-top:auto;padding-top:10px;font:400 13px var(--display);letter-spacing:.08em;color:var(--korostus-kirkas);text-transform:uppercase}
+.card .go{margin-top:auto;padding-top:10px;font:400 13px var(--display);letter-spacing:.04em;color:var(--korostus-kirkas);text-transform:uppercase}
 .card .lng{font-size:13px;color:var(--himmea)}
 .card .lng a{position:relative;z-index:1}
 .land .note{color:var(--himmea);font-size:13.5px;max-width:70ch}
-.files{border-top:1px solid var(--viiva);padding:30px 0 10px}
-.files h2{font:400 22px/1.25 var(--display);letter-spacing:.05em;text-transform:uppercase;margin:0 0 6px}
+.files{position:relative;border-top:1px solid var(--viiva-2);padding:30px 0 10px}
+.files::before{content:"";position:absolute;left:0;right:0;top:-1px;height:5px;background:repeating-linear-gradient(90deg,var(--viiva-2) 0 1px,transparent 1px 24px);pointer-events:none}
+.files h2{font:400 22px/1.25 var(--display);letter-spacing:.04em;text-transform:uppercase;margin:0 0 6px}
 .files p.sub{color:var(--sumu);margin:0 0 16px;max-width:70ch}
-.tree{font:400 14px/1.75 var(--body);background:var(--hiili);border:1px solid var(--viiva-2);padding:16px 18px;overflow-x:auto;color:var(--sumu);white-space:pre;margin:0}
+.tree{font:400 14px/1.75 var(--body);background:rgba(26,29,26,.92);border:1px solid var(--viiva-2);padding:16px 18px;overflow-x:auto;color:var(--sumu);white-space:pre;margin:0}
 .tree b{color:var(--kerma);font-weight:500}
 .tree i{font-style:normal;color:var(--himmea)}
 .rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin:16px 0 0}
@@ -26,8 +33,13 @@
 .rule code{font:500 13px var(--body);color:var(--kerma);overflow-wrap:anywhere}
 </style>
 <section class="land">
-  <h1>Project Touge <em>guides</em></h1>
-  <p class="lead">Everything about Touge in one place: how to use it, how to share what you make, and how CarX Street really calculates your car.</p>
+  <div class="land-top">
+    <div>
+      <h1>Project Touge <em>guides</em></h1>
+      <p class="lead">Everything about Touge in one place: how to use it, how to share what you make, and how CarX Street really calculates your car.</p>
+    </div>
+    <a class="cta" href="https://github.com/aaturaty/project-touge/releases/latest">Download latest</a>
+  </div>
   <div class="cards">
     <a class="card" href="guide/index.html"><span class="k">01 · Using Touge</span><b>User guide</b><span>Page by page with screenshots: build, tune, time and analyse, settings and your data.</span><span class="go">Open →</span></a>
     <a class="card" href="sharing/index.html"><span class="k">02 · Friends and ghosts</span><b>Sharing</b><span>Share tunes, presets, routes and runs, and race a friend's run as a ghost.</span><span class="go">Open →</span></a>
@@ -36,15 +48,15 @@
   <p class="note">The user guide has a FI / EN switch at the top. The Tuning Bible is also <a href="tuning-bible/fi/index.html">in Finnish</a>. Get Project Touge from the <a href="https://github.com/aaturaty/project-touge/releases/latest">latest release</a>.</p>
 </section>
 <section class="files" id="new">
-  <h2>New in 0.20.1</h2>
-  <p class="sub">Highlights in 0.20.1, everything since 0.16. The whole list is in the <a href="https://github.com/aaturaty/project-touge/blob/main/CHANGELOG.md">changelog</a>.</p>
+  <h2>New in 0.23</h2>
+  <p class="sub">Highlights in 0.23 beta (plus 0.21–0.22). The whole list is in the <a href="https://github.com/aaturaty/project-touge/blob/main/CHANGELOG.md">changelog</a>.</p>
   <div class="rules">
-    <div class="rule"><b>Build Wizard</b><span>Enter the build you already have, or let the model build the car step by step and see the estimated time gain between builds. <a href="guide/index.html#en-34-build-with-the-model">Guide 3.4</a></span></div>
-    <div class="rule"><b>Car character ◐</b><span>Tune › Chassis shows balance, rotation, wheelspin, roll, inner-wheel load and bump-stop travel live while you drag. Base setup solves chassis and diff per car. <a href="guide/index.html#en-52-adjust">Guide 5.2</a></span></div>
-    <div class="rule"><b>Race engineer ◐</b><span>Up to three concrete changes for your exact car, and after your next runs: Helped, Trade-off or Did not help, sorted by the seconds a symptom costs. <a href="guide/index.html#en-51-symptom">Guide 5.1</a></span></div>
-    <div class="rule"><b>My view cockpit</b><span>Your own sliders, widgets and monitors on one page, with an Auto-Focus Lens on the last slider you touched. <a href="guide/index.html#en-55-my-view">Guide 5.5</a></span></div>
-    <div class="rule"><b>Second monitor</b><span>Drive follows the car live: gap, next split, you and the ghost on the map. The F8 timer window covers one-monitor setups. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
-    <div class="rule"><b>Presets and physics</b><span>Built-in presets are Model and CalcX by StepUnique. Game physics runs on Touge's own Rust implementation and no longer needs the game's files. <a href="guide/index.html#en-41-presets">Guide 4.1</a></span></div>
+    <div class="rule"><b>90s JDM theme &amp; 2.5D S1 routes</b><span>Static sage topo backdrop, 8° primary actions, and 2.5D route silhouettes showing elevation in Build, Drive and Share cards. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
+    <div class="rule"><b>Chassis MFD &amp; live charts ◐</b><span>Unified MFD bezel with LIVE / HOLD, mechanical detent sliders, two-group Character card, live Body Roll and draggable Alignment Jig. <a href="guide/index.html#en-52-adjust">Guide 5.2</a></span></div>
+    <div class="rule"><b>Upgraded HUD &amp; 300 px COMPACT</b><span>Status lights, startup self-test, centre-zero gap bar, route strip with splits, consistent sodium/sage colours and a 300 px COMPACT mode. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
+    <div class="rule"><b>Sticky minimap &amp; Corner CAD ◐</b><span>Analyse keeps a pinned minimap (Follow / Full) while you scroll and draws a three-phase corner CAD trace with turn angle. <a href="guide/index.html#en-62-analyse">Guide 6.2</a></span></div>
+    <div class="rule"><b>Share Card &amp; paddock tools</b><span>Exported setup cards carry the S1 route plate and honest timing stamp (TIMED IN GAME vs ◐ MODEL SPEC); Overview adds SET stamps and a cassette setup shelf. <a href="sharing/index.html">Sharing</a></span></div>
+    <div class="rule"><b>Race engineer &amp; all-car board</b><span>Corner noise limits calibrate from your own timed runs, Apply walks you to the exact game page, and the leaderboard shows every car. <a href="guide/index.html#en-51-symptom">Guide 5.1</a></span></div>
   </div>
 </section>
 <section class="files" id="files">

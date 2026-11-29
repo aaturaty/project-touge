@@ -96,11 +96,11 @@ Reittilistassa ovat ensin pelissä todennetut reitit ja omat reittisi. Valitse s
 ![Syötä olemassa oleva buildi](img/fi/04-enter-from-game.webp)
 
 1. Avaa CarX Streetissä auton **Part Setup** ja ota kuvakaappaus jokaisesta sivusta: moottori, vaihteisto, kori ja aero, jousitus, renkaat ja Component features.
-2. Liitä kuvat **Ctrl+V**:llä, pudota ne laatikkoon tai käytä **Valitse tiedostot**. Kuvat luetaan omalla koneellasi eikä niitä tallenneta. Kuvista luetut rivit korvaavat pohja-arvot; pohjana on tämän auton edellinen setup, jos sellainen on.
-3. Tai syötä buildi käsin. Kaikki rivit pysyvät näkyvissä pelin järjestyksessä: moottori **Hae moottoria…** -haulla ja osat yhdellä napautuksella tasoriviltä (S Stock, St Street, Sp Sport, R Racing, E Elite, U Ultimate, P Prototype), vaihteiston välitykset sellaisinaan kuin peli ne näyttää, korisarja, jousitus etu ja taka rinnakkain sekä renkaat muodossa **leveys / profiili / vanne** edessä ja takana. Osiot, joihin et koske, pitävät mallin arvot.
-4. Tarkista osien alla olevasta kohdasta **Perustiedot** **Weight**, **Weight Distribution in Front** ja **Center of Mass Height** pelistä. Ne ovat osien jälkeen, koska moottori ja vaihteisto muuttavat painoa. Nämä kolme lukemaa ratkaisevat, miten auto mallinnetaan, joten ne kannattaa kopioida tarkasti.
-5. **Tarkista**-rivi listaa pelin järjestyksessä kaiken, mitä Touge ei saanut luettua tai mistä se on epävarma.
-6. Anna buildille nimi ja paina alhaalla **Tallenna** (tai **Ctrl+S**). Tallennus avaa Säädä-sivun. Jos tallennus sanoo **Tallennettu vain selaimeen**, Touge-ohjelma ei ollut käynnissä: setup on tallessa tässä ikkunassa, ja **Vie kaikki setupit** siirtää sen tiedostoon.
+1. Liitä kuvat **Ctrl+V**:llä, pudota ne laatikkoon tai käytä **Valitse tiedostot**. Kuvat luetaan omalla koneellasi eikä niitä tallenneta. Kuvista luetut rivit korvaavat pohja-arvot; pohjana on tämän auton edellinen setup, jos sellainen on.
+1. Tai syötä buildi käsin. Vaiheet ovat kortteja pelin järjestyksessä; kortin otsakkeessa on yhden rivin yhteenveto (moottori, vaihteisto, massa, renkaat). Moottori on auki ensin, ja kuvien lukemisen jälkeen aukeaa jokainen kortti, jossa on luettuja tai epävarmoja rivejä; **Avaa kaikki** avaa kaikki, ja yläpuolen vaihelinkit hyppäävät korttiin ja avaavat sen. Sisällä: moottori **Hae moottoria…** -haulla ja osat yhdellä napautuksella tasoriviltä (S Stock, St Street, Sp Sport, R Racing, E Elite, U Ultimate, P Prototype), vaihteiston välitykset sellaisinaan kuin peli ne näyttää, korisarja, jousitus etu ja taka rinnakkain sekä renkaat muodossa **leveys / profiili / vanne** edessä ja takana. Osiot, joihin et koske, pitävät mallin arvot.
+1. Tarkista osien alla olevasta kohdasta **Perustiedot** **Weight**, **Weight Distribution in Front** ja **Center of Mass Height** pelistä. Ne ovat osien jälkeen, koska moottori ja vaihteisto muuttavat painoa. Nämä kolme lukemaa ratkaisevat, miten auto mallinnetaan, joten ne kannattaa kopioida tarkasti.
+1. **Tarkista**-rivi listaa pelin järjestyksessä kaiken, mitä Touge ei saanut luettua tai mistä se on epävarma.
+1. Anna buildille nimi ja paina alhaalla **Tallenna** (tai **Ctrl+S**). Tallennus avaa Säädä-sivun. Jos tallennus sanoo **Tallennettu vain selaimeen**, Touge-ohjelma ei ollut käynnissä: setup on tallessa tässä ikkunassa, ja **Vie kaikki setupit** siirtää sen tiedostoon.
 
 Tästä eteenpäin Säädä-välilehti käsittelee *sinun* buildiasi, ei malliautoa.
 
@@ -138,9 +138,9 @@ Vaiherivi näyttää valintasi jokaisen vaiheen alla (**Oma**, **Oletukset** tai
 
 **Tulos.**
 
-![Tulos: arvioitu aikavoitto, valittu buildi ja ehdokkaat](img/fi/05c-wizard-result.webp)
+![Tulos: mallin aikaero, valittu buildi ja ehdokkaat](img/fi/05c-wizard-result.webp)
 
-- **Arvioitu aikavoitto** reitillä vakiorenkaisiin vakioautoon (tai tallennettuun buildiisi tai edelliseen tulokseen) verrattuna. Se on buildien välinen ero, ei kierrosaikaennuste, ja sivu sanoo sen: oikeat ajat ovat Ajanotto-välilehdellä. **Aseta vertailukohdaksi** tekee tästä buildista sen, johon myöhempiä tuloksia verrataan.
+- **Mallin aikaero** reitillä vakiorenkaisiin vakioautoon (tai tallennettuun buildiisi tai edelliseen tulokseen) verrattuna. Se on buildien välinen ero, ei kierrosaikaennuste, ja sivu sanoo sen: oikeat ajat ovat Ajanotto-välilehdellä. **Aseta vertailukohdaksi** tekee tästä buildista sen, johon myöhempiä tuloksia verrataan.
 - **Valittu buildi** listaa auton ja luokan, moottorin, voimansiirron, korin ja aeron sekä renkaat, ja massan, tehon, 0–100 km/h ja painojakauman.
 - **Ehdokkaat** listaa parhaat moottorin ja vaihteiston yhdistelmät paremmuusjärjestyksessä. **Valitse** vaihtaa toiseen, ja **Näytä kaikki moottorit** listaa loput.
 - **← Muokkaa valintoja** palaa vaiheisiin. Nimeä buildi ja paina **Tallenna ja siirry 02 Säädä -sivulle**.
@@ -217,6 +217,7 @@ Paina **Ctrl+S** (tai yläpalkin **Tallenna**). Ensimmäinen tallennus kysyy nim
 - Valitse auto **Kaikki autot** -listasta, niin näet vain sen setupit, hae nimellä tai autolla ja lajittele minkä tahansa sarakkeen mukaan. **Paras ajo** laskee vain maaliin ajetut ajot setupin reitillä.
 - Napsauta setuppia, niin se näkyy oikealla: ensin **Avaa**, **Monista** ja **Nimeä uudelleen** (F2), sitten teho ja paino, moottori, vaihteisto, renkaat ja ajojen määrä sekä ero avoimeen setupiin. Tuplaklikkaus tai **Enter** avaa setupin, ja Ctrl- tai Shift-napsautus valitsee useita. **Poista** (Del) siirtää ensin **Roskakoriin**.
 - **Tuo…**, **Vie…** ja **Roskakori** ovat valikkoja: tuo tiedosto tai liitetty teksti, vie valitut tai kaikki setupit ja palauta poistetut.
+- Kun setupeja on enintään 12, taulukon yllä on **kasettihylly**: jokaisella setupilla oma selkä, jossa ovat auto ja **REV**-numero. Klikkaus valitsee setupin ja tuplaklikkaus avaa sen, kuten rivillä. Jokainen tallennus setupin päälle nostaa sen REV-numeroa (R01, R02…), joten näet, mikä versio on auki.
 - Setup-valikon **Tuo tune…** lukee tunepohjan tai tunetaulukon uudeksi setupiksi (ks. [3.3](#33-tuo-tune-tiedostosta)).
 
 Setupit tallentuvat Project Touge -kansioon tiedostoina, ja niistä jää päivätyt varmuuskopiot. Jos Touge käynnistyy tyhjällä sivulla (uusi kone tai siirretty kansio) mutta löytää tallennetut setupisi, se avaa uusimman.
@@ -240,37 +241,38 @@ Preset muuttaa käytettäessä **vain ne osat, jotka se kattaa**: alustan ja dif
 
 ## 5. Säädä: korjaa se mitä tunnet
 
-Säädä-välilehdellä on neljä näkymää: **Oire**, **Säädä** ja **Yleiskuva** siinä järjestyksessä, jossa niitä yleensä tarvitsee, sekä **Oma näkymä**, jossa ovat itse valitsemasi liukurit ja luvut. Säädä-näkymällä on oma **Näkymä**-valikko (**Vain säädöt**, **Perus**, **Laaja**), joka päättää, kuinka paljon yksityiskohtia siinä näet; Perus on hyvä alku. Oire ja Yleiskuva näyttävät aina kaiken. Kun autolla on oma buildi tai tallennettu setup, Säädä-välilehti aukeaa Yleiskuvaan. Ilman autoa Säädä näyttää **Valitse auto** -napin.
+Säädä-välilehdellä on kolme näkymää: **Oire**, **Säädä** ja **Yleiskuva**, siinä järjestyksessä, jossa niitä yleensä tarvitsee. Säädä-näkymän kansiorivin oikeassa reunassa on valitsin: **Kaikki** näyttää kaikki säädöt kansioittain, **Oma näkymä** vain itse valitsemasi liukurit ja luvut (5.5). Touge muistaa valintasi. Säädä-näkymällä on myös oma **Näkymä**-valikko (**Vain säädöt**, **Perus**, **Laaja**), joka päättää, kuinka paljon yksityiskohtia siinä näet; Perus on hyvä alku. Oire ja Yleiskuva näyttävät aina kaiken. Kun autolla on oma buildi tai tallennettu setup, Säädä-välilehti aukeaa Yleiskuvaan. Ilman autoa Säädä näyttää **Valitse auto** -napin.
 
-**Preset**-valitsin on ylhäällä: **Malli** on Tougen oma tulos ja **CalcX by StepUnique** yhteisölaskurin kaavat; presetin vaihto korvaa alustan ja diffin arvot. Omat presetit ovat listan lopussa. Jokaisen Säädä-sivun alareunan **Edellinen**- ja **Seuraava**-napit kulkevat järjestyksessä **Oire → Osat → Alusta → Välitykset → Muut → Yleiskuva**, ja **Valmis · tallenna** on Yleiskuvassa. Kun Säädä toimii mallin autolla, yläreunan rivi kertoo sen, ja **Syötä buildi** vie Rakenna-välilehdelle syöttämään oman. Liukureissa on merkit pelin liukurien rajoista, joten näet, paljonko tilaa on jäljellä.
+**Preset**-valitsin on ylhäällä: **Malli** on Tougen oma tulos ja **CalcX by StepUnique** yhteisölaskurin kaavat; presetin vaihto korvaa alustan ja diffin arvot. Omat presetit ovat listan lopussa. Säädä- ja Yleiskuva-sivujen alareunan **Edellinen**- ja **Seuraava**-napit kulkevat järjestyksessä **Osat → Alusta → Välitykset → Muut → Yleiskuva**, ja **Valmis · tallenna** on Yleiskuvassa. Kun Säädä toimii mallin autolla, yläreunan rivi kertoo sen, ja **Syötä buildi** vie Rakenna-välilehdelle syöttämään oman. Liukureissa on merkit pelin liukurien rajoista, joten näet, paljonko tilaa on jäljellä.
 
 ### 5.1 Oire
 
 ![Oire](img/fi/10-symptom.webp)
 
-1. Valitse, missä kohtaa mutkaa auto käyttäytyy väärin: **Jarrutus**, **Sisääntulo**, **Keskikohta** vai **Ulostulo**.
-2. Valitse oire, joka vastaa tuntumaa, esimerkiksi *Sisääntulo – aliohjaa*. Mutkakuva näyttää, missä se tapahtuu.
-3. **Mitä muuttuu** aukeaa listan viereen. Uutta 0.20:ssa: sen ylin kortti **Tälle autolle ja setupille ◐** antaa enintään kolme konkreettista muutosta *sinun* autollesi ja setupillesi, yhden kustakin ryhmästä (jouset ja vakaajat, geometria, diffi, renkaat/jarrut/aero, vaimentimet). Jokainen on yksi pelin askel, ja siinä näkyvät vanha → uusi arvo, vaikutus oireeseen ja **sivuvaikutukset** muihin luonnemittareihin (sisääntulon kierto, ulostulon sutiminen, korin kallistus, sisäpyörän kuorma). Muutosta, joka katkeaisi liukurin rajaan, tai alle 0,22:n diffilukkoa ei koskaan ehdoteta.
-4. Paina **Käytä** sen muutoksen kohdalla, jota haluat kokeilla. Touge noudattaa yksi muutos kerrallaan -sääntöä, joten voit kellottaa ajon ennen seuraavaa, ja jokaisen muutoksen voi kumota.
-5. Korttien alla **choriso's Tuning Bible** antaa taustan: mitä kokeilla ensin ja sitten, ja linkit lukuihin. **Varalla: yleiset säännöt** avaa vanhemman sääntöpohjaisen listan sille tapaukselle, ettei autokohtainen siirto sovi. **Mitä muutos tekee** piirtää vaikutuksen mutkan vaiheen yli, ja **Vaimentimet: jos koet tämän** antaa vaimenninkorjauksen, jossa ovat **Käytä** ja **Näytä säädin**.
+Oire vastaa yhteen kysymykseen kerrallaan: mitä auto tekee, mitä muutan ensin ja auttoiko se.
 
-![Mitä muuttuu: kolme muutosta tälle autolle, kullakin sivuvaikutuksensa](img/fi/17-what-changes.webp)
+1. **Ensimmäinen kortti.** Jos muutosta testataan, sen tulos **Auttoiko muutos?** on aina sivun ensimmäinen asia. Kun testiä ei ole ja olet kellottanut ajoja, **Aloita tästä** kertoo oireen, joka maksoi viime ajossa eniten, ja **Näytä korjaus** avaa sen.
+1. **Valitse, missä se tapahtuu.** Yksi välilehtirivi: **Jarrutus**, **Sisääntulo**, **Keskikohta**, **Ulostulo** ja **Koko auto** (yleinen ali- tai yliohjaus, töyssyt ja reunakivet, suora). **!** Koko auto -välilehdessä tarkoittaa, että pohjavara on alle 10 mm; välilehti kertoo sen oireiden yläpuolella.
+1. **Valitse oire**, joka vastaa tuntumaa, esimerkiksi *Sisääntulo – aliohjaa*.
+1. **Yksi vastaus.** Alla oleva kortti näyttää yhden ensin kokeiltavan muutoksen: vanha → uusi arvo, vaikutus oireeseen, sivuvaikutukset ja yksi **Käytä**. Se tulee **kilpainsinööriltä ◐** (tämän auton penkkimalli); jos kilpainsinöörillä ei ole siirtoa tälle autolle, kortti käyttää yleistä oiresääntöä ja kertoo sen. **Diffi**-merkitty oire vastaa ensin diffisäännöllä, ja kilpainsinöörin alustasiirrot sille ovat kohdassa **Miksi › Alustasiirrot**. **N muuta vaihtoehtoa** on taitettuna. Pieni mutkakuva näyttää oireen.
+1. **Käytä** vaihtaa yhden arvon ja kortti muuttuu **Testissä**-kortiksi: aseta arvo pelissä, kellota ajo, ja Touge kertoo sivun ylälaidassa, auttoiko se. Yksi muutos kerrallaan on aina päällä; **Ohita testi** pitää muutoksen, sulkee kortin ja päästää jatkamaan ilman ajoa, ja **Kumoa** perii muutoksen.
+1. **Miksi** (kiinni, kunnes avaat) kokoaa perustelut välilehdille: **Tuning Bible** (chorison mitä kokeilla ensin ja sitten, linkkeineen), **Jousitus** (mitä muutos tekee mutkan vaiheessa), **Vaimentimet**, **Yleissäännöt** (sääntöpohjainen lista), **Miksi nämä** ja **Ajostasi**. Miksi-paneelissa ei ole omia Käytä-nappeja.
 
-**Auto pohjaa tai pomppii töyssyissä?** Yläreunan rivi näyttää puskurivaran edessä ja takana. Kun se on alle 10 mm, **pohjaa**-merkki varoittaa ennen muuta.
+![Vastauskortti: yksi muutos kokeiltavaksi ensin, kaksi muuta vaihtoehtoa ja Miksi-paneeli](img/fi/17-what-changes.webp)
 
-**Ajostasi: kilpainsinööri (◐, uutta 0.20:ssa).** Kun olet kellottanut ajoja nykyisellä autolla, Oire-näkymä listaa ajoissasi toistuneet oireet:
+**Ajostasi: kilpainsinööri (◐).** Kun olet kellottanut ajoja nykyisellä autolla, koko lista toistuneista oireista on kohdassa **Miksi › Ajostasi** (ja taitettuna oireiden alla ennen kuin valitset oireen):
 
 - Oireet on **järjestetty niiden maksamien sekuntien mukaan**, ja kallein on merkitty **Aloita tästä**. Rivillä näkyy menetetty aika ja monessako mutkassa oire toistui (esimerkiksi *0,45 s · 8/26 mutkaa*).
 - Aliohjausta verrataan **omiin ajoihisi tällä autolla**, ei kiinteään rajaan.
 - **Ajovirheeseen** menetetyt mutkat (kosketus, myöhäinen jarrutus, tiukempi linja, vähintään 0,10 s menetetty) listataan erikseen eikä niitä lasketa auton oireeksi. Vain yhdessä mutkassa näkynyt oire ohjaa katsomaan linjaasi Analysoi-näkymästä.
 - Ehdotukset painottavat **mutkan vaihetta ja nopeutta**: hitaissa mutkissa mekaaninen pito ja diffi, nopeissa vakaajat ja jouset, ei vaimentimia apeksissa eikä jarrujakoa ulostulossa.
-- **Auttoiko muutos?** Kun olet ottanut ehdotetun muutoksen käyttöön ja ajanut, Touge yhdistää enintään viisi kellotettua ajoa ennen ja jälkeen samoilla arvoilla. Kortti kertoo **Auttoi**, **Kompromissi** tai **Ei auttanut** ja tarjoaa **Pidä muutos**, **Pidä ja ota toinen askel** (kun oire yhä toistuu), **Kumoa** tai **Kumoa ja kokeile vaihtoehto #2**. **Seuraavaksi**-palkki näyttää avoimen kokeen, kunnes olet ajanut sen.
+- **Auttoiko muutos?** Kun olet ottanut ehdotetun muutoksen käyttöön ja ajanut, Touge vertaa kellotettuja ajojasi ennen ja jälkeen samoilla arvoilla. Kilpainsinööri arvioi muutoksen **niissä mutkissa, joihin se vaikuttaa** (oireen mutkat, muuten mutkaluokat: hiusneulat, keskinopeat ja nopeat mutkat, suorat), ei pelkällä kierrosajalla: jokainen luokka kertoo *selvästi nopeampi*, *selvästi hitaampi* tai *alle kohinan*, ja luokan kohinarajan. Täysi tuomio vaatii **2 ajoa ennen ja 3 jälkeen**; vähemmillä ajoilla kortti näyttää vain suunnan (◐). Kortti kertoo **Auttoi**, **Kompromissi** (nopeampi yhdessä luokassa, hitaampi toisessa), **Nopeampi, oire jäi** (selvästi nopeampi jossain mutkaluokassa, mutta oire ei vähentynyt) tai **Ei auttanut** ja tarjoaa **Pidä muutos**, **Pidä ja ota toinen askel** (kun oire yhä toistuu), **Kumoa** tai **Kumoa ja kokeile vaihtoehto #2**. **Seuraavaksi**-palkki näyttää avoimen kokeen, kunnes olet ajanut sen.
+- **Paketti.** Jos muutit pelissä monta arvoa kerralla, kortti arvioi ne yhtenä **pakettina** ja listaa sen arvot: mitkä todennäköisimmin tekivät mitatun eron ja miksi (◐, jako arvojen kesken tulee mallista; mitattu ero kuuluu koko paketille). Arvot, jotka vetävät samoja mutkia samaan suuntaan, ovat yhdellä rivillä merkinnällä *ei erotettavissa*.
+- **Auton muistikirja.** Jokainen arvioitu muutos kirjataan tämän auton muistikirjaan (**Data\Tunes\Notebook**): mitä muuttui, vaikutus mutkaluokittain ja kuinka varma tulos on (● täysi tuomio, ◐ vain suunta). Ehdotukset suosivat suuntia, jotka toimivat sinulla, ja kokeillut, auttamattomat suunnat tulevat viimeisinä; vain ●-rivit ohjaavat niitä. Tuomion alla oleva **Tuntuma (valinnainen)** -kenttä tallentaa lyhyen huomion siitä, miltä auto tuntui; Enter tai kentästä poistuminen tallentaa sen. Oire-sivun alalaidan **Muistikirja (N) ›** avaa koko muistikirjan **Ajanotto › Muistikirja** -näkymään (6.5), ja ”kokeiltu ennen” -rivillä on **Avaa muistikirjassa**.
 - **Kokeillut muutokset** listaa tämän auton päätökset (pidetty, toinen askel, kumottu) myös uudelleenkäynnistyksen jälkeen, ja muutokset, jotka eivät auttaneet, listataan kyseisen oireen viimeisiksi. **Nollaa kokeillut tältä autolta** tyhjentää listan.
 - Ajo, jossa auto on rajoittimella ylimmällä vaihteella tai matalilla kierroksilla mutkien pohjilla, ehdottaa **välitysten** muutosta ja vie Säädä › Välitykset -näkymään.
 
-Jos olet muuttanut arvoja ajon jälkeen, huomautus kertoo sen: havainnot kuvaavat ajon arvoja, kunnes kellotat uudet.
-
-**Koko auto** oikealla kattaa oireet, jotka eivät liity yhteen mutkan vaiheeseen: yleinen ali- tai yliohjaus, pomppiminen kuopissa, reunakivissä ja guttereissa sekä rajoitin tai kiihtyvyyden puute suorilla.
+Jos olet muuttanut arvoja ajon jälkeen, huomautus kertoo sen: havainnot kuvaavat ajon arvoja, kunnes kellotat uudet. Aikajana, sivunapit ja Lisäsäädöt eivät näy Oire-näkymässä; ne ovat Säädä-näkymässä. Säädä-, Yleiskuva- ja Oma näkymä -tiloissa valitsemasi oire näkyy yhtenä rivinä: ehdotettu muutos, **Käytä** ja **Avaa Oire**.
 
 Alareunan **Auto tuntuu hyvältä?** -rivi vie **Yleiskuvaan**, jossa näet kaikki arvot, tai Säädä-näkymään, jos tiedät jo, mitä haluat muuttaa.
 
@@ -295,18 +297,19 @@ Säädä näyttää jokaisen säädön liukurina. Siinä on neljä välilehteä:
 ![Säädä: Alusta](img/fi/11-adjust-chassis.webp)
 
 - **Akseli** valitsee **Etu**, **Taka** tai **Molemmat**.
-- **Säädöt** (vasen): **Yleiset** taittuu yhden rivin yhteenvedoksi (paino, etupaino, jarrujako, rengaspaineet). **Jouset** ja **Kallistuksenvakaajat** ovat ensin auki, sitten **Vaimentimet**, **Jousen pituus** sekä **Camber ja toe** pelin järjestyksessä. Avaa ryhmän alta **Miten tämä toimii**, niin näet mekanismin. Jousen pituuden liukurit näyttävät puskurialueen, ja jokainen liukuri liikkuu ja pysähtyy kuten pelin oma liukuri.
+- **Säädöt** (vasen): **Yleiset** taittuu yhden rivin yhteenvedoksi (paino, etupaino, jarrujako, rengaspaineet). **Jouset** ovat ensin auki ja **Jousen pituus** heti niiden alla, sitten **Kallistuksenvakaajat** (auki), **Vaimentimet** sekä **Camber ja toe**. Avaa ryhmän alta **Miten tämä toimii**, niin näet mekanismin. Jousen pituuden liukurit näyttävät puskurialueen, ja jokainen liukuri liikkuu ja pysähtyy kuten pelin oma liukuri.
 - **Luonne ja tasapaino** (oikea): ylhäällä ovat **monitorisi** ja kaksi välilehteä:
-  - **Luonne ◐** (uutta 0.20:ssa) näyttää, miten setupisi muuttaa autoa kuudella pelin fysiikkapenkillä tälle autolle mitatulla piirteellä: mutkan keskikohdan tasapaino, sisääntulon kierto, ulostulon sutiminen, korin kallistus, sisäpyörän kuorma ja matka puskuriin. Palkit seuraavat vetoa reaaliajassa, merkki näyttää tämän Säädä-istunnon lähtökohdan, ja **sisääntulo / keskikohta / ulostulo** -kaavio piirtää saman mutkan vaiheittain.
+  - **Luonne ◐** (uutta 0.20:ssa) näyttää, miten setupisi muuttaa autoa kuudella pelin fysiikkapenkillä tälle autolle mitatulla piirteellä: mutkan keskikohdan tasapaino, sisääntulon kierto, ulostulon sutiminen, korin kallistus, sisäpyörän kuorma ja matka puskuriin. Rivit ovat kahdessa ryhmässä, **Mutkan vaiheet** (sisääntulo, keskikohta, ulostulo) ja **Alusta** (kallistus, sisäpyörä, puskurivara). Palkit seuraavat vetoa reaaliajassa: keskiviiva on tämän Säädä-käynnin lähtökohta, palkki muutos nyt ja ohut merkki mallin oma setup.
+  - Oikea sarake on yksi mittaristoyksikkö: monitorisi ovat MFD-ruutuja, ja otsikon **LIVE / HOLD** valitsee, mihin liukurit ja Luonne vertaavat. **LIVE** vertaa tämän säätökerran alkuun; **HOLD** lukitsee nykyiset arvot, jotta voit kokeilla useaa liukuria niitä vastaan. **Palauta** palaa silti säätökerran alkuun, ja tallennus, preset tai auton vaihto vapauttaa lukituksen. Liukurin uran alla himmeät tikit merkitsevät askeleet.
   - **Tasapaino ja arvot** pitää jousituksen arvot (vaimennussuhteet, kallistusgradientti, kallistusjäykkyys, jousituksen taajuus), **LLTD**-palkin sekä jousten, hitaan bumpin ja nopean bumpin etu-/taka-**tasapainomittarit**. Vedä LLTD-palkkia tai mittarin viivaa siirtääksesi etu-/takajakoa niin, että kokonaisjäykkyys säilyy.
 
 ![Tasapaino ja arvot](img/fi/84-balance-numbers.webp)
 
-**Perusalusta luonteesta ◐** (luonnekaavion alla) ratkaisee autolle perusalustan ja diffin sen omasta fysiikkamallista: puskurilattia, diffin esijännitys enintään 3 % vetomomentista sekä jouset ja vaimentimet skaalattuna buildin painoon, joten saman auton raskas ja kevyt buildi pitävät saman luonteen. Se pitää itse tekemäsi säädöt, ja tallennetussa setupissa se jättää arvot lukituiksi, ellet paina **Ehdota myös tallennettuihin arvoihin**. Ehdotus listaa, mitä autossa muuttuu, ja jokaisen pelin arvon vanha → uusi; **Ota käyttöön** ottaa sen ja **Kumoa** tuo arvosi takaisin.
+**Perusalusta luonteesta ◐** (luonnekaavion alla) ratkaisee autolle perusalustan ja diffin sen omasta fysiikkamallista: puskurilattia sekä jouset ja vaimentimet skaalattuna buildin painoon, joten saman auton raskas ja kevyt buildi pitävät saman luonteen. Se pitää itse tekemäsi säädöt, ja tallennetussa setupissa se jättää arvot lukituiksi, ellet paina **Ehdota myös tallennettuihin arvoihin**. Ehdotus listaa, mitä autossa muuttuu, ja jokaisen pelin arvon vanha → uusi; **Ota käyttöön** ottaa sen ja **Kumoa** tuo arvosi takaisin.
 
 ![Perusalusta luonteesta: ehdotetut muutokset nykyiseen setupiin](img/fi/85-base-setup.webp)
 
-- **Tallenna presetiksi** säilyttää tämän alustan presettinä, jonka voi valita myöhemmin uudelleen (kaikki presettisi ovat Setupit-ikkunan **Presetit**-välilehdellä, [4.1](#41-presetit)). **Lue kuvasta** täyttää arvot kuvakaappauksesta.
+- Säädöt-otsakkeessa ovat **Akseli** (Etu, Taka, Molemmat), muutosmäärä ja **Lisää**-valikko. Siinä **Tallenna presetiksi** säilyttää tämän alustan presettinä, jonka voi valita myöhemmin uudelleen (kaikki presettisi ovat Setupit-ikkunan **Presetit**-välilehdellä, [4.1](#41-presetit)). **Lue kuvasta** täyttää arvot kuvakaappauksesta.
 - Reittiasetus LLTD-tavoite on poistettu 0.20:ssa: sen taustataulukko oli ristiriidassa myöhempien fysiikkakokeiden kanssa, joten reittiaika ei enää riipu siitä.
 
 **Mitä malli käytti.** Alustassa ja Välityksissä on rivi, kuten *Laskettu osilla 305/30 R17 · BM13 1.3L R (DX8) · 920 kg · 50,0 %*: renkaat, moottori, massa ja etupaino, joilla laskenta tehtiin. Kun vaihdat sen jälkeen renkaita, moottoria tai sen osia, rivi muuttuu keltaiseksi (**Osat muuttuneet laskennan jälkeen**), ja välitykset tai alustan arvot ovat vanhentuneet. **Laske uudelleen** laskee ne uudelleen nykyisillä osilla. Välityksissä se korvaa omat välitysmuutoksesi; Alustassa se korvaa omat alustamuutoksesi, ja **Kumoa** palauttaa ne.
@@ -324,10 +327,12 @@ Säädä näyttää jokaisen säädön liukurina. Siinä on neljä välilehteä:
 - Raahaa **◂ 1–3 ▸ -nappia**, niin koko alue siirtyy kerralla.
 - Raahaa alareunan **päätypalkkia**, niin porrastus muuttuu: se pää liikkuu ja toinen pysyy, ja välissä olevat vaihteet säilyttävät suhteensa.
 - **Tiivistä** ja **Harvenna** kiristävät tai harventavat aluetta: sen ylin vaihde pysyy ja alemmat siirtyvät sitä kohti tai siitä pois. Näet muutoksen ennen kuin otat sen käyttöön.
-- **Molemmat**, **Kierrokset** ja **Vetovoima** valitsevat kaaviot. Vetovoima näyttää jokaisen vaihteen vedon nopeuden mukaan pitorajan kanssa; **Kiihdytä** toistaa täyskaasukiihdytyksen vaihteiden läpi.
+- **Molemmat**, **Kierrokset** ja **Vetovoima** valitsevat kaaviot. Vetovoima näyttää jokaisen vaihteen vedon nopeuden mukaan pitorajan kanssa; **Kiihdytä** toistaa täyskaasukiihdytyksen vaihteiden läpi. Sen vieressä pieni valo välähtää jokaisessa mallin vaihtopisteessä (◐); valo pysyy pois, kun Windows vähentää liikettä.
 - Kaavion alla isot luvut ovat pelin välityssuhteet, ja niiden alla kokonaisvälitys ja kierrospudotus.
-- **Vetopyörästöllä** on oma leveä liukurinsa kaavion alla. Oikealla ovat **välitysprofiili** ja tiivis **vaihtoaika**. **Vaikutus** kertoo huippunopeuden, 0–100 km/h, kuinka moni vaihto osuu tehoalueelle ja kunkin vaihdon kierrospudotuksen.
+- **Vetopyörästöllä** on oma leveä liukurinsa kaavion alla. Oikealla ovat **välitysprofiili** ja tiivis **vaihtoaika**. **Vaikutus** kertoo kaksi huippunopeutta (tällä reitillä ja pitkällä tasaisella suoralla), 0–100 km/h, kuinka moni vaihto osuu tehoalueelle, ja yhden **Portaat ja pudotukset** -taulukon, jossa on kunkin vaihdon porras (vaihde / seuraava, viitemuodon kanssa) ja kierrospudotus rajoittimelta.
+- **Rajoitin reitillä** varoittaa, kun ylin vaihde loppuu ennen reitin nopeinta pätkää. Pelimittauksin mitatuilla reiteillä tavoitekaista tulee niistä (●); muilla reiteillä Touge käyttää omia ajojasi tällä autolla tällä reitillä: niiden huippu × 1,04–1,06 (◐). Solun alla oleva rivi kertoo lähteen: *pelimittaus*, *omat ajot* tai *malli*. Mittaamattomalla reitillä ilman ajoja kaistaa ei ole.
 - **Diffi** on alempana: kaasulukko, jarrulukko ja esijännitys. Raahaa pyöräkuvan kaaria tai käytä liukureita.
+- **Preloadin tuntumaikkuna ◐**: diffin alla Touge näyttää preload-alueen, joka sopii auton vetoakselin kuormaan (0–P_max), ja preload-liukuri varjostaa sen yläpuolisen osan. Ikkunan yli auto aliohjaa tiukoissa mutkissa enemmän. Preload on tuntumasäätö: Touge ei väitä sille kierrosaikavaikutusta, ja itse asettamasi arvo säilyy. Jos nostolukitus (preload + jarrulukko × moottorijarrutus) on autolle matala, näkyy **Perä voi hermostua kaasua nostettaessa ◐**: nosta ensin jarrulukkoa, sitten preloadia ikkunan sisällä. Varoitus koskee takavetoisia (natiivisimulaatio, ei pelitestattu).
 - Muutokset päivittävät reittiajan itsestään (paina yläpalkin **Tallenna**, niin ne säilyvät); **Nollaa** palauttaa alkuperäiset välitykset.
 
 **Muut**
@@ -350,7 +355,9 @@ Yleiskuva on lista, jota seuraat peli auki Tougen vieressä.
 4. **Seuraava**-nappi alhaalla vie seuraavalle sivulle.
 5. **Tarkista pelistä** -rivit (paino, etupaino) ovat lukemia: kirjoita pelin luku Tougeen, niin malli vastaa autoasi.
 
-**Jaa buildi kuvana** tekee buildista kuvan jaettavaksi; voit lisätä oman bannerin ja vetää ja zoomata sen paikalleen. **Lue kuvasta** lukee Part Setup -kuvakaappauksen takaisin. Leikepöytänappi kopioi listan tekstinä.
+Merkityn rivin arvon vieressä näkyy pieni **SET**-leima. Tilarivin alla silta **TOUGE — SET N VALUES — GAME** laskee vielä asetettavat arvot ja sulkeutuu muotoon **ALL SET IN GAME**, kun sivu on valmis.
+
+**Jaa buildi kuvana** tekee buildista kuvan jaettavaksi; voit lisätä oman bannerin ja vetää ja zoomata sen paikalleen. Kuvan alarivillä ovat reitin 2.5D-siluetti pituuksineen ja korkeuseroineen sekä ajanottoleima: **TIMED IN GAME** vain pelikellolla ajetulle ajolle, muuten **◐ MANUAL TIME** tai **◐ MODEL SPEC**. Pelikellolla ajettu ennätys saa **PERSONAL BEST** -tarran. **Lue kuvasta** lukee Part Setup -kuvakaappauksen takaisin. Leikepöytänappi kopioi listan tekstinä.
 
 ### 5.4 Näkymät ja raahaus
 
@@ -364,7 +371,7 @@ Yleiskuva on lista, jota seuraat peli auki Tougen vieressä.
 
 ![Laaja näkymä: Alusta](img/fi/16-view-advanced.webp)
 
-**Laaja**-tasolla sarakkeen B kaavio seuraa avaamaasi ryhmää: jouset, jousen pituus, vakaajat, vaimentimet tai camber ja toe.
+**Laaja**-tasolla sarakkeen B kaavio seuraa avaamaasi ryhmää: jouset, jousen pituus, vakaajat, vaimentimet tai camber ja toe. Jousilla, vakaajilla ja vaimentimilla se alkaa **tilanne**näkymällä: valitse **Jarru**, **Jarrumutka**, **Kääntö**, **Apeksi** tai **Ulostulo** ja vedä etuosuuskaaviota (tai käytä siinä nuolinäppäimiä) liikkuaksesi ajassa; auto, pyöräkuormat ja vaimentimen piste seuraavat. Vakaajilla mukana on kori takaa 2 g:n mutkassa (kallistus piirretty ×4) ja kallistusjäykkyyden etu/taka-jako. Camber ja toe näyttävät pyörät edestä ja ylhäältä rinnakkain, ja toe-in näkyy edessä leikkaavina säteinä; **Esikatsele 1,5 g:n mutkan kallistus** ◐ piirtää camberin tiehen nähden mutkassa.
 
 **Paneelien siirto.** Paneeleja, joiden otsikossa on **⠿-kahva**, voi siirtää. Vedä kahvasta toiseen sarakkeeseen tai alas alariville, niin paneeli levenee koko leveydelle. Kahvan napsautus (tai Enter) avaa valikon, jossa ovat samat siirrot ja **Palauta oletusjärjestys**. **–** pienentää paneelin ja **×** piilottaa sen. Järjestys muistetaan näkymäkohtaisesti.
 
@@ -378,7 +385,8 @@ Yleiskuva on lista, jota seuraat peli auki Tougen vieressä.
 | Paino, etupaino, vetopyörästö, vaihtoaika | rivin liukuria | sama kuin − ja + |
 | Alusta · Luonne ja tasapaino › Tasapaino ja arvot · **LLTD** | palkkia | siirtää vakaajien etu–taka-jakoa kokonaisjäykkyys ennallaan |
 | Alusta · **Tasapainokaavio** | viivaa | siirtää jousten tai vaimentimien etu–taka-jakoa akselien summa ennallaan |
-| Camber ja toe -kaavio (Laaja) | pyörää | edestä-kuvassa kallistaa camberia, ylhäältä-kuvassa kääntää toeta |
+| Camber ja toe -kaavio (Laaja) | pyörää tai sen nuppia | edestä-kuvassa kallistaa camberia, ylhäältä-kuvassa kääntää toeta; **Shift** = hienosäätö, nuolinäppäimet 0,1° |
+| Tilanne · etuosuuskaavio (Laaja) | missä tahansa kaaviossa | liikkuu tilanteessa ajassa |
 | Välitykset · sahakaavio | vaihteen ympyrää, aluenappia, päätypalkkeja | ks. Välitykset yllä |
 | Välitykset · diffi | kaaria | ulompi kaari kaasulukko, sisempi jarrulukko |
 | Paneelit | ⠿-kahvaa | siirtää paneelin |
@@ -393,12 +401,12 @@ Arvot siirtyvät pelilistaan, kun päästät irti, ja mallin aika päivittyy pii
 
 ![Oma näkymä](img/fi/70-my-view.webp)
 
-**Oma näkymä** kokoaa eniten käyttämäsi liukurit, luvut ja kaaviot yhdelle sivulle, omaksi säätöohjaamoksesi. Se on sama kaikille autoille, joten joka kerta säätämäsi liukurit ovat aina samassa paikassa.
+**Oma näkymä** kokoaa eniten käyttämäsi liukurit, luvut ja kaaviot yhdelle sivulle, omaksi säätöohjaamoksesi. Avaa se Säädä-näkymän kansiorivin oikeasta reunasta valinnalla **Oma näkymä**; **Kaikki** tuo kansiot takaisin. Se on sama kaikille autoille, joten joka kerta säätämäsi liukurit ovat aina samassa paikassa.
 
 - Vasemmalla olevat **Omat liukurit** toimivat kuten Säädä-näkymän liukurit. Oletuksena niissä ovat jouset, kallistuksenvakaajat, hitaan bumpin vaimentimet, diffin lukot, vetopyörästö ja vanteiden offsetit. Liukurin voi lisätä tai poistaa sen nastasta.
 - Oikean palstan yläosan **Omat monitorit** ovat lukurivi, jota seuraat, esimerkiksi mallin vertailuaika, kallistusjäykkyyden etuosuus, kallistusgradientti, jousituksen taajuus ja huippunopeus. Sama rivi näkyy Säädä-näkymän Luonne ja tasapaino -palstan yläosassa.
 - Alla olevat **widgetit** ovat isommat kuvat: **Auton luonne ◐**, **Tasapaino ja arvot**, matala **Välitykset · saha** -kaavio ja **Diffin lukko** -kortti, jonka kaaria voi raahata.
-- **Automaattinen linssi** seuraa viimeksi koskemaasi liukuria ja näyttää luvut, joita se liikuttaa, joten yksi näkymä riittää säätäessä: jouset ja vakaajat näyttävät kallistusgradientin, jousituksen taajuuden ja kallistusjäykkyyden etuosuuden; vaimentimet puristuksen voimakäyrän ja vaimennussuhteet; jousen pituus puskurivaran; diffin liukurit lukkojaon ja esijännityksen 3 %:n rajaa vasten; vetopyörästö rajoittimen ylimmällä vaihteella ja huippunopeuden; offsetit renkaan tilan lokasuojan sisällä.
+- **Automaattinen linssi** seuraa viimeksi koskemaasi liukuria ja näyttää luvut, joita se liikuttaa, joten yksi näkymä riittää säätäessä: jouset ja vakaajat näyttävät kallistusgradientin, jousituksen taajuuden ja kallistusjäykkyyden etuosuuden; vaimentimet puristuksen voimakäyrän ja vaimennussuhteet; jousen pituus puskurivaran; diffin liukurit lukkojaon ja esijännityksen; vetopyörästö rajoittimen ylimmällä vaihteella ja huippunopeuden; offsetit renkaan tilan lokasuojan sisällä.
 - Lisää liukuri painamalla sen rivin nastaa Säädä-näkymässä.
 - **Muokkaa** avaa listan kaikesta, mitä voit lisätä, ryhmiteltynä **Toiminnot**, **Widgetit** ja **Monitorit**. Ruksaa haluamasi, poista **×**:llä ja vedä ⠿-kahvasta (tai käytä sen päällä nuolinäppäimiä) muuttaaksesi järjestystä. **Palauta oletus** tuo aloitusvalikoiman takaisin, ja **Valmis** sulkee muokkauksen.
 
@@ -408,16 +416,18 @@ Arvot siirtyvät pelilistaan, kun päästät irti, ja mallin aika päivittyy pii
 
 ### 6.1 Aja
 
-Aja mahtuu yhdelle ruudulle kolmeen sarakkeeseen: vasemmalla kello ja sen väliajat, keskellä reittikartta ja viimeisimmät ajosi, oikealla valmiustarkistus. Niiden yllä oleva **istuntorivi** sisältää reitin, **Aja vastaan** -valinnan (auton ennätys, reitin ennätys kaikilla autoilla, mediaaniajo tai malli), auton ja setupin sekä ennätyksen, mediaanin ja ajojen määrän. **Ajanoton asetukset** on rivin oikeassa päässä.
+Aja mahtuu yhdelle ruudulle kolmeen sarakkeeseen: vasemmalla kello ja sen väliajat, keskellä reittikartta ja viimeisimmät ajosi (**Tämä auto** tai **Kaikki autot**; Kaikki autot vertaa reitin ennätykseen ja nimeää auton joka rivillä), oikealla valmiustarkistus. Niiden yllä oleva **istuntorivi** sisältää reitin, **Aja vastaan** -valinnan (auton ennätys, reitin ennätys kaikilla autoilla, mediaaniajo tai malli), auton ja setupin sekä ennätyksen, mediaanin ja ajojen määrän. **Ajanoton asetukset** on rivin oikeassa päässä.
 
-**Valmis ajanottoon?** Aja tarkistaa ennen lähtöä, mitä ajanotto tarvitsee: pelikellon, näytönlukijan, ikkunatilan, ohjaimen ja vapaan levytilan. Versiosta 0.20 alkaen se ei enää kysy pelin kansiota eikä tiedostoja. Listalla ovat vain rivit, jotka vaativat jotain, ja jokaisessa on nappi, joka korjaa asian tai vie oikeaan paikkaan; muut kootaan yhdelle riville, esimerkiksi **4 tarkistusta kunnossa**. Jos peliä ei löydy, kello kertoo sen, ja **Ajanotto käsin** käynnistää sovelluksen oman sekuntikellon. Samat rivit ovat kohdassa Asetukset › Ajanotto.
+**Ensimmäinen ajo.** Kunnes ensimmäinen ajosi on maalissa, Aja avautuu yhdellä **Ensimmäinen ajo** -kortilla kellon yläpuolella: **1 Valitse auto** (**Valitse auto** vie sivulle 01 Rakenna), **2 Käynnistä pelikello** (**Käynnistä pelikello**) ja **3 Aja** (avaa CarX, pysähdy lähtöön ja paina **F9**, maaliviivalla **F11**). Jokainen askel saa ✓-merkin itsestään, kun se on tehty, ja kolmas askel seuraa kelloa: odottaa peliä, valmiina, ajo käynnissä. Ensimmäisen valmiin ajon jälkeen kortti poistuu pysyvästi.
+
+**Valmis ajanottoon?** Aja tarkistaa ennen lähtöä, mitä ajanotto tarvitsee: pelikellon, näytönlukijan, ikkunatilan, ohjaimen, vapaan levytilan, voiko Touge tallentaa Data-kansioonsa ja jäikö jokin datatiedosto lukematta. Versiosta 0.20 alkaen se ei enää kysy pelin kansiota eikä tiedostoja. Listalla ovat vain rivit, jotka vaativat jotain, ja jokaisessa on nappi, joka korjaa asian tai vie oikeaan paikkaan; muut kootaan yhdelle riville, esimerkiksi **4 tarkistusta kunnossa**. Jos peliä ei löydy, kello kertoo sen, ja **Ajanotto käsin** käynnistää sovelluksen oman sekuntikellon. Samat rivit ovat kohdassa Asetukset › Ajanotto.
 
 ![Valmis ajanottoon?](img/fi/76-readiness.webp)
 
 1. Valitse reitti istuntoriviltä. Kartta ja väliajat seuraavat sitä.
-2. Avaa CarX Street reunattomassa ikkunassa oletus-HUD:lla ja aja lähtöön. Touge lukee nopeusmittarin ja minikartan näytöltä, joten niiden pitää näkyä.
-3. Pysähdy lähtöön ja paina **F9** (tai opettamaasi ohjaimen nappia). Kello lähtee, kun auto liikkuu, ja autosplit merkitsee osuudet.
-4. **F10** splittaa käsin, **F11** on maali. **Väli** käyttää sovelluksen omaa sekuntikelloa, kun pelikello ei ole käynnissä.
+1. Avaa CarX Street reunattomassa ikkunassa oletus-HUD:lla ja aja lähtöön. Touge lukee nopeusmittarin ja minikartan näytöltä, joten niiden pitää näkyä.
+1. Pysähdy lähtöön ja paina **F9** (tai opettamaasi ohjaimen nappia). Kello lähtee, kun auto liikkuu, ja autosplit merkitsee osuudet.
+1. **F10** splittaa käsin, **F11** on maali. **Väli** käyttää sovelluksen omaa sekuntikelloa, kun pelikello ei ole käynnissä.
 
 **Ajon aikana** iso luku on erosi siihen ajoon, jota vastaan ajat, ja väliaikojen välissä se seuraa autoa (autosplitin kohdasta, tai pelin matkamittarista, kun vertailuajoa ei vielä ole). **Splitti**-nappi kertoo seuraavan väliaikapisteen nimen, ja viimeisellä se on **Maali**. Jokaisella väliajalla on listassa reitin antama nimi, etäisyys, aika ja ero. Kartalla täytetty piste olet sinä ja katkoviivarengas on vertailuajo samalla hetkellä. Jaetun haamun ero näkyy kellon alla.
 
@@ -431,9 +441,17 @@ Aja mahtuu yhdelle ruudulle kolmeen sarakkeeseen: vasemmalla kello ja sen välia
 
 ![Tuloskortti](img/fi/78-result-card.webp)
 
-Kartan alla **Viimeisimmät ajot tällä reitillä** listaa viimeiset ajosi: aika, ero ennätykseen, setup ja miten ajo päättyi (Maali tai Keskeytyi jossain väliajassa). **Analysoi** avaa yhden, **Kaikki Analysoissa** listan. Kun sinulla on maaliin ajettu ajo, sivun alarivi tarjoaa seuraavaksi askeleeksi **Analysoi ajo N**.
+**Autokortti.** Pikanäppäinten alla kellon tyylinen kortti näyttää auton ja setupin, joille seuraava ajo tallentuu, sekä tehon, massan, etupainon ja vedon. Valitse siitä toinen tallennettu setup ennen lähtöä, niin ajoa ei kellota väärällä autolla. Kortti on lukittu kellon käydessä.
+
+Kartan alla on kaksi välilehteä: **Viimeisimmät ajot tällä reitillä** listaa viimeiset ajosi (aika, ero ennätykseen, setup ja miten ajo päättyi, Maali tai Keskeytyi jossain väliajassa), ja **Tulostaulu** järjestää maaliin ajetut ajosi (ks. 6.2). **Analysoi** avaa yhden, **Kaikki Analysoissa** listan. Kun sinulla on maaliin ajettu ajo, sivun alarivi tarjoaa seuraavaksi askeleeksi **Analysoi ajo N**.
+
+**Ajon poisto.** Viimeisimpien ajojen rivin **Poista** poistaa ajon, ja **Kumoa** tuo sen takaisin 9 sekunnin ajan. Sen jälkeen ajo odottaa roskakorissa 30 päivää: listan otsikon **Roskakori · N** näyttää poistetut ajot (aika, reitti, setup ja montako päivää on jäljellä), ja **Palauta** tuo ajon takaisin datoineen ja analyyseineen. Ajon numeroa ei anneta uudelle ajolle. Poistettu ajo lähtee myös tulostaulusta, Analysoista ja muistikirjasta. Selainversiossa (ilman Touge-ohjelmaa) on vain 9 sekunnin Kumoa.
+
+**Glance.** **Avaa Glance** Aja-näkymän istuntorivillä (tai **G** Ajanotto-välilehdellä tai Asetukset › Ajanotto) avaa pienen toisen ikkunan pelin viereen tai toiselle näytölle: kello ja ero, splitit, avoimen testin eteneminen (ennen 2 · jälkeen 3), seuraava askel ja viimeisin tuomio. Ilman avointa testiä siinä näkyy viimeisin ajo ja mikä muuttui edellisestä ajosta. Ikkuna aukeaa siihen paikkaan ja kokoon, mihin sen jätit, eikä vie fokusta pelistä. Otsakkeen **Pidä päällimmäisenä** pitää sen reunattoman tai ikkunoidun pelin päällä, ja valinta muistetaan; exclusive fullscreen peittää sen silti. Jos Touge ei ole vielä lukenut uusinta ajoasi, Glance kertoo sen eikä näytä vanhaa askelta tuoreena. Tougen sulkeminen sulkee myös Glancen.
 
 Pelikello käynnistyy itsestään, kun Touge on auki, ja sen pieni ajastinikkuna pysyy pelin päällä. **F8** piilottaa ja tuo sen takaisin, **Ctrl+F8** siirtää sitä. Jos ikkunassa lukee **PELIÄ EI LÖYDY**, Touge ei näe pelin HUD:ia; F8 tai ikkunan **X** piilottaa sen.
+
+Ajastinikkunassa on tilavalot **READY ARMED RUN PAUSE FIN** (nykyinen palaa), kello sekä ero ennätykseen tai haamuun merkinnällä **AHEAD ▶** tai **◀ BEHIND**. Yläreunan palkki kasvaa oikealle, kun olet edellä, ja vasemmalle, kun olet jäljessä, ja reittinauha näyttää splittien tikit ja auton paikan. Avautuessaan ikkuna tekee lyhyen valotestin. **Kompakti** (ikkunan ▭-nappi tai **Aikaikkunan koko** kohdassa Asetukset › Ajanotto) pienentää sen 300 px:iin, jolloin näkyvät vain palkki, valot, kello ja ero; Touge muistaa valinnan ja ikkunan paikan.
 
 **chorison vertailuajo.** Nopein North Touge v2 -ajo (6:07,36, RX-7 FD) tulee Tougen mukana haamuna, joten voit kisata ja verrata sitä vastaan ensimmäisestä ajosta alkaen. Kuten kaikki jaetut ajot, se on merkitty vahvistamattomaksi (ks. [8.5](#85-reitit-ja-haamut)).
 
@@ -453,7 +471,7 @@ Aja-, Analysoi- ja Reitit-välilehtien vieressä oleva tila kertoo, mitä pelike
 
 ![Tulostaulu](img/fi/22-leaderboard.webp)
 
-Tulostaulu on nyt Analysoin mutkataulukon välilehti (ks. 6.3): ennätys, mediaani, viimeisten viiden keskiarvo ja kehitys, **Top 10** autoineen ja setupeineen, **Kehitys ajojärjestyksessä** ja **Autot ja setupit** rinnakkain.
+Tulostaulu on välilehti Ajossa kartan alla ja Analysoin mutkataulukossa (ks. 6.3): ennätys, mediaani, viimeisten viiden keskiarvo ja kehitys, **Top 10** autoineen ja setupeineen, **Kehitys ajojärjestyksessä** ja **Autot ja setupit** rinnakkain. **Näytä kaikki ajat** listaa kaikki maaliin ajetut ajot top 10:n sijaan. Se on reitin kaikkien aikojen taulu: oletuksena **Kaikki autot**, ja auto-sarake kertoo, millä autolla kukin aika on ajettu; avoimen auton nimellä varustettu nappi rajaa taulun siihen autoon, ja valinta muistetaan.
 
 ### 6.3 Analysoi
 
@@ -464,7 +482,7 @@ Avaa maaliin päättyneen ajon jälkeen **Analysoi**. Se vertaa ajoa omaan ennä
 - Ylhäällä on sama **istuntorivi** kuin Ajassa: reitti, katsottava **Ajo**, **Vertailu**, autosuodatin, ero ja saatavilla oleva aika. Reitin voi vaihtaa tästä palaamatta Ajaan.
 - **Kartta** värittää jokaisen mutkan vihreäksi (nopeampi) tai punaiseksi (hitaampi) kuin vertailu, ja reitti käännetään täyttämään kartta-alue. Sen alla **mutkanauha** näyttää saman palkkeina, ja **aikaero**- ja **nopeus**-käyrät jatkuvat samalla matka-akselilla.
 - Vie hiiri mutkan päälle missä tahansa (nauha, kartta, lista tai käyrä), niin sama mutka korostuu kaikissa.
-- Oikeassa sarakkeessa ovat tuomio, **Seuraavaksi** (yksi asia: harjoittele mutkaa **Avaa mutka** -napilla, tai, kun auton oire toistuu ajoissasi, **Kokeile säätöä** samalla yhdellä muutoksella, jonka oireneuvoja antaa, ja **Avaa Säädä**, joka avaa sen oireen), **Missä tämä ajo hävisi aikaa** ja **Tavoite**. Kun iso kartta vierii pois näkyvistä, sarakkeen yläosaan jää pieni kartta.
+- Oikeassa sarakkeessa ovat tuomio, **Seuraavaksi** (yksi asia: harjoittele mutkaa **Avaa mutka** -napilla, tai, kun auton oire toistuu ajoissasi, **Kokeile säätöä** samalla yhdellä muutoksella, jonka oireneuvoja antaa, ja **Avaa Säädä**, joka avaa sen oireen), **Missä tämä ajo hävisi aikaa** ja **Tavoite**. Otsikon **Eniten hävisit mediaanille** yllä pieni **mutkaleima** piirtää ajon pahimman mutkan reitin geometriasta kääntökulmineen, kolmine vaiheineen (jarrutus, sisääntulo, ulostulo) ja apexeineen, ja merkitsee punaisella vaiheen, joka hävisi mediaanille eniten (◐). Kun iso kartta vierii pois näkyvistä, sarakkeen yläosaan välilehtipalkin alle jää pieni kartta. Sen piste seuraa kaaviota, jonka päällä hiiri on, katkoviivarengas vertailuajoa, ja vieressä ovat mutka, matka, molemmat nopeudet ja ero. **Seuraa** zoomaa pisteen ympärille ja **Koko** näyttää koko reitin; Touge muistaa valinnan. **↑ Kartta** tai klikkaus pieneen karttaan vierittää takaisin isoon karttaan ja valitsee pisteen kohdalla olevan mutkan.
 - Kun ajo on sama kuin vertailu (esimerkiksi ainoa ajosi), Analysoi näyttää ajon omat luvut ja ehdottaa vertailua mediaaniin tai toiseen ajoon ±0,00-sarakkeen sijaan.
 
 ![Nopeus reitillä](img/fi/26-speed-on-route.webp)
@@ -477,13 +495,13 @@ Avaa maaliin päättyneen ajon jälkeen **Analysoi**. Se vertaa ajoa omaan ennä
 
 ![Ajovertailu](img/fi/29-run-comparison.webp)
 
-Kun A ja B on ajettu eri setupeilla, **Mikä muuttui A:n ja B:n välillä** listaa eroavat pelin arvot aikaeron vieressä.
+**Lisäkanavat: vaihde, kierrokset ja syötteet** aukeaa heti käyrien alta. Sen alla **Ajon tiedot** (aluksi suljettuna) sisältää kolme välilehteä: **Harjoittelu** (mutkat, joissa mediaaniajosi häviää eniten parhaalle; merkitse mutka **Harjoiteltu**, kun olet työstänyt sitä), **Tämä ajo** (valitun ajon mutkataulukko) ja **Mikä muuttui**: kun A ja B on ajettu eri setupeilla, se listaa eroavat pelin arvot aikaeron vieressä.
 
 ![Viimeisin ajo](img/fi/77-latest-run.webp)
 
 Sen alla **viimeisimmän ajon** kortti kertoo ajon sanoin, ja **Seuraavaksi** nimeää yhden asian: yleensä mutkan, jota kannattaa harjoitella ensin (**Avaa mutka** zoomaa suoraan siihen), tai setupin muutoksen, kun sama kuvio toistuu ajoissasi (**Avaa Säädä**).
 
-**Mutkat, ajot ja malli** on yksi taulukko käyrien alla, aluksi suljettuna. Sen välilehdet vaihtavat sisällön: **Harjoittelu** (mutkat, joissa mediaaniajosi häviää eniten parhaalle; merkitse mutka **Harjoiteltu**, kun olet työstänyt sitä), **Tämä ajo** (valitun ajon mutkataulukko), **Kaikki mutkat** (aika ja mediaaninopeudet jokaisen mutkan läpi), **Splitit**, **Malli ja peli** (mistä reittimalli saa mutkasäteensä ja miten mallin aika vertautuu ajoihisi) ja **Tulostaulu**. Häviöiden alla oleva **Avaa taulukko** vie suoraan siihen.
+**Mutkat, ajot ja malli** on yksi taulukko käyrien alla, aluksi suljettuna. Sen välilehdet vaihtavat sisällön: **Kaikki mutkat** (aika ja mediaaninopeudet jokaisen mutkan läpi), **Splitit**, **Malli ja peli** (mistä reittimalli saa mutkasäteensä ja miten mallin aika vertautuu ajoihisi) ja **Tulostaulu**. Häviöiden alla oleva **Avaa taulukko** vie suoraan siihen.
 
 ![Harjoituslista](img/fi/24-practice.webp)
 
@@ -517,6 +535,14 @@ Kirjoita **Kuvaus** (mistä lähtö alkaa, vaaralliset mutkat, missä gutterit t
 
 Omat reittisi tallentuvat `Routes`-kansioon.
 
+### 6.5 Muistikirja
+
+**Muistikirja** on Ajanoton neljäs välilehti Reittien vieressä. Se listaa jokaisen setupmuutoksen, jonka tämän auton muistikirja on arvioinut, uusin ensin: mitä muutit, tuomio mutkaluokittain (● täysi tuomio, ◐ arvio tai suunta), kierroksen mediaaniero ja **Tuntuma**-huomiosi, jonka voit kirjoittaa tai muokata suoraan siinä. Avaa se myös Analysoi-näkymän **Päivitä**-napin vierestä (**Avaa muistikirjassa**) tai Oire-sivun muistikirjalinkistä.
+
+- **Suodattimet**: reitti (nykyinen tai kaikki reitit), muuttunut säätö, **Täysi**- tai **Arvio**-tuomiot ja rivit, joilla on tuntumahuomio. Touge muistaa ne; **Tyhjennä suodattimet** näyttää taas kaiken.
+- **A → B → A**: kun muutit arvoa ja myöhemmin samalla reitillä takaisin, rivit näytetään parina. Ne ovat kaksi erillistä tuomiota rinnakkain, eivät yksi yhdistetty testi.
+- **Palauta** puolella A (ennen) tai B (jälkeen) ottaa sen setupin takaisin. Se **ei koskaan ylikirjoita tallennettua setuppia**: jos silloin käyttämässäsi setupissa on yhä samat arvot, Touge avaa sen; muuten se tekee uuden setupin nimellä *setupin nimi · run N*, ja **Kumoa** siirtää uuden setupin roskakoriin ja avaa edellisen taas. Ajoihin ei tallenneta rengaskokoa, joten palautus pitää nykyiset renkaat ja kertoo sen.
+
 ## 7. Asetukset ja ohje
 
 ![Asetukset](img/fi/30-settings.webp)
@@ -547,6 +573,7 @@ Omat reittisi tallentuvat `Routes`-kansioon.
 | Ctrl+O | Setupit-ikkuna (Setupit ja Presetit) |
 | F9 · F10 · F11 | Pelikello: aloita, splitti, maali |
 | F8 · Ctrl+F8 | Ajastinikkuna: näytä tai piilota, siirrä |
+| G | Glance-ikkuna: avaa tai sulje (Ajanotto) |
 | F1 | Ohje |
 
 ## 8. Tunejen, reittien ja ajojen jakaminen
@@ -657,7 +684,7 @@ Jaettua aikaa ei voi todentaa, joten haamut merkitään vahvistamattomiksi (**un
 
 Project Touge on yksi kansio. Kaikki, mitä se tallentaa, jää sen sisälle: jaettavat kansioon `Shared`, kaikki muu kansioon `Data` (uutta 0.13:ssa):
 
-```text
+```
 Project Touge\
 ├─ Project Touge.exe     koko ohjelma
 ├─ README.txt
@@ -666,10 +693,12 @@ Project Touge\
 └─ Data\                 kaikki, mitä Touge pitää itsellään
    ├─ settings.json      ikkunan, ajanoton ja lukijan asetukset
    ├─ Tunes\             setupit, presetit, muistiinpanot ja kalibroinnit
-   │  └─ History\        automaattinen varmuuskopio, yksi päivässä 14 päivän ajan
+   │  ├─ History\        automaattinen varmuuskopio, yksi päivässä 14 päivän ajan
+   │  └─ Notebook\       auton muistikirja, yksi per auto
    ├─ Routes\            kuusi mukana tulevaa reittiä ja omasi
    ├─ Runs\              kellotetut ajot ja niiden analyysi, kansio per reitti
-   │  └─ Ghosts\         lisäämäsi haamut
+   │  ├─ Ghosts\         lisäämäsi haamut
+   │  └─ <reitti>\Deleted\ poistamasi ajot, säilyvät 30 päivää palautusta varten
    ├─ Logs\              liitä nämä, kun ilmoitat ongelmasta
    │  └─ Reader\         näytönlukijan lokit; minikarttakuvat vain, jos tallennus on päällä
    ├─ Cache\             väliaikaiset tiedostot (yleensä tyhjä)
@@ -681,6 +710,10 @@ Project Touge\
 - **Päivitys säilyttää kaiken.** 0.13:n ensimmäinen käynnistys siirtää tunesi, ajosi, reittisi ja asetuksesi kansioon `Data` ja kirjaa jokaisen siirron tiedostoon `Data\Logs\migration.txt`. Mitään ei poisteta, tiedostot joita Touge ei enää lue menevät kansioon `Data\Legacy`, eikä vanhempi versio osaa lukea uutta kansiota.
 - **Aiemmat versiot vain luetaan.** Ensimmäisellä käynnistyksellä Touge etsii aiempaa Project Tougea viereisistä kansioista sekä Työpöydältä, Latauksista ja Tiedostoista ja kopioi datasi sieltä. Vanha kansio jää ennalleen.
 - **Peliin ei kosketa.** Touge ei kirjoita peliin eikä sen kansioon, eikä Pelin fysiikka tarvitse 0.20:sta alkaen pelistä yhtään tiedostoa.
+
+**Varmuuskopion palautus.** Touge pitää tallessa setupien, ajoaikojen ja sovellusdatan edellisen tallennuksen sekä yhden kopion päivässä kansiossa `History`. **Asetukset › Data ja varmuuskopiot › Palauta varmuuskopiosta** listaa ne tiedostoittain päiväyksen, koon ja setupien tai ajojen määrän kanssa. **Palauta** tallentaa ensin nykyisen tiedoston kopioksi (`… .before-restore-<aika>.json`), joten mitään ei häviä ja voit palata siihen, ja lataa sitten kopion ja sivun uudelleen. Tiedostot, joita Touge ei voinut lukea, on otettu talteen `.broken`-kopioina ja listattu samaan paikkaan; valmiustarkistus kertoo niistä ja vie listaan.
+
+**◐ Ei vielä tiedostossa.** Merkki näkyy Setup-napin vieressä, kun muutos odottaa kirjoitusta Data-kansioon tai viimeisin tallennus epäonnistui. Muutos on tallessa ikkunassa ja Touge yrittää uudelleen; merkki häviää, kun tiedosto on kirjoitettu. Klikkaus avaa Asetukset › Data ja varmuuskopiot.
 
 **Päivitys**: paina **Update now** tai korvaa `Project Touge.exe` ja pidä kansiot `Data` ja `Shared` (ks. [Päivitys versiosta 0.9.x](#1-ennen-kuin-aloitat)). **Siirto tai varmuuskopio**: kopioi koko kansio. **Poisto**: poista kansio, ja halutessasi myös yllä mainittu välimuistikansio.
 

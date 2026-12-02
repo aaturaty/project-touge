@@ -85,7 +85,7 @@ Etsi ensin jako ja vasta sitten kokonaisjäykkyys. Aloita auton akseliväliin so
 
 Toimiva vakaajasetup pätee vain sen auton omilla jousilla ja renkailla, koska jouset ja raide ovat osa samaa kallistusjäykkyyttä. Jos vaihdat jouset, siirrä vakaajia niin, että jako pysyy.
 
-**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä):** pehmeä etu ja jäykkä taka oli nopein. Takavakaajan pehmennys jäykästä päästä maksoi 1–4 s, etuvakaajan jäykistys 0,7–1,2 s. Tee pehmeä keula vakaajalla, älä jousella: jäykkä etuvakaaja pehmeällä etujousella oli 1,7 s hitaampi. Tasapainomuutokset kyllästyvät: viisi samansuuntaista muutosta antoi yksitellen −2,3 s mutta yhdessä vain −1,2 s.
+**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): pehmeä etu ja jäykkä taka oli nopein. Takavakaajan pehmennys jäykästä päästä maksoi 1–4 s, etuvakaajan jäykistys 0,7–1,2 s. Tee pehmeä keula vakaajalla, älä jousella: jäykkä etuvakaaja pehmeällä etujousella oli 1,7 s hitaampi. Tasapainomuutokset kyllästyvät: viisi samansuuntaista muutosta antoi yksitellen −2,3 s mutta yhdessä vain −1,2 s.
 
 ## Varmistamatta
 

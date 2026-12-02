@@ -121,7 +121,7 @@ These symptoms come from a setup made for a car of different size. Correct them 
 
 ## Final tip
 
-On a new car, look at the wheelbase first. It tells you how far to move the bar split of a working setup, and in our experience this alone cured a nervous rear and braking understeer on every car we moved a setup to ●. Mass tells you the level of springs and dampers, and the centre of gravity the total bar stiffness.
+On a new car, look at the wheelbase first. It tells you how far to move the bar split of a working setup, and this alone has cured a nervous rear and braking understeer on every car a working setup was moved to ●. Mass tells you the level of springs and dampers, and the centre of gravity the total bar stiffness.
 
 In our experience every 10 cm of extra wheelbase has moved the working roll-stiffness split about 4 points forward, up to about 5 points ahead of the front weight share ●.
 

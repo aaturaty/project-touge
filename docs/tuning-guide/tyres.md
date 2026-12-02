@@ -117,7 +117,7 @@ A tyre choice changes the grip level of the whole car, so symptoms usually show 
 
 The widest tyre that fits inside the fender, with the lower-base-profile rim part (friction +0.08), gives the most grip. After choosing it, correct the final drive for the radius and the ride height with the spring length. Above 285 mm the simulation shows only a small further gain.
 
-**Simulation experience ◐ (Touge's simulation model, not tested in the game):** pressures 2.5 and 3.0 bar were equally fast. 3.0 → 2.0 bar was 1.2 s slower and 1.5 bar 2.6 s slower, because rolling resistance outweighed the grip gain. Lowering the rear pressure cost more than lowering the front. 265/30 R16 was 1.9 s and 285/30 R16 1.1 s slower than 325/25 R17.
+**What the simulation showed ◐** (Touge's model, not tested in the game): pressures 2.5 and 3.0 bar were equally fast. 3.0 → 2.0 bar was 1.2 s slower and 1.5 bar 2.6 s slower, because rolling resistance outweighed the grip gain. Lowering the rear pressure cost more than lowering the front. 265/30 R16 was 1.9 s and 285/30 R16 1.1 s slower than 325/25 R17.
 
 ## Not yet confirmed
 

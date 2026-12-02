@@ -117,7 +117,7 @@ Rengasvalinta muuttaa koko auton pitotasoa, joten oireet näkyvät yleensä siin
 
 Levein rengas, joka mahtuu lokasuojan sisään, matalamman perusprofiilin vanneosalla (kitka +0,08), antaa eniten pitoa. Korjaa sen valinnan jälkeen loppuvälitys säteen mukaan ja ajokorkeus jousen pituudella. Yli 285 mm:n simulaatio näyttää enää pientä lisähyötyä.
 
-**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä):** paineet 2,5 ja 3,0 bar olivat yhtä nopeat. 3,0 → 2,0 bar oli 1,2 s hitaampi ja 1,5 bar 2,6 s hitaampi, koska vierintävastus voitti pitohyödyn. Takapaineen lasku maksoi enemmän kuin etupaineen. 265/30 R16 oli 1,9 s ja 285/30 R16 1,1 s hitaampi kuin 325/25 R17.
+**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): paineet 2,5 ja 3,0 bar olivat yhtä nopeat. 3,0 → 2,0 bar oli 1,2 s hitaampi ja 1,5 bar 2,6 s hitaampi, koska vierintävastus voitti pitohyödyn. Takapaineen lasku maksoi enemmän kuin etupaineen. 265/30 R16 oli 1,9 s ja 285/30 R16 1,1 s hitaampi kuin 325/25 R17.
 
 ## Varmistamatta
 

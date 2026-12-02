@@ -121,7 +121,7 @@ Nämä oireet tulevat setupista, joka on tehty erikokoiselle autolle. Korjaa ne 
 
 ## Loppuvinkki
 
-Katso uudesta autosta ensin akseliväli. Se kertoo, kuinka paljon toimivan setupin vakaajajakoa pitää siirtää, ja kokemuksemme mukaan pelkkä tämä korjasi herkän perän ja jarrutusaliohjauksen jokaisella autolla, johon setup siirrettiin ●. Massa kertoo jousien ja vaimentimien tason, painopiste vakaajien kokonaisjäykkyyden.
+Katso uudesta autosta ensin akseliväli. Se kertoo, kuinka paljon toimivan setupin vakaajajakoa pitää siirtää, ja pelkkä tämä on korjannut herkän perän ja jarrutusaliohjauksen jokaisella autolla, johon toimiva setup siirrettiin ●. Massa kertoo jousien ja vaimentimien tason, painopiste vakaajien kokonaisjäykkyyden.
 
 Kokemuksemme mukaan jokainen 10 cm lisää akseliväliä on siirtänyt toimivaa kallistusjäykkyyden jakoa noin 4 %-yksikköä eteen, kunnes jako on noin 5 %-yksikköä etupainon osuutta edellä ●.
 

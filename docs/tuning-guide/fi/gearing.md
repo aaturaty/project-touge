@@ -28,7 +28,7 @@ Välitykset päättävät, millä kierroksilla moottori on kussakin mutkassa ja 
 
 | Muutos | Odota | Liikaa | Kokemus |
 | --- | --- | --- | --- |
-| FD ylös (lyhyempi) | Kiihtyvyys paranee joka vaihteella, ja vaihtoja tulee enemmän. | Ylin vaihde loppuu kesken suoran ja auto hakkaa rajoitinta. | ◐ Supra A90 FD 3,98 → 4,14 −1,0 ± 0,4 s (8 toistoa). |
+| FD ylös (lyhyempi) | Kiihtyvyys paranee joka vaihteella, ja vaihtoja tulee enemmän. | Ylin vaihde loppuu kesken suoran ja auto hakkaa rajoitinta. | ◐ Raskaalla urheiluautolla lyhyempi loppuvälitys (3,98 → 4,14) säästi noin sekunnin. |
 | Leveämpi tai korkeampi rengas | Halkaisija kasvaa ja kaikki vaihteet pitenevät. | Auto tuntuu tehottomalta mutkista ulos. | ◐ Integra 285/40: +0,9 s, sama FD korjattuna −1,4 s, ja profiili niin, että halkaisija pysyy: −8,4 s. |
 | Matalampi profiili | Halkaisija pienenee ja vaihteet lyhenevät. | Sama kuin FD liian ylhäällä. | ◐ Korjaa FD = vanha FD × uusi halkaisija / vanha halkaisija, niin vain rengas muuttuu. |
 | Ylin vaihde pidemmäksi | Huippunopeus nousee. | Vaihde jää käyttämättä, ja muut vaihteet harvenevat. | ● Ylin vaihde mitoitetaan reitin todelliseen huippuun (North noin 250 km/h), ja kaikki vaihteet ovat käytössä. |

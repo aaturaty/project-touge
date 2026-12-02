@@ -101,7 +101,7 @@ Aloita pituudesta: anna jousitukselle tarpeeksi joustovaraa, ettei se lyö rajoi
 
 Jousiluku on pyöräjäykkyys, joten raskaampi auto tarvitsee jäykemmän jousen samaan tuntumaan.
 
-**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä):** matalampi oli hitaampi: molemmat pituudet −15 maksoi noin 1 s, ja etu +15 toi noin 0,5 s, samaan suuntaan kuin pelissä. Jäykempi takajousi toi vähän ja pehmeämpi vei lähes sekunnin. Pehmeä etujousi jäykällä etuvakaajalla oli huono yhdistelmä (+1,7 s).
+**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): matalampi oli hitaampi: molemmat pituudet −15 maksoi noin 1 s, ja etu +15 toi noin 0,5 s, samaan suuntaan kuin pelissä. Jäykempi takajousi toi vähän ja pehmeämpi vei lähes sekunnin. Pehmeä etujousi jäykällä etuvakaajalla oli huono yhdistelmä (+1,7 s).
 
 ## Varmistamatta
 

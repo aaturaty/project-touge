@@ -29,7 +29,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | --- | --- | --- | --- |
 | Front camber more negative | A slightly sharper initial response and a few percent more mid-corner grip. | Braking gets longer and turning no longer improves. | ◐ Front 0 → −15: lateral grip +1.1 %. ◐ Front −3.5 → −2 was 0.4–0.6 s slower on two cars, −5 within noise. |
 | Rear camber more negative | The rear holds slightly better mid-corner. Rear camber helps grip more than front camber. | The rear wheels spin on exit, because traction drops. | ◐ Rear −13: lateral grip +3.4 %. ● Rear −3.3 together with other changes has worked in game. |
-| Camber towards zero | Braking and traction grip improve slightly. | Lateral grip drops and the initial response gets lazy. Positive camber clearly hurts. | ● Rear −4.3 → −3.5 together with another change was even in game. ◐ +10° −6.5 % (old run, only the direction is reliable). |
+| Camber towards zero | Braking and traction grip improve slightly. | Lateral grip drops and the initial response gets lazy. Positive camber clearly hurts. | ● Rear −4.3 → −3.5 together with another change was even in game. ◐ Positive camber (+10°) cut grip by about 6.5 %; only the direction is reliable. |
 
 ## Toe: wheel direction
 
@@ -81,7 +81,7 @@ Change camber by 0.5° and toe by 0.1° at a time, and drive the same corner in 
 
 Camber −3.5 / −3.5 has been in every setup that worked well in our in-game tests ●. On screen it looks like a lot, but at rest it is about 2–3° more positive than the number. Keep front toe at zero and rear toe at 0…+0.1, and change them only by symptom.
 
-**Simulation experience ◐ (Touge's simulation model, not tested in the game):** front camber −4.6 → 0 was 1.4 s slower, mostly in medium-speed corners, and with a stiff front bar even more (2.3 s together). −6.5 brought nothing over −4.6. So front camber is more than a finishing touch when it starts near zero. Rear camber and front toe did not show in lap time. Rear toe-in +0.3 was 0.7 s slower.
+**What the simulation showed ◐** (Touge's model, not tested in the game): front camber −4.6 → 0 was 1.4 s slower, mostly in medium-speed corners, and with a stiff front bar even more (2.3 s together). −6.5 brought nothing over −4.6. So front camber is more than a finishing touch when it starts near zero. Rear camber and front toe did not show in lap time. Rear toe-in +0.3 was 0.7 s slower.
 
 ## Not yet confirmed
 

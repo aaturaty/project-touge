@@ -12,7 +12,7 @@ Work from big to small, one change at a time, and solve a symptom with the lever
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
-Topic guides: [Anti-roll bars](anti-roll-bars.md) · [Springs](springs.md) · [Tyres](tyres.md) · [Dampers](dampers.md) · [Camber and toe](camber-and-toe.md) · [Body dimensions](body-dimensions.md) · [Differential](differential.md)
+Topic guides: [Anti-roll bars](vakaajat.md) · [Springs](jouset.md) · [Tyres](renkaat.md) · [Dampers](vaimentimet.md) · [Camber and toe](camber_toe.md) · [Body dimensions](korin_dimensiot.md) · [Differential](diffi.md)
 
 ## The biggest levers
 
@@ -55,7 +55,7 @@ The order goes from big to small, so that a later setting does not undo an earli
 1. **One change at a time.** When you change two things you do not know which one made the difference. The exception is a pair that belongs together, such as a spring and its length for the same height.
 2. **A big enough step.** One slider step splits into 20 ticks for gearing, springs, dampers, camber, toe and diff locks ●, so a gear ratio can be set to 0.4 %. The ratio the game shows is the physics ratio ●. A small step still disappears into noise. Useful steps: bar about 10 % of total stiffness or 2–4 points of split, spring length 4 mm, spring about 10 %, damper about 20 %, diff 0.05, brake balance 2 points, camber 0.5° and toe 0.1°.
 3. **The same test spot.** Drive the same corner or section in the same gear. The full lap tells you the result, a single corner tells you what the change did.
-4. **Know the noise.** In our experience runs of the same setup spread by about 0.8 s on a six-minute run ●. A difference under a second cannot be shown with one run.
+4. **Know the noise.** Runs of the same setup spread by about 0.8 s on a six-minute run ●. A difference under a second cannot be shown with one run.
 5. **Note the feel as well as the time.** Write down what the car did under braking, at turn-in, mid-corner and on exit, not only the time. The Symptom view on Touge's Tune tab uses the same four phases.
 6. **The whole lap decides.** A change is better only if it shortens the lap or makes the car clearly easier to control. Improving one measure, such as steady-circle grip, can slow the lap: rear toe-in raised circle grip 2–4 % but the lap got slower ◐.
 
@@ -106,11 +106,11 @@ Start a new car from Touge's **Base setup** (Tune → Chassis) ◐. Drive a few 
 
 Three things have repeated in every test:
 
-1. **The bar split comes before anything else.** In our experience one split correction fixed the problems of nine cars at once.
+1. **The bar split comes before anything else.** One split correction often fixes several symptoms at once.
 2. **Travel comes before a low body.** More spring length has made the car seconds quicker even though the centre of gravity rose.
 3. **The throttle lock should not be too low.** In the simulation model 0 was clearly slowest, and 0.24–0.30 has worked in game. Above that the difference is mostly feel.
 
-**Simulation experience ◐ (Touge's simulation model, not tested in the game):** the build mattered most, then balance, and the diff last. Downforce, mass and tyre size moved the lap by 2–18 s, while chassis settings from a sensible start stayed under a second (the exception was a very soft rear bar, 3.7 s slower). More downforce on both axles was 2.8 s quicker; more only at the rear was 1.4 s slower (understeer in medium corners) and more only at the front 0.6 s quicker. 50 kg less mass was 2.1 s quicker. Balance changes saturate and do not add up. A final drive range of about 15 % stayed within 0.3 s.
+**What the simulation showed ◐** (Touge's model, not tested in the game): the build mattered most, then balance, and the diff last. Downforce, mass and tyre size moved the lap by 2–18 s, while chassis settings from a sensible start stayed under a second (the exception was a very soft rear bar, 3.7 s slower). More downforce on both axles was 2.8 s quicker; more only at the rear was 1.4 s slower (understeer in medium corners) and more only at the front 0.6 s quicker. 50 kg less mass was 2.1 s quicker. Balance changes saturate and do not add up. A final drive range of about 15 % stayed within 0.3 s.
 
 ## Not yet confirmed
 

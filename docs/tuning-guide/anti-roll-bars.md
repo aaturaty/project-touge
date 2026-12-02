@@ -85,7 +85,7 @@ Find the split first and the total stiffness after it. Start from a split that s
 
 A working bar setup is only valid with that car's own springs and tyres, because springs and track are part of the same roll stiffness. If you change springs, move the bars so the split stays.
 
-**Simulation experience ◐ (Touge's simulation model, not tested in the game):** a soft front and a stiff rear was fastest. Softening the rear bar from the stiff end cost 1–4 s, stiffening the front 0.7–1.2 s. Make a soft front with the bar, not the spring: a stiff front bar with a soft front spring was 1.7 s slower. Balance changes saturate: five changes in the same direction gave −2.3 s one by one but only −1.2 s together.
+**What the simulation showed ◐** (Touge's model, not tested in the game): a soft front and a stiff rear was fastest. Softening the rear bar from the stiff end cost 1–4 s, stiffening the front 0.7–1.2 s. Make a soft front with the bar, not the spring: a stiff front bar with a soft front spring was 1.7 s slower. Balance changes saturate: five changes in the same direction gave −2.3 s one by one but only −1.2 s together.
 
 ## Not yet confirmed
 

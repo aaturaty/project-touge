@@ -28,7 +28,7 @@ Gearing decides which rpm the engine is at in each corner and on each straight. 
 
 | Change | Expect | Too much | Experience |
 | --- | --- | --- | --- |
-| FD up (shorter) | Better acceleration in every gear, and more shifts. | Top gear runs out mid-straight and the car hits the limiter. | ◐ Supra A90 FD 3.98 → 4.14: −1.0 ± 0.4 s (8 repetitions). |
+| FD up (shorter) | Better acceleration in every gear, and more shifts. | Top gear runs out mid-straight and the car hits the limiter. | ◐ On a heavy sports car a shorter final drive (3.98 → 4.14) saved about 1 s. |
 | Wider or taller tyre | Diameter grows and every gear gets longer. | The car feels lazy out of corners. | ◐ Integra 285/40: +0.9 s; same with FD corrected −1.4 s; profile chosen so the diameter stays the same: −8.4 s. |
 | Lower profile | Diameter shrinks and the gears get shorter. | Same as FD too high. | ◐ Correct FD = old FD × new diameter / old diameter, so only the tyre changes. |
 | Longer top gear | Top speed rises. | The gear goes unused and the other gears spread apart. | ● Size the top gear to the route's real top speed (North about 250 km/h) so every gear is used. |

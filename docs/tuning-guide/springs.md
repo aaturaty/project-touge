@@ -101,7 +101,7 @@ Start with length: give the suspension enough travel not to hit the bump stop, a
 
 The spring value is the wheel rate, so a heavier car needs a stiffer spring for the same feel.
 
-**Simulation experience ◐ (Touge's simulation model, not tested in the game):** lower was slower: both lengths −15 cost about 1 s, and +15 on the front gained about 0.5 s, the same direction as in game. A stiffer rear spring gained a little and a softer one lost almost a second. A soft front spring with a stiff front bar was a poor combination (+1.7 s).
+**What the simulation showed ◐** (Touge's model, not tested in the game): lower was slower: both lengths −15 cost about 1 s, and +15 on the front gained about 0.5 s, the same direction as in game. A stiffer rear spring gained a little and a softer one lost almost a second. A soft front spring with a stiff front bar was a poor combination (+1.7 s).
 
 ## Not yet confirmed
 

@@ -29,7 +29,7 @@ Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallis
 | --- | --- | --- | --- |
 | Etucamber negatiivisemmaksi | Hieman terävämpi alkuvaste ja muutama prosentti lisää keskikohdan pitoa. | Jarrutus pitenee eikä kääntyminen enää parane. | ◐ Etu 0 → −15: sivupito +1,1 %. ◐ Etu −3,5 → −2 oli kahdella autolla 0,4–0,6 s hitaampi, −5 kohinaa. |
 | Takacamber negatiivisemmaksi | Perä pitää keskikohdassa hieman paremmin. Takacamber auttaa pitoa enemmän kuin etucamber. | Takapyörät sutivat ulostulossa, koska veto heikkenee. | ◐ Taka −13: sivupito +3,4 %. ● Taka −3,3 yhdessä muiden muutosten kanssa on toiminut pelissä. |
-| Camber kohti nollaa | Jarrutus- ja vetopito paranevat hieman. | Sivupito laskee ja alkuvaste laiskistuu. Positiivinen camber haittaa selvästi. | ● Taka −4,3 → −3,5 yhdessä toisen muutoksen kanssa oli pelissä tasoissa. ◐ +10° −6,5 % (vanha ajo, vain suunta luotettava). |
+| Camber kohti nollaa | Jarrutus- ja vetopito paranevat hieman. | Sivupito laskee ja alkuvaste laiskistuu. Positiivinen camber haittaa selvästi. | ● Taka −4,3 → −3,5 yhdessä toisen muutoksen kanssa oli pelissä tasoissa. ◐ Positiivinen camber (+10°) vei pitoa noin 6,5 %; vain suunta on luotettava. |
 
 ## Toe: pyörän suunta
 
@@ -81,7 +81,7 @@ Muuta camberia 0,5° ja toeta 0,1° kerrallaan, ja aja sama mutka samalla vaihte
 
 Camber −3,5 / −3,5 on ollut jokaisessa pelikokeissamme hyvin toimineessa setupissa ●. Ruudulla se näyttää paljolta, mutta levossa se on noin 2–3° positiivisempi kuin luku. Pidä etutoe nollassa ja takatoe 0…+0,1:ssä, ja muuta niitä vain oireen mukaan.
 
-**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä):** etucamber −4,6 → 0 oli 1,4 s hitaampi, eniten keskinopeissa mutkissa, ja jäykällä etuvakaajalla vielä enemmän (yhdessä 2,3 s). −6,5 ei tuonut mitään −4,6:een nähden. Lähellä nollaa alkava etucamber on siis enemmän kuin viimeistely. Takacamber ja etutoe eivät näkyneet kierrosajassa. Takatoe-in +0,3 oli 0,7 s hitaampi.
+**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): etucamber −4,6 → 0 oli 1,4 s hitaampi, eniten keskinopeissa mutkissa, ja jäykällä etuvakaajalla vielä enemmän (yhdessä 2,3 s). −6,5 ei tuonut mitään −4,6:een nähden. Lähellä nollaa alkava etucamber on siis enemmän kuin viimeistely. Takacamber ja etutoe eivät näkyneet kierrosajassa. Takatoe-in +0,3 oli 0,7 s hitaampi.
 
 ## Varmistamatta
 

@@ -44,7 +44,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Change | Expect | Too much | Experience |
 | --- | --- | --- | --- |
 | Front bar | The nose carries more transfer. The rear calms down in fast corners and the limit comes from the nose. On a long car, braking and trail-brake understeer also drop. | The nose pushes in steady corners and on throttle in fast corners. | ● Moving the split forward cured a nervous rear and braking understeer in game. ● A too-stiff front bar has cost almost two seconds. |
-| Rear bar | The rear rotates the car: sharper turn-in and less throttle understeer. Faster on a short car. | The rear lets go "like a switch" in side load, a long car understeers on the brakes, and mid-corner throttle spins it. | ● A soft front and a stiff rear has been fastest on short cars. ◐ Softening a stiff rear bar a lot cost several seconds. ● RX-7 FD 16/58 → 16/66 set the route record 6:07.36 on 17 Nov (native −1.1 s ◐, 74 already slower). |
+| Rear bar | The rear rotates the car: sharper turn-in and less throttle understeer. Faster on a short car. | The rear lets go "like a switch" in side load, a long car understeers on the brakes, and mid-corner throttle spins it. | ● A soft front and a stiff rear has been fastest on short cars. ◐ Softening a stiff rear bar a lot cost several seconds. |
 
 The direction is the same as in a real car, but the limit is car-specific. Start from the car's wheelbase, not from a general "stiffer front" rule.
 

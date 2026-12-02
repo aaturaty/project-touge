@@ -20,7 +20,7 @@ Kaikki tässä koskee sitä, miten tämä peli laskee auton, ei sitä, miten oik
 
 Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria, vain taustaksi.
 
-Kun opas sanoo "kokemuksemme mukaan", tulos tulee pelikokeista tai simulaatioajoista muutamalla autolla. Pidä luvut suuruusluokkana omalle autollesi, älä lupauksena.
+Kun opas sanoo "kokemuksemme mukaan", tulos tulee pelaamisesta ja simulaatiosta muutamalla autolla. Pidä luvut lähtökohtana omalle autollesi, älä lupauksena.
 
 ## Miten peli eroaa oikeasta autosta
 

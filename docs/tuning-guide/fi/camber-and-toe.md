@@ -20,7 +20,7 @@ Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallis
 2. Camber muuttuu jouston mukana 8° / isku, eli 100 mm:n iskulla 0,8° negatiivisemmaksi jokaista painumasenttiä kohti ●. Mutkassa ulkopyörä painuu ja muuttuu negatiivisemmaksi, mutta kori kallistuu ulos ja vie sitä positiivisemmaksi. Yhdellä testiautolla nämä lähes kumosivat toisensa: rajalla ulkopyörä oli maahan nähden noin säätö + 3,4° ◐.
 3. Renkaassa camber ei nosta sivupidon huippua. Se jäykistää pidon kasvua: −5° antaa 14 % enemmän sivujäykkyyttä, mikä tuntuu terävämpänä alkuvasteena ●. Sivuvoimaan tulee myös pieni siirtymä (−3° → +0,15°), jolla ei ole käytännön merkitystä ●.
 4. Pitkittäispito (jarrutus ja veto) kerrotaan luvulla 1 − 0,005 · |camber|, eli se laskee 0,5 % astetta kohti ●. Edessä iso camber pidentää jarrutusta, takana se heikentää vetoa.
-5. Pelin jousitustyypit ovat Mcferson = 0, Dependent = 1 ja Doublewishbone = 2, ja peli antaa auton datan tyypin fysiikkakoodille sellaisenaan ●. Tyyppi 1 on jäykkä akseli, jolla camber nollataan, mutta mikään auto ei käytä sitä ●. Tougen aiemmat simulaatiot ajoivat Doublewishbone-akselit vahingossa tyyppinä 1; 0.20:sta alkaen ne ajetaan tyyppinä 2, ja camber vaikuttaa mallissa ◐.
+5. Pelin jousitustyypit ovat Mcferson = 0, Dependent = 1 ja Doublewishbone = 2, ja peli antaa auton datan tyypin fysiikkakoodille sellaisenaan ●. Tyyppi 1 on jäykkä akseli, jolla camber nollataan, mutta mikään auto ei käytä sitä ●.
 6. Säätöalue tulee tukivarsiosista. Perusosa antaa camberiksi −4,5°, säädettävä osa ±3,5°. Prototype-varsilla raja on noin −21,5° edessä ja −22,5° takana ●.
 
 **Kun lisäät negatiivista camberia:**
@@ -60,7 +60,7 @@ Camber riippuu jousituksesta, joten säädä se jousien ja vakaajien jälkeen. T
 | Ackermann | Etutoe lisätään Ackermann-kulman päälle ●, joten muuta niitä yksi kerrallaan. |
 | Diffi ja jarrut | Camber vie pitkittäispitoa 0,5 % / aste ●. Takacamber heikentää ulostulon vetoa samaan suuntaan kuin liian suuri kaasulukko, ja etucamber pidentää jarrutusta. Takatoe-in rauhoittaa trail brake -vaihetta samaan suuntaan kuin etupainotteisempi jarrujako ◐. |
 | Renkaat | Camberkerroin on sama kaikilla renkailla ●. Pelin kaavassa leveys ei muuta camberin vaikutusta ◐. |
-| Jousitustyyppi | Camber toimii sekä Mcferson- että Doublewishbone-akseleilla ●. Ennen 0.20:aa saadut tulokset, joissa camber ei vaikuttanut Doublewishbone-autoihin, johtuivat simulaatiovirheestä eivätkä pelistä. |
+| Jousitustyyppi | Camber toimii sekä Mcferson- että Doublewishbone-akseleilla ●. |
 
 ## Oireet
 
@@ -81,7 +81,7 @@ Muuta camberia 0,5° ja toeta 0,1° kerrallaan, ja aja sama mutka samalla vaihte
 
 Camber −3,5 / −3,5 on ollut jokaisessa pelikokeissamme hyvin toimineessa setupissa ●. Ruudulla se näyttää paljolta, mutta levossa se on noin 2–3° positiivisempi kuin luku. Pidä etutoe nollassa ja takatoe 0…+0,1:ssä, ja muuta niitä vain oireen mukaan.
 
-**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä; ajot ennen 0.20:aa, jolloin Doublewishbone-akselit simuloitiin jäykkinä, joten ne pätevät Mcferson-akseleihin):** etucamber −4,6 → 0 oli 1,4 s hitaampi, eniten keskinopeissa mutkissa, ja jäykällä etuvakaajalla vielä enemmän (yhdessä 2,3 s). −6,5 ei tuonut mitään −4,6:een nähden. Lähellä nollaa alkava etucamber on siis enemmän kuin viimeistely. Takacamber ja etutoe eivät näkyneet kierrosajassa. Takatoe-in +0,3 oli 0,7 s hitaampi.
+**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä):** etucamber −4,6 → 0 oli 1,4 s hitaampi, eniten keskinopeissa mutkissa, ja jäykällä etuvakaajalla vielä enemmän (yhdessä 2,3 s). −6,5 ei tuonut mitään −4,6:een nähden. Lähellä nollaa alkava etucamber on siis enemmän kuin viimeistely. Takacamber ja etutoe eivät näkyneet kierrosajassa. Takatoe-in +0,3 oli 0,7 s hitaampi.
 
 ## Varmistamatta
 

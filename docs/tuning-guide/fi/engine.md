@@ -54,76 +54,19 @@ Luokka lasketaan huipputehosta, joten luokan rajalla nopein moottori on se, joka
 3. Rajoitin niin korkealle kuin käyrä kantaa, turbokoneilla ahto alas, kunnes keskikierrosten kyttyrä tasoittuu.
 4. Kevennys täysin päälle ja säiliö vakio. Jos teho ei mahdu, laske ensin liukureita ja lisää massaa vasta viimeisenä.
 
-## Moottorit luokan rajalla (◐, alustava)
+## Minkä moottorin valita luokan rajalla ◐
 
-Haku 17.11. Tougen reittimallilla North v2:lla C3:ssa (S15 ja AE86). Jokaisella moottorilla haettiin osat, liukurit, kevennys ja säiliö 12 lähtöpisteestä, ja tulosta verrattiin Tougen omaan sovitukseen. Simulaatiomallin tulos; natiivi- ja pelitarkistus ovat taulukon alla.
+Luokka mittaa huipputehoa painoa kohti, mutta touge-reitillä kierroksen ratkaisee kiihtyvyys mutkista ulos. Kaksi samaan luokkaan mahtuvaa moottoria voi erota kierroksella usealla sekunnilla. Eron selittävät nämä:
 
-| Moottori | Vakiona autossa | S15 ero kärkeen | AE86 ero kärkeen | Ero Tougen omaan sovitukseen | Natiivi S15 / AE86 vs nykyinen |
-| --- | --- | --- | --- | --- | --- |
-| N14B | MCS | 0,0 | 0,0 | −6…−8 s | +1,7 ± 0,3 / −0,2 ± 0,3 |
-| PV2 | MX-5 ND | +0,6 | +0,6 | −3…−5 s | +0,4 ± 0,3 / −0,9 ± 0,1 |
-| DL20 | DTS | +1,6 | +1,6 | −6…−8 s | +3,3 ± 0,2 / +1,0 ± 0,2 |
-| RDA | FST | +0,7 | +1,2 | −0,1…−0,4 s | +1,4 ± 0,2 / +0,1 ± 0,2 |
-| GE4 | E86 | +2,0 | +1,6 | −1…−3 s | – / +1,1 ± 0,2 |
-| 2ZG | LTS | +2,2 | +2,6 | −5…−7 s | – |
-| B13 | FX7 | +2,3 | +2,5 | −9…−10 s | – |
-| S02 | 20R | +2,9 | +2,8 | −4…−6 s | – |
-| BM13 | DX8 | +2,4 | +4,1 | −0,2…−0,4 s | – |
+1. **Kiihtyvyys 60–150 km/h ennustaa kierrosaikaa, kunhan moottori ei lisää paljon massaa.** Raskas moottori voi johtaa suoralla ja silti hävitä mutkissa. Huippunopeudella on vähän merkitystä: ilmanvastus rajaa kaikki moottorit suunnilleen samaan nopeuteen.
+2. **Turbo antaa keskialueen vääntöä, jota luokka ei laske täysin mukaan.** Useimmat nopeimmista buildeista ovat turboja, mutta turbo ei korvaa raskasta moottoria.
+3. **Vapaasti hengittävillä voittaa tasainen tehokäyrä vaihtoalueella** (noin 70–100 % rajoittimesta). Moottorit, jotka pysyvät pisimpään lähellä huipputehoa, ovat nopeimpia.
+4. **Moottorijarru ja hitausmomentti eivät erota moottoreita.** Pelin datassa ne ovat kaikilla samat ●.
+5. **Auto ratkaisee.** Kevyt auto ei mahda yhtä vahvaa turbomoottoria luokkaan, joten raskaan auton paras moottori ei aina ole sinun autosi paras. Kokeile parhaita ehdokkaita omassa autossasi ja hae loppuvälitys uudelleen vaihdon jälkeen.
 
-**Natiivi 17.11. (8 toistoa, ◐):** malli ja natiivi eivät ole samaa mieltä. S15:ssä nykyinen ND-säätö oli nopein, ja Mini oli 1,7 s hitaampi. AE86:ssa ND-moottori mallin säädöillä oli 0,9 ± 0,1 s nykyistä 4A-GE-säätöä nopeampi, ja Mini oli kohinan sisällä. Mallin kärkijärjestystä ei siis voi vielä käyttää; varmin löydös on ND-moottori (PV2) kevyessä takavetoisessa. Uusinta AE86:n nykyisellä setupilla (välitykset 2,91/2,04/1,51/1,15/0,97/0,86, jarrulukko 0,28) antoi FD 4,50:llä ±0, FD 4,35:llä −1,0 ± 0,1 s ja muilla FD:illä −0,3…−0,4 s, joten etu riippuu välityksistä eikä ole vielä varma. **Pelikoe 17.11. (●, AE86, North v2):** GE4 ajot 43–44 371,36 / 371,20 s. PV2 pelaajan omalla säädöllä (rajoitin 8687 ja Peak RPM 9742 täysillä, High 218, Medium 281, Low 332): FD 4,52 ajot 45–46 372,97 / 370,97 s, **FD 4,35 ajot 47–48 369,03 / 369,22 s (−2,1 s GE4:ään, toistui)**. Natiivi ennusti FD 4,35:lle −1,0 ± 0,1 s, eli suunta osui. Mallin Part Setup -arvoja ei ajettu pelissä. Pelaaja vaihtaa ylös noin 8800–9000 rpm:ssä ja ajaa 15–25 % kierroksesta yli 8500 rpm:n, joten rajoittimen laskeminen on todennäköisesti haitallista, vaikka mallit eivät sitä näe ◐. Toistaiseksi luotettavin linja: rajoitin ja Peak RPM ylös, Low ylös, Mid ja High alas, kunnes luokka täyttyy. Mallin mukaan korkean osakertoimen moottorit (Mini 0,84 + turbo 1,6, ND ja Datsun 0,89) hyötyvät liukureista eniten. Tougen silloinen sovitus (17.11.) jätti niistä 3–10 s; moottorivalintaa muutettiin 18.11. (alla).
+Pidä kierrosrajoitin korkealla. Pelaajat vaihtavat ylös noin 90 %:lla rajoittimesta ja viettävät suuren osan kierroksesta sen lähellä, joten alennettu rajoitin maksaa aikaa nopeissa osissa, vaikka se tuo vähän keskialueen vääntöä ◐.
 
-## Miksi sama luokka, eri aika (Supra-testi 17.11., ◐)
-
-Luokka mittaa huipputehoa painoon nähden (PS/t), mutta Northilla aika ratkeaa mutkista ulos kiihdytettäessä. Testissä 30 suosittua moottoria (kaksi erää) Supra A90:ssä (paino riittää kaikille), jokainen säädetty mallissa luokan rajalle omilla välityksillään ja ajettu natiivissa (8 toistoa, North v2) sekä suoralla kiihdytyskokeella tasaisella tiellä.
-
-| Moottori | Vakiona autossa | North ero (s) | 60–150 km/h (s) | 100–200 km/h (s) | Huippunopeus (km/h) | Massa (kg) | Turbo |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2TS | V7G | −3,8 | 5,04 | 8,90 | 257 | 903 | tehdas |
-| G1E6 | YRS | −3,4 | 5,09 | 8,99 | 255 | 889 | tehdas |
-| GU4 | R86 | −3,0 | 5,15 | 8,95 | 259 | 952 | – |
-| DL20 | DTS | −3,0 | 5,07 | 8,93 | 259 | 925 | kit |
-| N14B | MCS | −2,8 | 5,15 | 9,09 | 255 | 894 | tehdas |
-| S02 | 20R | −2,7 | 5,22 | 8,85 | 260 | 947 | – |
-| B1A6 | V45 | −2,6 | 5,12 | 9,20 | 257 | 914 | kit |
-| RS20T | S13 | −2,6 | 5,23 | 9,03 | 259 | 945 | tehdas |
-| E25 | SFR | −2,6 | 5,06 | 8,99 | 256 | 891 | tehdas |
-| RS20 | Swap | −2,5 | 5,23 | 8,98 | 260 | 959 | kit |
-| RS20T | S15 | −2,4 | 5,40 | 9,37 | 256 | 953 | tehdas |
-| 4A-GE | Swap | −2,2 | 5,30 | 9,44 | 254 | 908 | kit |
-| 46G3 | EV6 | −2,0 | 5,32 | 9,20 | 257 | 944 | tehdas |
-| DA15 | HC6 | −1,9 | 5,36 | 9,28 | 256 | 903 | kit |
-| GE4 | E86 | −1,7 | 5,28 | 9,10 | 257 | 908 | – |
-| S1B4 | M30 | −1,3 | 5,28 | 9,30 | 256 | 905 | – |
-| 2ZG | LTS | −1,2 | 5,36 | 9,10 | 257 | 904 | – |
-| RDA | FST | −1,2 | 5,18 | 8,80 | 262 | 1009 | tehdas |
-| G64 | ECL | −0,9 | 5,38 | 9,26 | 258 | 941 | – |
-| PV2 | MX-5 ND | −0,6 | 5,32 | 9,33 | 255 | 898 | – |
-| GE3 | 2MR | −0,4 | 5,37 | 9,11 | 256 | 902 | – |
-| BR13 | DX7 | −0,3 | 5,44 | 9,48 | 260 | 966 | tehdas |
-| KA20 | HCR | +0,3 | 5,07 | 8,57 | 266 | 1041 | – |
-| BM13 | DX8 | +0,4 | 5,47 | 9,70 | 256 | 961 | – |
-| F2C0 | HS2 | +0,5 | 5,37 | 9,21 | 260 | 955 | – |
-| 4G63 | Swap | +0,8 | 5,25 | 8,85 | 264 | 1067 | tehdas |
-| ME10 | B19 | +0,8 | 5,58 | 9,74 | 253 | 923 | – |
-| B13 | FX7 | +0,9 | 5,55 | 10,14 | 253 | 911 | tehdas |
-| B1B6 | HC9 | +1,5 | 5,40 | 9,44 | 260 | 943 | – |
-| B411T | EVX | +3,6 | 5,21 | 8,72 | 269 | 1113 | tehdas |
-
-North-ero on verrattu pelissä ajettuun S02-säätöön (975 kg); mallin säädöt ovat ~28 kg kevyempiä (säiliö 0, kevennys täysi), joten moottorien keskinäinen järjestys on luotettavampi kuin ero nollaan. Massa on auton kokonaismassa mallin säädöllä; 60–150 on paras mallin välityksistä ja pitkän kutosen sarjasta.
-
-**Mitä tästä seuraa:**
-
-1. **60–150 km/h ennustaa Northin ajan, kun moottori ei lihota autoa** (alle 1000 kg: korrelaatio 0,85; 0,1 s nopeampi 60–150 ≈ 0,9 s nopeampi kierros). Raskaat koneet (RDA, Civic Type R, 4G63, Evo X, 1009–1113 kg) ovat suoralla kärjessä mutta Northilla hitaita: kaikilla 30:llä korrelaatio on vain 0,53, ja 60–150 + massa yhdessä 0,83 (10 kg ≈ 0,2 s kierroksella). 100–200 km/h ennustaa heikosti (0,25) ja huippunopeus ei lainkaan: ilmanvastus rajaa kaikki 253–269 km/h:iin.
-2. **Turbo antaa keskikierroksilla vääntöä, jota luokka ei laske täysimääräisesti.** Kymmenen kärjestä kahdeksan on turbollisia (tehdasturbo tai haun valitsema turbokit). Turbo ei pelasta raskasta konetta: RDA, 4G63 ja Evo X maksavat massallaan mutkissa.
-3. **Vapaasti hengittävillä ratkaisee käyrän tasaisuus vaihtovälillä** (70–100 % rajoittimesta): S02 ja GE4 (keskiteho 96 % huipusta) parhaat, EK9 (81 %), 190E (89 %) ja Eclipse (90 %) hitaimmat.
-4. **Moottorijarru ja inertia eivät selitä eroja**: pelin datassa ne ovat samat kaikilla moottoreilla ●.
-5. **Auto ratkaisee.** S15:ssä sama natiivi antoi päinvastaisen tuloksen (DL20 +3,3, Mini +1,7 vs ND). Kevyempi auto ei mahdu luokkaan yhtä vahvalla turbokoneella. Testaa kärkiehdokkaat omalla autollasi, ja hae FD uudelleen vaihdon jälkeen.
-
-Touge käyttää tätä moottorivalinnassa 0.12.0:sta alkaen ◐. Malli vaihtaa ylös noin 0,90 × rajoitin, kuten pelaaja ja natiivi, ja osat ja liukurit sovitetaan luokkaan pienimmän kiihdytysajan ja massan mukaan eikä enää suurimman keskitehon mukaan. Natiivissa paras ennustaja on natiivin oma 60–150, mutta mallissa 50–120 km/h + massa seuraa natiivin North-aikaa parhaiten (Supra 90 buildia r 0,85, S15 r 0,92; mallin 60–150 r 0,73), koska malli ja natiivi eroavat 1. vaihteen kiihtyvyydessä. Natiivitarkistus North v2:lla: Suprassa uudet buildit olivat keskimäärin 0,4 s nopeampia kuin aiemman haun, ja natiivin 8 parhaasta moottorista 6 on valinnan 12 kärjessä (ennen 2). S15:ssä valinnan neljä parasta olivat keskimäärin 0,35 s nopeampia kuin ennen, mutta paras yksittäinen (Forester, vanha sovitus) jäi uudesta 0,5 s. Mikään ehdokas ei ollut nykyistä S15-säätöä (ND-moottori) nopeampi.
-
-Kaksi tarkennusta 18.11. ◐. **Kierrosrajaa ei lasketa valinnassa:** 50–120-sovitus laski turbomoottoreilla rajoittimen liukuria (Forester 7432 → 6630 rpm) ja osti sillä vähän vääntöä, mutta natiivissa matala raja hävisi nopeissa osioissa: Forester AE86 −1,8 s ja S15 −0,4 s, kun rajaa ei lasketa, ja Suprassa korkean rajan build oli 4,0 s nopeampi. **Viimeistely:** kolme parasta ehdokasta hiotaan lopuksi reittiajalla käyttäjän kevennys- ja säiliöasetuksilla, ja build lukitaan. Natiivissa viimeistelty Forester oli S15:ssä 3,9 s ja Suprassa 4,0 s nopeampi kuin viimeistelemätön. Suprassa Tougen suositus (ND tai Forester) oli natiivissa 2,6–2,8 s nykyistä säätöä (GT-R-moottori) nopeampi. AE86:ssa ja S15:ssä nykyinen ND-moottori pysyi nopeimpana: mallin ehdotukset jäivät siitä natiivissa 0,7–2,8 s. Malli siis löytää hyvät moottorit, mutta alle 1 s:n erot sen ennusteissa eivät ole luotettavia. Kokeile suositusta pelissä ennen kuin vaihdat toimivan moottorin.
-
-Pelissä varmistamatta.
+Tougen moottorihaku noudattaa näitä kohtia: se sovittaa osat ja liukurit luokkaan lyhimmän kiihdytysajan ja pienimmän massan mukaan ja hioo parhaat ehdokkaat reittiajalle painonpudotus- ja tankkiasetustesi kanssa. Ehdotukset ovat hyviä lähtökohtia, mutta alle sekunnin erot moottorien välillä eivät ole luotettavia. Kokeile ehdotusta pelissä ennen kuin vaihdat moottorin, joka jo toimii.
 
 ## Osakertoimet moottoreittain ●
 
@@ -271,7 +214,7 @@ Kaikki 137 moottoria pelidatasta (part_stat_factors), suurimmasta pienimpään. 
 
 ## Varmistamatta ja lähteet
 
-- Moottorivertailu on Tougen reittimallista (◐). Natiivi (17.11., 8 toistoa) ei vahvistanut mallin järjestystä; ND-moottori AE86:ssa (−0,9 s) kannattaa pelikokeeseen.
+- Moottorivertailu on Tougen reittimallista (◐). Pelin oman fysiikan mukaan järjestys erosi joillakin autoilla, joten kokeile parhaita ehdokkaita omassa autossasi.
 - Selittääkö osakerroin pelaajien kokemuksen Minin ja S02:n "piilostatistiikasta", on päätelmä (◐). S02:n kerroin 0,80 on keskitason yläpuolella, mutta mallissa se jäi kärjestä 2,8 s raskaan massansa (199 kg) vuoksi.
 - Lähteet: Tougen moottorihaut ja pelin moottorikomponenttien data.
 

@@ -20,7 +20,7 @@ Everything here is about how this game calculates the car, not how a real car wo
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory, used only as background.
 
-When the guide says "in our experience", the result comes from game tests or simulation runs on a handful of cars. Treat the numbers as an order of magnitude for your car, not a promise.
+Where the guide says "in our experience", the result comes from play and simulation on a handful of cars. Treat the numbers as a starting point for your car, not a promise.
 
 ## How the game differs from a real car
 

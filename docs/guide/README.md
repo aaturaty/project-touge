@@ -69,7 +69,7 @@ Values without a mark come from the game's own data. Names, order and units foll
 
 ## 3. Build: get your car in
 
-A new build starts from two paths (new in 0.20):
+A new build starts from two paths:
 
 ![New build: enter a car you already have, or build one with the model](img/en/05a-start-paths.webp)
 
@@ -145,7 +145,7 @@ The step row shows your choice under each step (**Custom**, **Defaults** or **Mo
 
 ### 3.5 The modules one by one
 
-The module cards with the full detail of each part of the build are on **02 Tune › Adjust › Parts**. Click a card to open it under the cards; **Close** or a second click folds it away. When a module may change, the model fills it in; when it is locked, what you set there stays. *(The Suspension and Drivetrain screenshots are from 0.20.1; the other module screenshots are from 0.16, and their content is the same.)*
+The module cards with the full detail of each part of the build are on **02 Tune › Adjust › Parts**. Click a card to open it under the cards; **Close** or a second click folds it away. When a module may change, the model fills it in; when it is locked, what you set there stays.
 
 **01 Car**
 
@@ -180,7 +180,7 @@ Body kit, front and rear wing tiers and the downforce sliders, in the same order
 
 ![Suspension module](img/en/44-mod-suspension.webp)
 
-Suspension is always Prototype, because that is what lets you set everything. **Suspension state** draws the car at rest, under braking, under acceleration and at 200 km/h; **Bounce** shows how quickly the body settles. Below are the weight split, roll stiffness split (LLTD), natural frequencies, damping ratios and how far aero presses the car down at speed. Enter the game's **front weight**. The roll stiffness split is shown for information; from 0.20 the route time no longer uses a separate LLTD setting.
+Suspension is always Prototype, because that is what lets you set everything. **Suspension state** draws the car at rest, under braking, under acceleration and at 200 km/h; **Bounce** shows how quickly the body settles. Below are the weight split, roll stiffness split (LLTD), natural frequencies, damping ratios and how far aero presses the car down at speed. Enter the game's **front weight**. The roll stiffness split is shown for information; route time does not depend on it.
 
 **06 Tyres**
 
@@ -222,13 +222,13 @@ Setups are saved in the Project Touge folder as files, with dated backup copies.
 
 ### 4.1 Presets
 
-The **Presets** tab (new in 0.16) keeps every preset in one place:
+The **Presets** tab keeps every preset in one place:
 
 ![The Presets tab: own presets, own gearing profiles and the built-in ones](img/en/80-presets.webp)
 
 - **Own presets** are your own. **Covers** shows which parts each one holds: **Chassis** (springs, bars, dampers, spring length, steering, pressures, camber, brake balance), **Diff** (locks and preload) and **Gears**. Each row has **Apply**, **Rename**, **Duplicate**, **Share…** and **Delete**; **Undo** brings a deleted preset back until you close the window.
 - **Own gearing profiles** are gear sets you saved on Tune › Gearing › **Save as own profile**, with the car and final drive.
-- **Built-in** lists the presets, diff characters and gearing profiles that come with Touge: the chassis presets **Model** and **CalcX by StepUnique**, the diff characters **Forgiving**, **Touge**, **Precise** and **Track**, and the **Old Meta** gearing. They are the same for everyone and cannot be changed, but **Duplicate as own** makes a copy you can rename and share. (The touge weapon and choriso presets were removed in 0.20; a setup saved with them opens on Model and keeps its own values.)
+- **Built-in** lists the presets, diff characters and gearing profiles that come with Touge: the chassis presets **Model** and **CalcX by StepUnique**, the diff characters **Forgiving**, **Touge**, **Precise** and **Track**, and the **Old Meta** gearing. They are the same for everyone and cannot be changed, but **Duplicate as own** makes a copy you can rename and share. A setup saved with an older preset opens on Model and keeps its own values.
 - **Presets keep their version.** A setup stays on the preset version it was made with. When a preset gets a newer version, **Update preset to newest version** shows what would change before you apply it. **Preset mix** changes only the chassis.
 
 **Save current as preset** stores parts of the open setup. Name it and tick what it covers:
@@ -297,7 +297,7 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 - **Axle** picks **Front**, **Rear** or **Both**.
 - **Settings** (left): **General** folds into a one-line summary (weight, front weight, brake balance, pressures). **Springs** are open first with **Spring length** right under them, then **Anti-roll bars** (open), **Dampers** and **Camber & toe**. Open **How this works** under a group for the mechanism behind it. Spring-length sliders show the bump-stop zone, and every slider steps and stops like the game's own slider.
 - **Character & balance** (right) has your **monitors** on top and two tabs:
-  - **Character ◐** (new in 0.20) shows how your setup changes the car across six traits measured on the game-physics bench for this car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and travel to the bump stop. The rows are in two groups, **Corner phases** (entry, mid-corner, exit) and **Chassis** (body roll, inner wheel, bump stop). The bars follow your drag live: the centre line is where you started this Tune session, the bar is the change now and the thin tick is the model's own setup.
+  - **Character ◐** shows how your setup changes the car across six traits measured on the game-physics bench for this car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and travel to the bump stop. The rows are in two groups, **Corner phases** (entry, mid-corner, exit) and **Chassis** (body roll, inner wheel, bump stop). The bars follow your drag live: the centre line is where you started this Tune session, the bar is the change now and the thin tick is the model's own setup.
   - The right column is one instrument unit: your monitors are MFD cells, and **LIVE / HOLD** in its header picks what the sliders and Character compare against. **LIVE** compares with the start of this Tune session; **HOLD** locks the current values, so you can try several sliders against them. **Reset** still goes back to the start of the session, and saving, a preset or another car releases the hold. Under each slider track, faint detent ticks mark the steps.
   - **Balance & numbers** keeps the suspension values (damping ratios, roll gradient, roll stiffness, ride frequency), the **LLTD** bar and the front/rear **balance** meters for springs, slow bump and fast bump. Drag the LLTD bar or a meter line to move the front/rear split while keeping the total stiffness.
 
@@ -308,7 +308,6 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 ![Character base setup: proposed changes against the current setup](img/en/85-base-setup.webp)
 
 - The Settings header holds **Axle** (Front, Rear, Both), the change count and a **More** menu. In it, **Save as preset** keeps this chassis as a preset you can pick again later (all your presets are in the Setups window's **Presets** tab, [4.1](#41-presets)). **Read from image** fills the values from a screenshot.
-- The LLTD target route setting is gone in 0.20: the table behind it disagreed with later physics tests, so the route time no longer depends on it.
 
 **What the model used.** Chassis and Gearing both show a line such as *Calculated with 305/30 R17 · BM13 1.3L R (DX8) · 920 kg · 50.0 %*: the tyres, engine, mass and front weight the calculation used. When you change tyres, the engine or its parts after that, the line turns yellow (**Parts changed since the calculation**) and the gears or chassis values are stale. **Recalculate** runs the calculation again with the current parts. In Gearing it replaces your own gear changes; in Chassis it replaces your own chassis changes, and **Undo** brings them back.
 
@@ -320,7 +319,7 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 
 - The **sawtooth** shows each gear's rpm against speed, shifting at the limiter. The green band is the power band; a green dot is a shift that lands inside it, a grey dot one that falls below.
 - Pick the gears to work on: **1–3**, **3–4**, **4–5** and so on up to your top gear, or **All**, or tap two gears in the row under the charts to make your own range.
-- The slider under the chart (new in 0.20) does the same as dragging the sawtooth: with one gear picked it is **Gear N ratio** and moves that gear; with a range it is **Gear spacing**, from **Spread** on the left to **Close up** on the right, and the top gear of the range stays.
+- The slider under the chart does the same as dragging the sawtooth: with one gear picked it is **Gear N ratio** and moves that gear; with a range it is **Gear spacing**, from **Spread** on the left to **Close up** on the right, and the top gear of the range stays.
 - Drag the **circle at the top of a gear** left or right to make that gear shorter or longer. The arrow keys move it 0.01 at a time.
 - Drag the **◂ 1–3 ▸ pill** to move the whole range at once.
 - Drag one of the **end bars** at the bottom to change the spacing: that end moves and the other stays, and the gears in between keep the same proportions.
@@ -418,7 +417,7 @@ Drive fits on one screen in three columns: the clock and its splits on the left,
 
 **First run.** Until your first run reaches the finish, Drive opens with one **First run** card above the clock: **1 Choose your car** (**Choose car** takes you to 01 Build), **2 Start the game timer** (**Start game timer**) and **3 Drive** (open CarX, stop at the start and press **F9**, then **F11** on the finish line). Each step gets a ✓ by itself when it is done, and step 3 follows the timer: waiting for the game, ready, run in progress. After your first finished run the card goes away for good.
 
-**Ready to time?** Before you start, Drive checks what timing needs: the game timer, the screen reader, the window mode, the controller, free disk space, whether Touge can save to its Data folder and whether a data file could not be read. From 0.20 it no longer asks for the game's folder or files. Only the rows that need work are listed, each with a button that fixes it or takes you there; the rest fold into one line such as **4 checks passed**. If the game is not found the clock says so, and **Time by hand** starts the in-app stopwatch instead. The same rows are in Settings › Timing.
+**Ready to time?** Before you start, Drive checks what timing needs: the game timer, the screen reader, the window mode, the controller, free disk space, whether Touge can save to its Data folder and whether a data file could not be read. Only the rows that need work are listed, each with a button that fixes it or takes you there; the rest fold into one line such as **4 checks passed**. If the game is not found the clock says so, and **Time by hand** starts the in-app stopwatch instead. The same rows are in Settings › Timing.
 
 ![Ready to time?](img/en/76-readiness.webp)
 
@@ -507,7 +506,7 @@ Below it, the **latest run** card sums up the run in words, and **Next** names o
 
 ![Routes](img/en/27-routes.webp)
 
-Routes is one screen in three columns, and the map in the middle stays in place. From 0.20 the maps face north like the game's map, here and in the route editor:
+Routes is one screen in three columns, and the map in the middle stays in place. The maps face north like the game's map, here and in the route editor:
 
 - **Left: the route list.** Search by name, area or code, or pick a filter: **Driven**, **Own**, **Sprint**, **Circuit** or **Drift**. **Your routes** (your own and every route you have driven) come first with their runs and record. **Game routes** are grouped by type; a group opens in place and shows 40 routes at a time. **Show reverse routes** adds the reverse directions of your own routes.
 - **Middle: the route.** Name, length, splits, corners, record and runs, with **Drive this route** and **Analyse**. **Edit**, **Share** and **Delete** are separate buttons (a game route has **Make own route** instead). The **Map** shows where the route lies on the whole map with numbered split points and pins for the start and the finish; **Show the whole map** and **Zoom to the route** switch between the two.
@@ -548,7 +547,7 @@ Your own routes are saved in the `Routes` folder.
 - **General**: language, text size, view level for Adjust, **Density** (Comfortable or Compact), animations, **Units** (km/h and kg, or mph and lb: Touge still calculates in metric and changes only the numbers shown; charts and help texts stay metric), **Background map** (Normal, Dim or Off), **Start page** (the last page you used, Build, Tune, My view or Time), **Header** and **Reset layout** (puts panel order, hidden and collapsed panels, Tune mode and folder back to default; My view and settings are kept).
 - **Data and backups**: where your data is, a button to open the folder, **Export all setups** and, if you came from Touge 0.12 or older, **Old run files**: the size of `Data\Legacy\Runs`, which nothing reads any more, and **Remove…** to delete it after you confirm. Your times, runs and analysis are kept elsewhere.
 - **Timing**: the same readiness rows as the Drive view, then the screen reader options.
-- **Game physics** (Experimental, off by default): lets Touge test settings with the game's car physics. From 0.20 it runs on Touge's own Rust implementation of that physics, which gives the same results as the game's physics library on all 126 cars, so the game no longer has to be installed in a findable folder. Its results are uncalibrated (◐).
+- **Game physics** (Experimental, off by default): lets Touge test settings with the game's car physics. It runs on Touge's own implementation of that physics, so the game does not need to be installed in a findable folder. Its results are not yet confirmed by measured runs (◐).
 - **Start and shut down**: shut down Touge and the game timer together.
 - **About**: version, update options (**Notify me about new versions**, and **Offer preview versions too** for versions released for testing a little before everyone else), **Report a problem**, **What's new in this version**, feedback links and licences.
 
@@ -576,7 +575,7 @@ Your own routes are saved in the `Routes` folder.
 
 ## 8. Share tunes, routes and runs
 
-From 0.11 on, Touge can save what you made as small files that a friend opens in their own Touge: a **tune**, your own **presets**, an own **route**, and a **run** that the other driver can race as a **ghost**. You send the file any way you like, for example in a Discord message. Nothing is uploaded anywhere by Touge.
+Touge can save what you made as small files that a friend opens in their own Touge: a **tune**, your own **presets**, an own **route**, and a **run** that the other driver can race as a **ghost**. You send the file any way you like, for example in a Discord message. Nothing is uploaded anywhere by Touge.
 
 | File | What it holds | Where you make it |
 |---|---|---|
@@ -678,7 +677,7 @@ A shared time cannot be verified, so ghosts are marked **unverified** and never 
 
 ## 9. Your data
 
-Project Touge is one folder. Everything it saves stays inside it: what you share in `Shared`, everything else in `Data` (new in 0.13):
+Project Touge is one folder. Everything it saves stays inside it: what you share in `Shared`, everything else in `Data`:
 
 ```
 Project Touge\
@@ -705,7 +704,7 @@ Project Touge\
 - **Nothing outside the folder.** Touge writes only here. The one exception is Windows' WebView2, which keeps the window's browser cache in `%LOCALAPPDATA%\fi.projecttouge.app`. It holds no tunes or runs.
 - **Updating keeps everything.** The first start of 0.13 moves your tunes, runs, routes and settings into `Data` and lists every move in `Data\Logs\migration.txt`. Nothing is deleted, files Touge no longer reads go to `Data\Legacy`, and an older version cannot read the new folder.
 - **Earlier versions are only read.** On first start Touge looks for an earlier Project Touge next to it and on your Desktop, Downloads and Documents and copies your data from it. The old folder stays as it was.
-- **The game is not touched.** Touge never writes to the game or its folder, and from 0.20 Game physics needs no file from the game at all.
+- **The game is not touched.** Touge never writes to the game or its folder. Game physics needs no file from the game.
 
 **Restore a backup.** Touge keeps the previous save of your setups, run times and app data, and one copy per day in `History`. **Settings › Data and backups › Restore from a backup** lists them per file with the date, size and how many setups or runs each holds. **Restore** first keeps the current file as a copy (`… .before-restore-<time>.json`), so nothing is lost and you can go back, then loads the copy and reloads the page. Files Touge could not read are kept as `.broken` copies and listed there too; the readiness check says so and links to this list.
 
@@ -715,7 +714,7 @@ Project Touge\
 
 ## 10. When something is off
 
-- **Game timer not responding**: start Project Touge again; the timer is part of the program and starts with it. From 0.16 it uses no network ports of its own, so other telemetry programs cannot block it.
+- **Game timer not responding**: start Project Touge again; the timer is part of the program and starts with it. It uses no network ports of its own, so other telemetry programs cannot block it.
 - **Windows blocks the program**: if SmartScreen stops it, choose **More info → Run anyway**. Keep the exe outside `Program Files`, where Touge cannot write its data folders.
 - **No speed or minimap**: run the game borderless or full screen with the HUD visible. Touge finds the HUD on the first run; tested resolutions are 3440×1440, 2560×1440, 2560×1080, 1920×1440 and 1920×1080.
 - **Timing does not start**: open Time → Drive and look at **Ready to time?**. Each row that is not green says what is missing and has a button for it.

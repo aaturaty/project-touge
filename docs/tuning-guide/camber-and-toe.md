@@ -8,17 +8,17 @@
 
 Camber and toe are small levers in this game. In the simulation model camber changes lateral grip by at most about 3.5 % and costs braking and traction grip 0.5 % per degree ●. In our experience camber −2 vs −5 was within noise on several cars ◐, but a front camber close to zero has cost more than a second ◐. Toe is a slightly bigger lever: rear toe-in calms the rear and rear toe-out costs grip, but on a full lap the difference stays under a second ◐. Refine bars, springs and the diff first, and use camber and toe to finish.
 
-The game has two differences from a real car. The camber you set is not the tyre's actual camber, because the game adds −3…+5° to it depending on spring extension ●. And the game's physics code has a rigid-axle suspension type (Dependent) on which the camber setting does nothing ●, but no car in the game uses it: every axle is Mcferson or Doublewishbone, and camber acts on both ●.
+The game has two differences from a real car. The camber you set is not the tire's actual camber, because the game adds −3…+5° to it depending on spring extension ●. And the game's physics code has a rigid-axle suspension type (Dependent) on which the camber setting does nothing ●, but no car in the game uses it: every axle is Mcferson or Doublewishbone, and camber acts on both ●.
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
-## Camber: tyre angle
+## Camber: tire angle
 
 **How the game calculates it:**
 
 1. Camber to the body = setting − 3° + 8° · x, where x = current spring length / stroke (0 = bottomed, 1 = fully extended) ●. At rest the actual camber is therefore about 2–3° more positive than the setting. A typical front wheel at rest sits at about setting + 2.4°, so −3.5 is about −1.1° at rest ◐ calculated.
 2. Camber changes with travel by 8° / stroke, so with a 100 mm stroke it goes 0.8° more negative for every centimetre of compression ●. In a corner the outer wheel compresses and goes more negative, but the body rolls outwards and takes it more positive. On one test car these almost cancelled: at the limit the outer wheel was at about setting + 3.4° to the ground ◐.
-3. In the tyre, camber does not raise the lateral peak. It stiffens the grip build-up: −5° gives 14 % more cornering stiffness, which feels like a sharper initial response ●. Lateral force also gets a small offset (−3° → +0.15°) with no practical effect ●.
+3. In the tire, camber does not raise the lateral peak. It stiffens the grip build-up: −5° gives 14 % more cornering stiffness, which feels like a sharper initial response ●. Lateral force also gets a small offset (−3° → +0.15°) with no practical effect ●.
 4. Longitudinal grip (braking and traction) is multiplied by 1 − 0.005 · |camber|, so it drops 0.5 % per degree ●. At the front a large camber lengthens braking, at the rear it weakens traction.
 5. The game's suspension types are Mcferson = 0, Dependent = 1 and Doublewishbone = 2, and the game passes the car data's type to the physics code as such ●. Type 1 is a rigid axle on which camber is zeroed, but no car uses it ●.
 6. The adjustment range comes from the control arm parts. The base part gives −4.5° camber, and an adjustable part gives ±3.5°. With Prototype arms the limit is about −21.5° front and −22.5° rear ●.
@@ -59,7 +59,7 @@ Camber depends on the suspension, so set it after springs and bars. Toe is nearl
 | Caster | When steering, the outer wheel gains negative camber of about caster · sin(wheel angle) and the inner wheel positive ●. Caster 8.4 and a 30° wheel angle give about 4°. Caster had no grip effect in the simulation model ◐. |
 | Ackermann | Front toe is added on top of the Ackermann angle ●, so change them one at a time. |
 | Differential and brakes | Camber costs 0.5 % longitudinal grip per degree ●. Rear camber weakens exit traction in the same direction as a too-high throttle lock, and front camber lengthens braking. Rear toe-in calms trail braking in the same direction as a more front-biased brake balance ◐. |
-| Tyres | The camber coefficient is the same on all tyres ●. In the game formula, width does not change the camber effect ◐. |
+| Tires | The camber coefficient is the same on all tires ●. In the game formula, width does not change the camber effect ◐. |
 | Suspension type | Camber acts on both Mcferson and Doublewishbone axles ●. |
 
 ## Symptoms
@@ -70,7 +70,7 @@ Change camber by 0.5° and toe by 0.1° at a time, and drive the same corner in 
 | --- | --- | --- | --- |
 | Braking into the corner | The rear wanders or tries to overtake when you brake into the corner | Weight moves forward and the rear wheels' lateral force is not enough | Rear toe +0.1…+0.2 ◐. Try brake balance and decel lock first. |
 | Braking into the corner | The front wheels lock or braking gets long | Large front camber costs longitudinal grip | Front camber 0.5–1° towards zero. |
-| Turn-in | The car is lazy to turn | The front tyre's cornering stiffness is low | Front camber −0.5°. Front toe −0.1 helps in theory ○, not in the simulation model. Try the bars first. |
+| Turn-in | The car is lazy to turn | The front tire's cornering stiffness is low | Front camber −0.5°. Front toe −0.1 helps in theory ○, not in the simulation model. Try the bars first. |
 | Mid-corner | The rear slides in a long corner | The rear wheels run out of lateral force | Rear toe +0.1…+0.2 or rear camber −0.5°. |
 | Mid-corner | The car understeers in a long corner even though the bars are set | Rear toe-in holds the rear too much | Rear toe towards zero. |
 | Exit | The rear wheels spin as you straighten and open the throttle | Rear camber costs traction | Rear camber 0.5° towards zero ●. |

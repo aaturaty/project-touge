@@ -16,7 +16,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 
 1. The bar is a spring between the left and right wheel: F = k · (x_right − x_left) ●. When both wheels move the same amount (straight braking, acceleration, a flat bump), the bar does nothing.
 2. Game value × 2000 = bar stiffness in N/m ●. One slider step doubles the value; the minimum is half of the stock value ●.
-3. Axle roll stiffness = bar k·t² + spring pair k·t²/2, and the tyre's vertical stiffness is in series with these ● (t = track width). The same bar is stiffer on a wider track, by the square.
+3. Axle roll stiffness = bar k·t² + spring pair k·t²/2, and the tire's vertical stiffness is in series with these ● (t = track width). The same bar is stiffer on a wider track, by the square.
 4. The roll centre is at ground level ●. Total load transfer in a corner is therefore always m · a · h / t, and the bars do not reduce it. They only decide how much the body rolls and which axle carries the transfer.
 5. Roll changes camber through spring travel ●, but camber's effect on grip is small ◐.
 
@@ -34,7 +34,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 **How the game calculates it:**
 
 1. The front axle's share of roll stiffness (LLTD) equals its share of the cornering load transfer ●. LLTD 0.40 = the nose carries 40 % of the transfer and the rear 60 %.
-2. The axle that carries more transfer loses grip relative to the other: its inside wheel unloads, and the tyre's lateral stiffness does not grow at the same rate on the outside wheel ● formula, ◐ interpretation. A stiffer front moves the limit to the nose, a stiffer rear to the tail.
+2. The axle that carries more transfer loses grip relative to the other: its inside wheel unloads, and the tire's lateral stiffness does not grow at the same rate on the outside wheel ● formula, ◐ interpretation. A stiffer front moves the limit to the nose, a stiffer rear to the tail.
 3. The split changes the car's whole limit: in the simulator the same car ran 1.08–1.64 g by the bar split alone ◐. Where the limit sits depends on the car and its centre of gravity.
 4. In our experience a longer wheelbase wants a more front-biased split than a short car ●. A split that works on a short roadster does not carry over to a longer car as such.
 5. In normal driving (0.8 g) the steering angle is the same with every split ◐. The split is felt near the limit and in the braking and throttle transitions.
@@ -61,7 +61,7 @@ Set the split first, then the total stiffness. Springs and track also change rol
 | Front weight | LLTD is compared with the front weight share. More front weight and a front-biased split move the same balance ◐. |
 | Springs | The spring pair is part of roll stiffness, so a stiffer rear spring is also a stiffer rear ●. In our experience the bars cure balance better than the springs ◐. |
 | Track and offset | Roll stiffness grows with the square of track width ●. A wider rear track takes more roll moment but changes wheel load less, and adds rear grip ◐. |
-| Tyres | The tyre's vertical stiffness is in series with the bar ●. A soft or low-pressure tyre softens the axle slightly. |
+| Tires | The tire's vertical stiffness is in series with the bar ●. A soft or low-pressure tire softens the axle slightly. |
 | Differential | A stiff rear unloads the inside wheel, which spins, and the throttle lock engages earlier ◐. A stiff rear bar needs a throttle lock of at least about 0.3 ◐. |
 | Dampers | The bar decides how much load moves, the slow dampers how fast. For throttle understeer the game points to a stiffer front slow rebound, which keeps the nose loaded as it rises ● (see Dampers). |
 
@@ -83,7 +83,7 @@ First find the corner phase where the symptom appears. Change one bar at a time 
 
 Find the split first and the total stiffness after it. Start from a split that suits the car's wheelbase and refine by symptom, one bar at a time. A short car tolerates a stiff rear and gets faster with it; a long car needs front ≥ rear.
 
-A working bar setup is only valid with that car's own springs and tyres, because springs and track are part of the same roll stiffness. If you change springs, move the bars so the split stays.
+A working bar setup is only valid with that car's own springs and tires, because springs and track are part of the same roll stiffness. If you change springs, move the bars so the split stays.
 
 **What the simulation showed ◐** (Touge's model, not tested in the game): a soft front and a stiff rear was fastest. Softening the rear bar from the stiff end cost 1–4 s, stiffening the front 0.7–1.2 s. Make a soft front with the bar, not the spring: a stiff front bar with a soft front spring was 1.7 s slower. Balance changes saturate: five changes in the same direction gave −2.3 s one by one but only −1.2 s together.
 

@@ -78,7 +78,7 @@ Order: length first (travel and height), then stiffness, and balance with the ba
 | Dampers | The right damping level depends on the spring. Too much rebound packs the suspension down onto the bump stop ◐. When you stiffen the spring, raise damping in roughly the same ratio. |
 | Centre of gravity | Length raises the centre of gravity 1 mm per mm ●. More height adds load transfer, but on a flat circle grip did not change ◐. |
 | Camber | Camber depends on spring length ●. It acts on every car: no car in the game uses the rigid-axle type ●. |
-| Tyre profile | Profile raises the body ●. A bigger tyre needs a shorter spring for the same height. |
+| Tire profile | Profile raises the body ●. A bigger tire needs a shorter spring for the same height. |
 | Differential | A soft or high rear rolls and unloads the inside wheel, so the throttle lock engages earlier ◐. |
 | Bumps and gutters | Road bumps are small and frequent plus larger and long ●. A too stiff or too short spring cannot follow them, which shows as bouncing on kerbs. |
 
@@ -89,7 +89,7 @@ Change one thing at a time: length by 4, stiffness by about 10 %. Drive the same
 | Phase | Symptom | What happens in the game | Change |
 | --- | --- | --- | --- |
 | Braking into the corner | The nose dives and the car feels hard or pushes at the end of braking | The front suspension hits the bump stop when travel runs out | Lengthen the front by 4. If the nose still dives a lot, raise the front spring about 10 %. |
-| Turn-in | The car is lazy to turn and rolls a lot | The body moves more than the tyre can follow | Raise the springs about 10 % or shorten the length if there is travel to spare. |
+| Turn-in | The car is lazy to turn and rolls a lot | The body moves more than the tire can follow | Raise the springs about 10 % or shorten the length if there is travel to spare. |
 | Mid-corner | The car is nervous and bounces over bumps in the corner | Too stiff a spring; the wheel leaves the road | Lower the spring about 10 % and keep the height with length. |
 | Exit, full throttle | The nose pushes on throttle in a fast corner | The nose rises and unloads; the front suspension does not move | Lengthen the front ● or soften the front spring ◐. |
 | Exit, opening the throttle | The rear squats and the inside wheel spins | A soft or short rear sinks, and roll unloads the inside wheel | Raise the rear spring about 10 % or the rear length by 4. |
@@ -110,6 +110,6 @@ The spring value is the wheel rate, so a heavier car needs a stiffer spring for 
 
 ---
 
-← [Tyres](tyres.md) · [Contents](README.md) · [Anti-roll bars](anti-roll-bars.md) →
+← [Tires](tyres.md) · [Contents](README.md) · [Anti-roll bars](anti-roll-bars.md) →
 
 <sub>Project Touge is an unofficial fan-made tool for CarX Street. It is not a CarX Technologies product.</sub>

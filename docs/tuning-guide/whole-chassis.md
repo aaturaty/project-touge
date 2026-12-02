@@ -6,13 +6,13 @@
 
 ## In short
 
-This guide pulls the topic guides together into one way of working. In this game the biggest levers are the bar split, spring length, tyre size and the diff's throttle lock: in our experience each has been worth seconds on a long touge run. Dampers, camber, toe and centre of gravity are finishing touches whose effect on time is often below the noise, but they change the feel.
+This guide pulls the topic guides together into one way of working. In this game the biggest levers are the bar split, spring length, tire size and the diff's throttle lock: in our experience each has been worth seconds on a long touge run. Dampers, camber, toe and centre of gravity are finishing touches whose effect on time is often below the noise, but they change the feel.
 
 Work from big to small, one change at a time, and solve a symptom with the lever that acts most on that phase. When two options are within about half a second, keep the one that feels easier to control.
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
-Topic guides: [Anti-roll bars](vakaajat.md) · [Springs](jouset.md) · [Tyres](renkaat.md) · [Dampers](vaimentimet.md) · [Camber and toe](camber_toe.md) · [Body dimensions](korin_dimensiot.md) · [Differential](diffi.md)
+Topic guides: [Anti-roll bars](vakaajat.md) · [Springs](jouset.md) · [Tires](renkaat.md) · [Dampers](vaimentimet.md) · [Camber and toe](camber_toe.md) · [Body dimensions](korin_dimensiot.md) · [Differential](diffi.md)
 
 ## The biggest levers
 
@@ -23,7 +23,7 @@ Lever size is the largest difference measured on a long touge run, in the simula
 | Bar split | Large | ◐ Up to about five seconds. ● Moving the split forward cured braking understeer and a nervous rear on a long car in game. | Balance through the whole corner |
 | Diff throttle lock | Large at the bottom, then flat | ◐ 0 clearly slowest and an open diff far slower. Above that the results conflict (see Not yet confirmed). ● 0.24–0.30 has worked in game. | Exit |
 | Spring length | Large | ● A few millimetres more front length has been more than two seconds quicker in game. | Travel, bumps, throttle understeer |
-| Tyre size | Large | ◐ 285–325 mm vs 265 mm about two seconds. | Grip and gearing length |
+| Tire size | Large | ◐ 285–325 mm vs 265 mm about two seconds. | Grip and gearing length |
 | Final drive | Medium | ◐ Short cars gained up to almost two seconds with a 5–10 % change. | Acceleration out of corners |
 | Spring rate | Medium | ◐ The extremes were 2–4 s slower than the middle of the range. | Body motion and bumps |
 | Brake balance | Medium | ◐ 40 % front was 0.5–0.7 s quicker on most cars. ● A front-biased balance has made corner entry safe in game. | Braking and turn-in |
@@ -36,8 +36,8 @@ Lever size is the largest difference measured on a long touge run, in the simula
 
 The order goes from big to small, so that a later setting does not undo an earlier one. If you go back to an earlier step, check the steps after it again.
 
-1. **Tyres and body:** tyre size, rim part and offset inside the fender. The tyre sets grip and radius, so it is the base for everything else.
-2. **Gearing:** only after the tyre, because only the total ratio (gear × FD divided by tyre radius) matters ●.
+1. **Tires and body:** tire size, rim part and offset inside the fender. The tire sets grip and radius, so it is the base for everything else.
+2. **Gearing:** only after the tire, because only the total ratio (gear × FD divided by tire radius) matters ●.
 3. **Spring length:** enough travel that the suspension does not hit the bump stop (Base setup keeps at least 19 mm of travel ◐; before 0.20, front ×1.07 and rear ×0.90 of the default worked in game ●).
 4. **Springs:** rate by mass, then length again, because a stiffer spring raises the body ●.
 5. **Bars:** split by wheelbase and total stiffness by roll. This is the main balance setting.
@@ -48,7 +48,7 @@ The order goes from big to small, so that a later setting does not undo an earli
 
 **Base setup** in Touge (Tune → Chassis) gives starting values for steps 2–8 from the car's own physics and dimensions ◐. The real refining then starts from symptoms.
 
-**In Touge 0.20 the order is built in.** **Base setup** (Tune › Chassis › Character) solves a starting chassis and diff from the car's own physics, keeping at least 19 mm of travel to the bump stop and preload under 3 % of drive torque ◐; the **Character ◐** bars show what each change does; and the **symptom advisor** gives up to three one-step changes and later tells whether they helped. Gearing and Chassis show which tyres, engine, mass and front weight their values were calculated with, and the line turns yellow when you have changed one of them since. After step 1, or after an engine change, press **Recalculate** before you refine steps 2–8. When a combination works, save it on the **Presets** tab of the Setups window and tick only the parts it should carry: a chassis-and-diff preset moves to another setup without touching its gears.
+**In Touge 0.20 the order is built in.** **Base setup** (Tune › Chassis › Character) solves a starting chassis and diff from the car's own physics, keeping at least 19 mm of travel to the bump stop and preload under 3 % of drive torque ◐; the **Character ◐** bars show what each change does; and the **symptom advisor** gives up to three one-step changes and later tells whether they helped. Gearing and Chassis show which tires, engine, mass and front weight their values were calculated with, and the line turns yellow when you have changed one of them since. After step 1, or after an engine change, press **Recalculate** before you refine steps 2–8. When a combination works, save it on the **Presets** tab of the Setups window and tick only the parts it should carry: a chassis-and-diff preset moves to another setup without touching its gears.
 
 ## How to test
 
@@ -59,7 +59,7 @@ The order goes from big to small, so that a later setting does not undo an earli
 5. **Note the feel as well as the time.** Write down what the car did under braking, at turn-in, mid-corner and on exit, not only the time. The Symptom view on Touge's Tune tab uses the same four phases.
 6. **The whole lap decides.** A change is better only if it shortens the lap or makes the car clearly easier to control. Improving one measure, such as steady-circle grip, can slow the lap: rear toe-in raised circle grip 2–4 % but the lap got slower ◐.
 
-**On a controller the steering assist is always on ●.** The steering assist's Off level does not give direct steering on a controller or keyboard. The game still uses the assist, with its tightest front slip limit (105 %). Direct steering is only available on a wheel. On a controller the Off/Gamepad profile is used, which has no extra keyboard stabilisation. In a simulation test the assist changed grip only a little (−1.2 % in a tight corner, 0 in a fast one) ◐, so it does not explain differences between the simulation and the game. It may still affect the feel, because it keeps the front tyres near peak grip ◐.
+**On a controller the steering assist is always on ●.** The steering assist's Off level does not give direct steering on a controller or keyboard. The game still uses the assist, with its tightest front slip limit (105 %). Direct steering is only available on a wheel. On a controller the Off/Gamepad profile is used, which has no extra keyboard stabilisation. In a simulation test the assist changed grip only a little (−1.2 % in a tight corner, 0 in a fast one) ◐, so it does not explain differences between the simulation and the game. It may still affect the feel, because it keeps the front tires near peak grip ◐.
 
 ## From symptom to setting
 
@@ -72,12 +72,12 @@ This index collects the symptom tables of the topic guides. Try the primary chan
 | Braking into the corner | The nose dives and bottoms out | Front spring length +4 mm | Front spring or front slow bump up |
 | Turn-in | The car is lazy to turn | Front bar down or rear bar up | Front slow bump down, front camber −0.5° |
 | Turn-in | The rear steps out right at turn-in | Rear bar down | Rear slow rebound down, brake balance forward |
-| Mid-corner | Steady understeer in a long corner | Move the bar split rearwards | Tyre size or front track |
+| Mid-corner | Steady understeer in a long corner | Move the bar split rearwards | Tire size or front track |
 | Mid-corner, high speed | The rear lets go suddenly | Move the bar split forward by wheelbase ● | Wider rear track |
 | Exit | The nose pushes on throttle in a fast corner | More front spring length ● | Front spring down ◐ |
 | Exit | The rear spins on throttle | Diff preload and throttle lock down (careful below 0.2) | Rear bar down |
 | Exit | The inner wheel spins | Throttle lock up | Rear spring or rear length up, rear camber towards zero |
-| Straight | The limiter comes before the braking point, or the car does not accelerate | Final drive | Tyre size (radius changes the gearing) |
+| Straight | The limiter comes before the braking point, or the car does not accelerate | Final drive | Tire size (radius changes the gearing) |
 | Bumps, kerbs and gutters | The car bounces or is thrown over the verge | More spring length | Fast bump down, spring down |
 | Bumps, kerbs and gutters | The car keeps wallowing after a bump | Slow rebound up | Fast rebound up |
 
@@ -110,7 +110,7 @@ Three things have repeated in every test:
 2. **Travel comes before a low body.** More spring length has made the car seconds quicker even though the centre of gravity rose.
 3. **The throttle lock should not be too low.** In the simulation model 0 was clearly slowest, and 0.24–0.30 has worked in game. Above that the difference is mostly feel.
 
-**What the simulation showed ◐** (Touge's model, not tested in the game): the build mattered most, then balance, and the diff last. Downforce, mass and tyre size moved the lap by 2–18 s, while chassis settings from a sensible start stayed under a second (the exception was a very soft rear bar, 3.7 s slower). More downforce on both axles was 2.8 s quicker; more only at the rear was 1.4 s slower (understeer in medium corners) and more only at the front 0.6 s quicker. 50 kg less mass was 2.1 s quicker. Balance changes saturate and do not add up. A final drive range of about 15 % stayed within 0.3 s.
+**What the simulation showed ◐** (Touge's model, not tested in the game): the build mattered most, then balance, and the diff last. Downforce, mass and tire size moved the lap by 2–18 s, while chassis settings from a sensible start stayed under a second (the exception was a very soft rear bar, 3.7 s slower). More downforce on both axles was 2.8 s quicker; more only at the rear was 1.4 s slower (understeer in medium corners) and more only at the front 0.6 s quicker. 50 kg less mass was 2.1 s quicker. Balance changes saturate and do not add up. A final drive range of about 15 % stayed within 0.3 s.
 
 ## Not yet confirmed
 
@@ -122,6 +122,6 @@ Three things have repeated in every test:
 
 ---
 
-← [Introduction](README.md) · [Contents](README.md) · [Tyres](tyres.md) →
+← [Introduction](README.md) · [Contents](README.md) · [Tires](tyres.md) →
 
 <sub>Project Touge is an unofficial fan-made tool for CarX Street. It is not a CarX Technologies product.</sub>

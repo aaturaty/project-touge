@@ -93,9 +93,9 @@ The route list shows the verified game routes first plus any routes of your own.
 
 ![Enter pre-existing build](img/en/04-enter-from-game.webp)
 
-1. In CarX Street, open the car's **Part Setup** and take a screenshot of each screen: engine, gearbox, body and aero, suspension, tyres and Component features.
+1. In CarX Street, open the car's **Part Setup** and take a screenshot of each screen: engine, gearbox, body and aero, suspension, tires and Component features.
 1. Paste them with **Ctrl+V**, drop them on the box, or use **Choose files**. Images are read on your computer and not stored. Rows read from the images replace the base values; the base is your previous setup for this car if you have one.
-1. Or enter the build by hand. The steps are cards in game order; each card's header shows a one-line summary (engine, gearbox, mass, tyres). Engine is open first, and after reading images every card with read or uncertain rows opens; **Expand all** opens them all, and the step links above jump to a card and open it. Inside: the engine with a **Search engines…** box and one tap per part on the tier row (S Stock, St Street, Sp Sport, R Racing, E Elite, U Ultimate, P Prototype), the gearbox ratios exactly as the game shows them, the body kit, the suspension with front and rear side by side, and the tyres as **width / profile / rim** for front and rear. Sections you leave alone keep the model values.
+1. Or enter the build by hand. The steps are cards in game order; each card's header shows a one-line summary (engine, gearbox, mass, tires). Engine is open first, and after reading images every card with read or uncertain rows opens; **Expand all** opens them all, and the step links above jump to a card and open it. Inside: the engine with a **Search engines…** box and one tap per part on the tier row (S Stock, St Street, Sp Sport, R Racing, E Elite, U Ultimate, P Prototype), the gearbox ratios exactly as the game shows them, the body kit, the suspension with front and rear side by side, and the tires as **width / profile / rim** for front and rear. Sections you leave alone keep the model values.
 1. Under **Basics**, below the parts, check **Weight**, **Weight Distribution in Front** and **Center of Mass Height** against the game. They come after the parts because the engine and gearbox change the weight. These three readings decide how the car is modelled, so it pays to copy them exactly.
 1. The **Check** row lists anything Touge could not read or is unsure of, in game order.
 1. Give the build a name and press **Save** at the bottom (or **Ctrl+S**). Saving opens the Tune page. If the save says **Saved in this browser only**, the Touge program was not running: the setup is safe in this window, and **Export all setups** moves it to a file.
@@ -121,10 +121,10 @@ Use this when you want a starting point for a new car or class. The build is a f
 
 **Step 1 · Target.** Pick the car, class and route, the same way as in 3.1. Then choose how to go on:
 
-- **Build with model now** builds the whole car at once: the model picks the body and aero, engine and parts, gearbox and diff, and tyres within the class, and goes straight to the result. It takes from about half a minute to a couple of minutes.
+- **Build with model now** builds the whole car at once: the model picks the body and aero, engine and parts, gearbox and diff, and tires within the class, and goes straight to the result. It takes from about half a minute to a couple of minutes.
 - **Step through modules →** goes through steps 2–5, so you decide each part of the car yourself.
 
-**Steps 2–5.** Each step shows what that part of the car is now, with the key numbers on top (mass, drag and downforce; power, torque and power-to-weight; gearbox, layout and diff; tyre set). At every step you choose one of three ways:
+**Steps 2–5.** Each step shows what that part of the car is now, with the key numbers on top (mass, drag and downforce; power, torque and power-to-weight; gearbox, layout and diff; tire set). At every step you choose one of three ways:
 
 - **Let model decide**: the model picks this module for you.
 - **Use defaults**: the car's own defaults.
@@ -138,8 +138,8 @@ The step row shows your choice under each step (**Custom**, **Defaults** or **Mo
 
 ![Result: model time difference, the selected build and the candidates](img/en/05c-wizard-result.webp)
 
-- **Model time difference** on the route against the stock car on stock tyres (or against your saved build or the previous result, picked under it). It is a difference between builds, not a lap-time prediction, and the screen says so: real times live on the Time tab. **Set as reference** makes this build the one later results compare against.
-- **Selected build** lists car and class, engine, drivetrain, body and aero and tyres, with mass, power, 0–100 km/h and weight distribution.
+- **Model time difference** on the route against the stock car on stock tires (or against your saved build or the previous result, picked under it). It is a difference between builds, not a lap-time prediction, and the screen says so: real times live on the Time tab. **Set as reference** makes this build the one later results compare against.
+- **Selected build** lists car and class, engine, drivetrain, body and aero and tires, with mass, power, 0–100 km/h and weight distribution.
 - **Candidates** lists the best engine and gearbox combinations, best first. **Select** swaps to another one, and **Show all engines** lists the rest.
 - **← Edit choices** goes back to the steps. Name the build and press **Save & open 02 Tune**.
 
@@ -182,11 +182,11 @@ Body kit, front and rear wing tiers and the downforce sliders, in the same order
 
 Suspension is always Prototype, because that is what lets you set everything. **Suspension state** draws the car at rest, under braking, under acceleration and at 200 km/h; **Bounce** shows how quickly the body settles. Below are the weight split, roll stiffness split (LLTD), natural frequencies, damping ratios and how far aero presses the car down at speed. Enter the game's **front weight**. The roll stiffness split is shown for information; route time does not depend on it.
 
-**06 Tyres**
+**06 Tires**
 
-![Tyres module](img/en/45-mod-tyres.webp)
+![Tires module](img/en/45-mod-tyres.webp)
 
-Width, profile and rim for each axle, and a spacer. The top view draws the tyres in scale with track, wheelbase and the room left inside the fender. **Tyre set** picks the compound; the grip of each set is shown next to it. **Compare sizes on the route** drives the route with every game size on the current build and lists the times.
+Width, profile and rim for each axle, and a spacer. The top view draws the tires in scale with track, wheelbase and the room left inside the fender. **Tire set** picks the compound; the grip of each set is shown next to it. **Compare sizes on the route** drives the route with every game size on the current build and lists the times.
 
 ### 3.6 Compare engines: torque and power
 
@@ -213,7 +213,7 @@ Press **Ctrl+S** (or **Save** in the top bar). The first save asks for a name an
 
 - **Save** and **Save as…** are the main actions and work on the open build; the title shows its name.
 - Pick a car from the **All cars** list to see only its setups, search by name or car, and sort by any column. **Best run** counts only finished runs on the setup's route.
-- Click a setup to see it on the right: **Open**, **Duplicate** and **Rename** (F2) first, then power and weight, engine, gearbox, tyres and the number of runs, and how it differs from the open setup. Double-click or **Enter** opens it, and Ctrl- or Shift-click selects several. **Delete** (Del) moves it to **Trash** first.
+- Click a setup to see it on the right: **Open**, **Duplicate** and **Rename** (F2) first, then power and weight, engine, gearbox, tires and the number of runs, and how it differs from the open setup. Double-click or **Enter** opens it, and Ctrl- or Shift-click selects several. **Delete** (Del) moves it to **Trash** first.
 - **Import…**, **Export…** and **Trash** are menus: import a file or pasted text, export the selected setups or all of them, and bring back deleted setups.
 - With up to 12 setups, a **cassette shelf** sits above the table: one spine per setup with its car and **REV** number. Click a spine to select the setup and double-click to open it, like a row. Every save over a setup raises its REV (R01, R02…), so you can tell which version you have open.
 - **Import a tune…** in the Setup menu reads a tuning template or a tune table into a new setup (see [3.3](#33-import-a-tune-from-a-file)).
@@ -309,7 +309,7 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 
 - The Settings header holds **Axle** (Front, Rear, Both), the change count and a **More** menu. In it, **Save as preset** keeps this chassis as a preset you can pick again later (all your presets are in the Setups window's **Presets** tab, [4.1](#41-presets)). **Read from image** fills the values from a screenshot.
 
-**What the model used.** Chassis and Gearing both show a line such as *Calculated with 305/30 R17 · BM13 1.3L R (DX8) · 920 kg · 50.0 %*: the tyres, engine, mass and front weight the calculation used. When you change tyres, the engine or its parts after that, the line turns yellow (**Parts changed since the calculation**) and the gears or chassis values are stale. **Recalculate** runs the calculation again with the current parts. In Gearing it replaces your own gear changes; in Chassis it replaces your own chassis changes, and **Undo** brings them back.
+**What the model used.** Chassis and Gearing both show a line such as *Calculated with 305/30 R17 · BM13 1.3L R (DX8) · 920 kg · 50.0 %*: the tires, engine, mass and front weight the calculation used. When you change tires, the engine or its parts after that, the line turns yellow (**Parts changed since the calculation**) and the gears or chassis values are stale. **Recalculate** runs the calculation again with the current parts. In Gearing it replaces your own gear changes; in Chassis it replaces your own chassis changes, and **Undo** brings them back.
 
 ![Parts changed since the calculation, with Recalculate](img/en/82-recalculate.webp)
 
@@ -336,7 +336,7 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 
 ![Adjust: Other](img/en/13-adjust-other.webp)
 
-Steering (caster, Ackermann, steering angle), brakes, spacers, tyre sizes and your game readings for weight. The car diagram shows track, wheelbase and how much room the tyre has inside the fender, so you can stay within the usual players' rule of no tyres poking out.
+Steering (caster, Ackermann, steering angle), brakes, spacers, tire sizes and your game readings for weight. The car diagram shows track, wheelbase and how much room the tire has inside the fender, so you can stay within the usual players' rule of no tires poking out.
 
 Press **Overview →** at the bottom when you are happy; **Done · save** is on Overview.
 
@@ -538,7 +538,7 @@ Your own routes are saved in the `Routes` folder.
 
 - **Filters**: route (the current route, or all routes), the setting that changed, **Full** or **Estimate** verdicts, and rows with feel notes. Touge remembers them; **Clear filters** shows everything again.
 - **A → B → A**: when you changed a value and later changed it back on the same route, the two rows are shown as a pair. They are two separate verdicts side by side, not one combined test.
-- **Restore** on side A (before) or B (after) puts that setup back. It **never overwrites a saved setup**: if the setup you used then still has the same values, Touge opens it; otherwise it makes a new setup named *setup name · run N*, and **Undo** moves the new setup to the trash and opens your previous one again. Runs do not store tyre size, so a restore keeps your current tyres and says so.
+- **Restore** on side A (before) or B (after) puts that setup back. It **never overwrites a saved setup**: if the setup you used then still has the same values, Touge opens it; otherwise it makes a new setup named *setup name · run N*, and **Undo** moves the new setup to the trash and opens your previous one again. Runs do not store tire size, so a restore keeps your current tires and says so.
 
 ## 7. Settings and help
 
@@ -559,7 +559,7 @@ Your own routes are saved in the `Routes` folder.
 
 ![Help](img/en/31-help.webp)
 
-**?** or **F1** opens help: the three steps, the tuning guides (anti-roll bars, springs, dampers, tyres, camber and toe, differential, body dimensions, the whole chassis) and the keyboard shortcuts.
+**?** or **F1** opens help: the three steps, the tuning guides (anti-roll bars, springs, dampers, tires, camber and toe, differential, body dimensions, the whole chassis) and the keyboard shortcuts.
 
 | Key | Does |
 |---|---|

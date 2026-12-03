@@ -94,6 +94,7 @@ def main(out):
         open(f, 'w', encoding='utf-8').write(t.replace('<body>', '<body>\n' + back, 1) if '<body>' in t else re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + back, t, count=1))
     render_bible(out)
     shutil.copy2(os.path.join(BIBLE, 'banner.png'), os.path.join(out, 'assets', 'bible-banner.png'))
+    shutil.copy2(os.path.join(HERE, '..', '..', 'media', 'v0.30', 'banners', 'banner-build-tune-time.jpg'), os.path.join(out, 'assets', 'banner-build-tune-time.jpg'))
     landing = open(os.path.join(HERE, 'index.html'), encoding='utf-8').read()
     with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8') as o:
         o.write(page('Project Touge guides', landing, '', 'en', 'User guide, sharing walkthrough and Tuning Bible for Project Touge.'))

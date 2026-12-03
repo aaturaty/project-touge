@@ -1,5 +1,7 @@
 # Project Touge 峠
 
+<p><img src="media/v0.30/github/readme-hero.jpg" alt="Project Touge 0.30: Build, Tune, Time"></p>
+
 **One gutter away from being the fastest on the touge.**
 
 Project Touge is a companion app for CarX Street on Windows. It helps you build a car for a class, tune its setup from what you feel on the road, and time your runs with splits and telemetry.
@@ -7,9 +9,7 @@ Project Touge is a companion app for CarX Street on Windows. It helps you build 
 > Project Touge is an unofficial fan-made tool. It is not a CarX Technologies product and is not affiliated with or endorsed by them. It never reads, changes or injects anything into the game: time and telemetry are read from the screen, the same way you see them.
 
 <p>
-<a href="docs/guide/img/en/05a-start-paths.webp"><img src="media/readme/thumbs/05a-start-paths.webp" width="32%" alt="Build: two start paths"></a>
-<a href="docs/guide/img/en/11-adjust-chassis.webp"><img src="media/readme/thumbs/11-adjust-chassis.webp" width="32%" alt="Tune: Character bars"></a>
-<a href="docs/guide/img/en/20-drive.webp"><img src="media/readme/thumbs/20-drive.webp" width="32%" alt="Time: Drive"></a>
+<a href="docs/guide/README.md"><img src="media/v0.30/github/readme-screenshot-strip.png" alt="Build, Tune and Time in Project Touge 0.30"></a>
 </p>
 
 ## Download

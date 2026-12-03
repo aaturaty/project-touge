@@ -81,6 +81,10 @@ A new build starts from two paths:
 
 ### 3.1 Car, class and route
 
+When you come back, Build opens on a **Continue** card: your current setup with its model time, your best finished run on the route and one suggested next step. **Edit parts** opens the parts, **Open in Tune** goes to Tune, and the saved setups below the card open in one click.
+
+![Build opens on the Continue card](img/en/40-mod-car.webp)
+
 Click the car to search the full car list, and pick the class and route the same way. The power-to-weight bar above shows how close you are to the class limit.
 
 ![Car search](img/en/02-car-picker.webp)
@@ -145,48 +149,35 @@ The step row shows your choice under each step (**Custom**, **Defaults** or **Mo
 
 ### 3.5 The modules one by one
 
-The module cards with the full detail of each part of the build are on **02 Tune › Adjust › Parts**. Click a card to open it under the cards; **Close** or a second click folds it away. When a module may change, the model fills it in; when it is locked, what you set there stays.
+The module cards with the full detail of each part of the build are on **02 Tune › Adjust › Parts**. The four cards come in the order the model calculates in: **Tires**, **Aero and body**, **Engine** and **Drivetrain**. Click a card to open it under the cards; **Close** or a second click folds it away. **Get model suggestion** on a card asks the model for that part. When a module may change, the model fills it in; when it is locked, what you set there stays. Suspension has no module here: it is set in **Tune › Adjust › Chassis**.
 
-**01 Car**
+**01 Tires**
 
-![Car module](img/en/40-mod-car.webp)
+![Tires module](img/en/45-mod-tyres.webp)
 
-The car itself is fixed here; change it in step 1. You see stock mass, stock front weight, the centre of gravity height, wheelbase and track. **Weight reduction** and **Fuel tank** are picked by tier, with the mass change next to them. **Axle loads** shows how the weight sits on the axles at rest, under braking and under acceleration. **Game readings** takes the weight and front weight from the game's own menu so the model matches your car.
+Width, profile and rim for each axle, and a spacer. The top view draws the tires in scale with track and wheelbase as dimension lines, and tells you how much room is left inside the fender. **Tire set** picks the compound; the grip of each set is shown next to it. **Compare sizes on the route** drives the route with every game size on the current build and lists the times.
 
-**02 Engine**
+**02 Aero and body**
+
+![Aero and body module](img/en/43-mod-aero.webp)
+
+**Weight reduction** and **Fuel tank** are picked by tier, with the mass change next to them, and the body stage and body kit sit beside them. Front and rear wing tiers and the downforce sliders follow in the same order as the game's Part Setup. **Aero by speed** shows the extra load on each axle and the drag as speed rises, and the cards below give top speed on a straight, downforce at 200 km/h and the axle weights. **Axle loads** shows how the weight sits on the axles at rest, under braking and under acceleration.
+
+**03 Engine**
 
 ![Engine module](img/en/41-mod-engine.webp)
 
 - Pick the **engine**. **Limits** narrows the list to engines you own or can buy, or shows all of them; **Turbo**, **Racing fuel** and **Fuel stretch** switch those effects on and off.
-- The chart shows the build's torque and power over rpm. **Both**, **Torque** and **Power** choose what is drawn. The stock parts curve is dashed, and the shaded area shows where your parts gain (green) or lose (red) against stock.
-- **Fine-tune on route time** drives part and slider combinations on the route and keeps the fastest one.
-- **Parts for the class** lists every engine slot with its tier. Switch on **Choose yourself** to pick the parts by hand; a slot that cannot go up without leaving the class says so. Click a part to see its **Part setup** sliders.
-- **Component features** shows the same numbers as the game's engine view: peak power and torque, weight, torque at Low, Medium and High, rev limiter, peak rpm and boost.
+- The power curve sits above the sliders. **Both**, **Torque** and **Power** choose what is drawn. **Compare** shows the curve against a **Snapshot** you took, the **Stock** parts or your **Previous** engine, and **Take snapshot** keeps the current curve to compare with later.
+- **Parts for the class** lists every engine slot with its tier. Switch on **Choose yourself** to pick the parts by hand; a slot that cannot go up without leaving the class says so. **Part setup** shows the sliders of the part you picked, next to **Component features**: peak power and torque, weight, torque at Low, Medium and High, rev limiter, peak rpm and boost.
+- **Route-time search** fine-tunes the sliders on the current parts, or the parts as well, and keeps the fastest combination.
 - **Compare engines** opens the engine curve page (3.6), and **Save engine build** keeps this engine to compare later.
 
-**03 Drivetrain**
+**04 Drivetrain**
 
 ![Drivetrain module](img/en/42-mod-drivetrain.webp)
 
-Gearbox, drive layout and shift time. **Gear ratios** shows each gear and the final drive, and how far each one is from stock. The **gearing profile** picks a ready set of ratios or your own. The **shift chart** draws rpm against speed through the gears with the shift point and the limiter, and below it you see top speed on the route, 0–100 and 100–200 km/h. The **Differential** row shows the locks and preload; **Tune →** takes you to the diff in Tune, where you can drag it (5.4).
-
-**04 Aero and body**
-
-![Aero and body module](img/en/43-mod-aero.webp)
-
-Body kit, front and rear wing tiers and the downforce sliders, in the same order as the game's Part Setup. **Aero by speed** shows the extra load on each axle and the drag as speed rises, and the cards below give top speed on a straight, downforce at 200 km/h and the axle weights.
-
-**05 Suspension**
-
-![Suspension module](img/en/44-mod-suspension.webp)
-
-Suspension is always Prototype, because that is what lets you set everything. **Suspension state** draws the car at rest, under braking, under acceleration and at 200 km/h; **Bounce** shows how quickly the body settles. Below are the weight split, roll stiffness split (LLTD), natural frequencies, damping ratios and how far aero presses the car down at speed. Enter the game's **front weight**. The roll stiffness split is shown for information; route time does not depend on it.
-
-**06 Tires**
-
-![Tires module](img/en/45-mod-tyres.webp)
-
-Width, profile and rim for each axle, and a spacer. The top view draws the tires in scale with track, wheelbase and the room left inside the fender. **Tire set** picks the compound; the grip of each set is shown next to it. **Compare sizes on the route** drives the route with every game size on the current build and lists the times.
+Gearbox, drive layout, clutch and shift time. **Gear ratios** shows each gear and the final drive, and how far each one is from stock. The **gearing profile** picks a ready set of ratios or your own. The **shift chart** draws rpm against speed through the gears with the shift point and the limiter, and below it you see top speed on the route, 0–100 and 100–200 km/h. The **Differential** row shows the locks and preload; **Tune →** takes you to the diff in Tune, where you can drag it (5.4).
 
 ### 3.6 Compare engines: torque and power
 
@@ -239,7 +230,7 @@ Applying a preset changes **only the parts it covers**: a chassis-and-diff prese
 
 ## 5. Tune: fix what you feel
 
-The Tune tab has three views: **Symptom**, **Adjust** and **Overview**, in the order you usually need them. Adjust has a switch at the right end of its folder row: **All** shows every setting by folder, **My view** shows only the sliders and numbers you pick yourself (5.5). Touge remembers your choice. Adjust also has its own **View** menu (**Settings only**, **Simple**, **Advanced**) that decides how much detail you see there; Simple is a good start. Symptom and Overview always show everything. Once the car has your own build or a saved setup, Tune opens in Overview. Without a car, Tune shows a **Choose car** button.
+The Tune tab has three views: **Symptom**, **Adjust** and **Overview**, in the order you usually need them. Adjust shows every setting by folder, and its own **View** menu (**Settings only**, **Simple**, **Advanced**) that decides how much detail you see there; Simple is a good start. Symptom and Overview always show everything. Once the car has your own build or a saved setup, Tune opens in Overview. Without a car, Tune shows a **Choose car** button.
 
 The **Preset** picker sits at the top: **Model** is Touge's own result and **CalcX by StepUnique** the community calculator's formulas; changing the preset replaces the chassis and diff values. Your own presets are at the end of the list. The bottom of each Adjust and Overview page has **Back** and **Next** buttons that run **Parts → Chassis → Gearing → Other → Overview**, and **Done · save** is on Overview. While Tune works on a model car, a line at the top says so, and **Enter build** takes you to the Build tab to enter your own. Sliders show the game's slider limits as marks, so you can see how much room is left.
 
@@ -270,7 +261,7 @@ Symptom answers one question at a time: what does the car do, what do I change f
 - **Tried changes** lists what you decided for this car (kept, another step, undone), also after a restart, and changes that did not help are listed last for that symptom. **Reset tried changes for this car** clears the list.
 - A run that sits on the limiter in top gear, or at low revs at the corner bottoms, suggests a **gearing** change and links to Adjust › Gearing.
 
-If you have changed values since the run, a note says so: the findings describe the run's values until you time the new ones. The timeline, the page buttons and More settings are not shown on Symptom; they are on Adjust. In Adjust, Overview and My view a symptom you picked follows as one row: the suggested change, **Apply** and **Open Symptom**.
+If you have changed values since the run, a note says so: the findings describe the run's values until you time the new ones. The timeline, the page buttons and More settings are not shown on Symptom; they are on Adjust. In Adjust and Overview a symptom you picked follows as one row: the suggested change, **Apply** and **Open Symptom**.
 
 At the bottom, **Car feels good?** links to **Overview** for all the values, or to Adjust if you already know what to change.
 
@@ -280,7 +271,7 @@ The effects are estimates (◐). One change and one timed run at a time tells yo
 
 Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis**, **Gearing** and **Other**. Mode, folder, advice, view and preset share one bar at the top, so the first sliders show without scrolling.
 
-**Sliders work the same everywhere.** While you drag, the value and the panel around it (ride frequency, LLTD, the balance chart, damper charts, the sawtooth) follow the drag; nothing is saved or added to undo until you let go. A changed slider shows a yellow dot and its difference to the saved value; click the difference, or double-click the slider, to go back. From the keyboard: Tab to a slider, the arrow keys move one step, **Shift** + arrow ten, **Home** and **End** go to the limits and **Enter** lets you type a value. The mouse wheel changes a slider only after you have clicked it, so scrolling the page never moves a value. The pin on a slider's row adds it to **My view** (5.5).
+**Sliders work the same everywhere.** While you drag, the value and the panel around it (ride frequency, LLTD, the balance chart, damper charts, the sawtooth) follow the drag; nothing is saved or added to undo until you let go. A changed slider shows a yellow dot and its difference to the saved value; click the difference, or double-click the slider, to go back. From the keyboard: Tab to a slider, the arrow keys move one step, **Shift** + arrow ten, **Home** and **End** go to the limits and **Enter** lets you type a value. The mouse wheel changes a slider only after you have clicked it, so scrolling the page never moves a value.
 
 **Advice for this build** opens at the top of Parts, Chassis and Gearing. It reads through that part of the build and explains it, and the number of notes also shows on the tab (for example **Chassis · 1**).
 
@@ -297,7 +288,7 @@ Adjust shows every setting with a slider. It has four tabs: **Parts**, **Chassis
 - **Axle** picks **Front**, **Rear** or **Both**.
 - **Settings** (left): **General** folds into a one-line summary (weight, front weight, brake balance, pressures). **Springs** are open first with **Spring length** right under them, then **Anti-roll bars** (open), **Dampers** and **Camber & toe**. Open **How this works** under a group for the mechanism behind it. Spring-length sliders show the bump-stop zone, and every slider steps and stops like the game's own slider.
 - **Character & balance** (right) has your **monitors** on top and two tabs:
-  - **Character ◐** shows how your setup changes the car across six traits measured on the game-physics bench for this car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and travel to the bump stop. The rows are in two groups, **Corner phases** (entry, mid-corner, exit) and **Chassis** (body roll, inner wheel, bump stop). The bars follow your drag live: the centre line is where you started this Tune session, the bar is the change now and the thin tick is the model's own setup.
+  - **Character ◐** shows how your setup changes the car across six traits measured in the game's physics for this car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and travel to the bump stop. The rows are in two groups, **Corner phases** (entry, mid-corner, exit) and **Chassis** (body roll, inner wheel, bump stop). The bars follow your drag live: the centre line is where you started this Tune session, the bar is the change now and the thin tick is the model's own setup.
   - The right column is one instrument unit: your monitors are MFD cells, and **LIVE / HOLD** in its header picks what the sliders and Character compare against. **LIVE** compares with the start of this Tune session; **HOLD** locks the current values, so you can try several sliders against them. **Reset** still goes back to the start of the session, and saving, a preset or another car releases the hold. Under each slider track, faint detent ticks mark the steps.
   - **Balance & numbers** keeps the suspension values (damping ratios, roll gradient, roll stiffness, ride frequency), the **LLTD** bar and the front/rear **balance** meters for springs, slow bump and fast bump. Drag the LLTD bar or a meter line to move the front/rear split while keeping the total stiffness.
 
@@ -393,21 +384,6 @@ In **Advanced**, the chart in column B follows the group you open: springs, spri
 Values go to the game list when you let go, and the model time updates without redrawing the page, so nothing jumps and keyboard focus stays where it was. To type an exact value instead, click the number next to a slider.
 
 **Density.** Settings › General › Density › **Compact** fits more sliders on the screen (a slider row is 32 px instead of 40 px).
-
-### 5.5 My view
-
-![My view](img/en/70-my-view.webp)
-
-**My view** puts the sliders, numbers and charts you use most on one page, your own cockpit for tuning. Open it with **My view** at the right end of Adjust's folder row; **All** brings the folders back. It is the same for every car, so the sliders you set every time are always in the same place.
-
-- **My sliders** on the left work like the sliders in Adjust. By default they are the springs, the anti-roll bars, the slow bump dampers, the diff locks, the final drive and the wheel offsets. Add or remove any slider with its pin.
-- **My monitors** on top of the right column are a strip of numbers to watch, for example the model reference time, roll stiffness front share, roll gradient, ride frequency and top speed. The same strip shows at the top of Character & balance in Adjust.
-- **Widgets** below are the bigger pictures: **Car character ◐**, **Balance & numbers**, a low **Gearing · sawtooth** chart and a **Differential lock** card whose arcs you can drag.
-- **Auto-Focus Lens** follows the last slider you touched and shows the numbers that slider moves, so one view is enough while you tune: springs and bars show roll gradient, ride frequency and front roll-stiffness share; dampers a bump force line and damping ratios; spring length the bump-stop margin; diff sliders the lock split and preload; final drive the limiter in top gear and top speed; wheel offsets the room left inside the fender.
-- To add a slider, press the pin on its row in Adjust.
-- **Edit** opens the list of everything you can add, grouped as **Actions**, **Widgets** and **Monitors**. Tick what you want, remove with **×**, and drag the ⠿ handle (or use the arrow keys on it) to change the order. **Reset to default** brings back the starting set, and **Done** closes the editor.
-
-![Editing My view](img/en/71-my-view-edit.webp)
 
 ## 6. Time: drive, time and analyse
 
@@ -544,7 +520,7 @@ Your own routes are saved in the `Routes` folder.
 
 ![Settings](img/en/30-settings.webp)
 
-- **General**: language, text size, view level for Adjust, **Density** (Comfortable or Compact), animations, **Units** (km/h and kg, or mph and lb: Touge still calculates in metric and changes only the numbers shown; charts and help texts stay metric), **Background map** (Normal, Dim or Off), **Start page** (the last page you used, Build, Tune, My view or Time), **Header** and **Reset layout** (puts panel order, hidden and collapsed panels, Tune mode and folder back to default; My view and settings are kept).
+- **General**: language, text size, view level for Adjust, **Density** (Comfortable or Compact), animations, **Units** (km/h and kg, or mph and lb: Touge still calculates in metric and changes only the numbers shown; charts and help texts stay metric), **Background map** (Normal, Dim or Off), **Start page** (the last page you used, Build, Tune or Time), **Header** and **Reset layout** (puts panel order, hidden and collapsed panels, Tune mode and folder back to default; your settings are kept).
 - **Data and backups**: where your data is, a button to open the folder, **Export all setups** and, if you came from Touge 0.12 or older, **Old run files**: the size of `Data\Legacy\Runs`, which nothing reads any more, and **Remove…** to delete it after you confirm. Your times, runs and analysis are kept elsewhere.
 - **Timing**: the same readiness rows as the Drive view, then the screen reader options.
 - **Game physics** (Experimental, off by default): lets Touge test settings with the game's car physics. It runs on Touge's own implementation of that physics, so the game does not need to be installed in a findable folder. Its results are not yet confirmed by measured runs (◐).

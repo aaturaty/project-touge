@@ -37,7 +37,6 @@ The main parts:
 - **Build Wizard:** 01 Build starts with two paths. Enter the build you already have, or let the model build the car step by step (target, body and aero, engine, drivetrain, tires) and see the estimated time gain against stock or your saved build.
 - **Car character model (125 cars, ◐):** Tune › Chassis shows how your setup changes mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and bump-stop travel, live while you drag a slider. **Base setup** solves chassis and diff from each car's own physics and keeps what you set yourself.
 - **Symptom advisor and race engineer (◐):** pick a symptom and get up to three concrete changes for your exact car. After your next runs Touge tells whether the change **Helped**, was a **Trade-off** or **Did not help**, sorts symptoms by the seconds they cost and marks where to **Start here**.
-- **My view cockpit:** your own sliders, widgets and monitors on one page, with an **Auto-Focus Lens** that follows the last slider you touched.
 - **Timing on a second monitor:** Drive follows the car live with the gap, next split and the ghost on the map; with one monitor the small timer window (F8) sits on top of the game.
 - **Presets:** the built-in chassis presets are **Model** and **CalcX by StepUnique**. Setups saved with an older preset keep their own values.
 - **Game physics (Experimental):** tests settings with the game's car physics. It needs no files from the game.
@@ -103,13 +102,12 @@ Start with one of two paths: **enter the build you already have** (Part Setup sc
 
 - **Symptom:** pick what the car does by corner phase and get up to three concrete changes for your exact car (◐). After your next runs, the race engineer tells whether the change helped.
 - **Adjust:** move the chassis, gearing and diff yourself while the **Character ◐** bars show how balance, rotation, wheelspin, roll and bump-stop travel move, calculated from the game's own physics. **Base setup** solves a starting chassis and diff for each car. Each change explains why it helps, with a link to the matching chapter of the Tuning Bible.
-- **My view:** your own cockpit with the sliders, widgets and monitors you use most, and an Auto-Focus Lens on the last slider you touched. Sliders follow your drag in real time and work from the keyboard.
 - **Presets:** keep chassis, diff and gear sets and apply only the parts you want; after a tire or engine change, **Recalculate** brings the gears and chassis up to date.
 
 <p>
 <a href="docs/guide/img/en/10-symptom.webp"><img src="media/readme/thumbs/10-symptom.webp" width="32%" alt="symptom"></a>
 <a href="docs/guide/img/en/11-adjust-chassis.webp"><img src="media/readme/thumbs/11-adjust-chassis.webp" width="32%" alt="adjust chassis"></a>
-<a href="docs/guide/img/en/70-my-view.webp"><img src="media/readme/thumbs/70-my-view.webp" width="32%" alt="My view"></a>
+<a href="docs/guide/img/en/12-adjust-gearing.webp"><img src="media/readme/thumbs/12-adjust-gearing.webp" width="32%" alt="adjust gearing"></a>
 </p>
 
 ### Time

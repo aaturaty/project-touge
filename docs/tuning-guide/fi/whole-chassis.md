@@ -12,7 +12,7 @@ Etene isosta pieneen, yksi muutos kerrallaan, ja ratkaise oire sillä vivulla, j
 
 Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
 
-Aiheluvut: [Vakaajat](anti-roll-bars.md) · [Jouset](springs.md) · [Renkaat](tyres.md) · [Vaimentimet](dampers.md) · [Camber ja toe](camber-and-toe.md) · [Korin dimensiot](body-dimensions.md) · [Diffi](differential.md)
+Aiheluvut: [Vakaajat](vakaajat.md) · [Jouset](jouset.md) · [Renkaat](renkaat.md) · [Vaimentimet](vaimentimet.md) · [Camber ja toe](camber_toe.md) · [Korin dimensiot](korin_dimensiot.md) · [Diffi](diffi.md)
 
 ## Isoimmat vivut
 
@@ -106,11 +106,11 @@ Aloita uusi auto Tougen **perusalustasta** (Säädä → Alusta) ◐. Aja muutam
 
 Kolme asiaa on toistunut jokaisessa kokeessa:
 
-1. **Vakaajajako tulee ennen kaikkea muuta.** Kokemuksemme mukaan yksi jaon korjaus ratkaisi yhdeksän auton ongelmat kerralla.
+1. **Vakaajajako tulee ennen kaikkea muuta.** Yksi jaon korjaus ratkaisee usein useita oireita kerralla.
 2. **Joustovara tulee ennen matalaa koria.** Lisää jousen pituutta on tehnyt autosta sekunteja nopeamman, vaikka painopiste nousi.
 3. **Kaasulukko ei saa olla liian matala.** Simulaatiomallissa 0 oli selvästi hitain, ja 0,24–0,30 on toiminut pelissä. Sen yläpuolella ero on lähinnä tuntumaa.
 
-**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä):** build ratkaisi eniten, sitten tasapaino ja viimeisenä diffi. Alavoima, massa ja rengaskoko muuttivat kierrosta 2–18 s, kun taas alustasäädöt järkevästä lähtökohdasta jäivät alle sekunnin (poikkeus oli hyvin pehmeä takavakaaja, 3,7 s hitaampi). Enemmän alavoimaa molemmille akseleille oli 2,8 s nopeampi; enemmän vain taakse 1,4 s hitaampi (aliohjaus keskinopeissa mutkissa) ja vain eteen 0,6 s nopeampi. 50 kg vähemmän massaa oli 2,1 s nopeampi. Tasapainomuutokset kyllästyvät eivätkä summaudu. Noin 15 %:n loppuvälitysalue pysyi 0,3 s:n sisällä.
+**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): build ratkaisi eniten, sitten tasapaino ja viimeisenä diffi. Alavoima, massa ja rengaskoko muuttivat kierrosta 2–18 s, kun taas alustasäädöt järkevästä lähtökohdasta jäivät alle sekunnin (poikkeus oli hyvin pehmeä takavakaaja, 3,7 s hitaampi). Enemmän alavoimaa molemmille akseleille oli 2,8 s nopeampi; enemmän vain taakse 1,4 s hitaampi (aliohjaus keskinopeissa mutkissa) ja vain eteen 0,6 s nopeampi. 50 kg vähemmän massaa oli 2,1 s nopeampi. Tasapainomuutokset kyllästyvät eivätkä summaudu. Noin 15 %:n loppuvälitysalue pysyi 0,3 s:n sisällä.
 
 ## Varmistamatta
 

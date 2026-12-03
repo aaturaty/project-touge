@@ -44,7 +44,7 @@ Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallis
 | Muutos | Odota | Liikaa | Kokemus |
 | --- | --- | --- | --- |
 | Etuvakaaja | Keula kantaa enemmän siirtoa. Perä rauhoittuu nopeissa mutkissa ja raja tulee keulasta. Pitkällä autolla myös jarrutuksen ja trail brake -vaiheen aliohjaus vähenee. | Keula työntää tasaisissa mutkissa ja kaasulla nopeissa mutkissa. | ● Jaon siirto eteen korjasi herkän perän ja jarrutusaliohjauksen pelissä. ● Liian jäykkä etuvakaaja on maksanut lähes kaksi sekuntia. |
-| Takavakaaja | Perä kääntää autoa: terävämpi sisäänohjaus ja vähemmän kaasu-aliohjausta. Nopeampi lyhyellä autolla. | Perä irtoaa "kuin katkaisijasta" sivukuormassa, pitkä auto aliohjaa jarrulla ja keskikohdan kaasu pyöräyttää sen. | ● Pehmeä etu ja jäykkä taka on ollut nopein lyhyillä autoilla. ◐ Jäykän takavakaajan reilu pehmennys maksoi useita sekunteja. ● RX-7 FD 16/58 → 16/66 ajoi reitin ennätyksen 6:07,36 17.11. (natiivi −1,1 s ◐, 74 jo hitaampi). |
+| Takavakaaja | Perä kääntää autoa: terävämpi sisäänohjaus ja vähemmän kaasu-aliohjausta. Nopeampi lyhyellä autolla. | Perä irtoaa "kuin katkaisijasta" sivukuormassa, pitkä auto aliohjaa jarrulla ja keskikohdan kaasu pyöräyttää sen. | ● Pehmeä etu ja jäykkä taka on ollut nopein lyhyillä autoilla. ◐ Jäykän takavakaajan reilu pehmennys maksoi useita sekunteja. |
 
 Suunta on sama kuin oikeassa autossa, mutta raja on autokohtainen. Aloita auton akselivälistä, älä yleisestä "jäykempi etu" -säännöstä.
 
@@ -85,7 +85,7 @@ Etsi ensin jako ja vasta sitten kokonaisjäykkyys. Aloita auton akseliväliin so
 
 Toimiva vakaajasetup pätee vain sen auton omilla jousilla ja renkailla, koska jouset ja raide ovat osa samaa kallistusjäykkyyttä. Jos vaihdat jouset, siirrä vakaajia niin, että jako pysyy.
 
-**Simulaatiokokemus ◐ (Tougen simulaatiomalli, ei testattu pelissä):** pehmeä etu ja jäykkä taka oli nopein. Takavakaajan pehmennys jäykästä päästä maksoi 1–4 s, etuvakaajan jäykistys 0,7–1,2 s. Tee pehmeä keula vakaajalla, älä jousella: jäykkä etuvakaaja pehmeällä etujousella oli 1,7 s hitaampi. Tasapainomuutokset kyllästyvät: viisi samansuuntaista muutosta antoi yksitellen −2,3 s mutta yhdessä vain −1,2 s.
+**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): pehmeä etu ja jäykkä taka oli nopein. Takavakaajan pehmennys jäykästä päästä maksoi 1–4 s, etuvakaajan jäykistys 0,7–1,2 s. Tee pehmeä keula vakaajalla, älä jousella: jäykkä etuvakaaja pehmeällä etujousella oli 1,7 s hitaampi. Tasapainomuutokset kyllästyvät: viisi samansuuntaista muutosta antoi yksitellen −2,3 s mutta yhdessä vain −1,2 s.
 
 ## Varmistamatta
 

@@ -34,5 +34,18 @@ Images for posts, profiles and link previews. Free to share when you talk about 
 | `feature-flyer-10-presets-1080x1350.png` | 1080 × 1350 | 0.16 feature: presets that cover chassis, diff or gears, and Recalculate |
 | `icon-1024.png` … `icon-128.png`, `icon.ico` | square | Profile picture, server icon |
 
+## 0.30 media kit (`v0.30/`)
+
+Release, social and Discord images for 0.30, all in English. Free to share when you talk about Project Touge.
+
+| Folder | What is in it |
+|---|---|
+| `v0.30/github/` | `readme-hero.jpg` (1280×320), `readme-screenshot-strip.png` (1280×360), `release-header-030.jpg` (1280×400), `social-preview.jpg` (1280×640, for Settings › Social preview) |
+| `v0.30/banners/` | Five 1500×500 headers (X, Discord, YouTube) |
+| `v0.30/flyers/` | Four 1080×1350 flyers: what is new, how it works, safe by design |
+| `v0.30/social/` | 1080×1080 posts and stories, one feature each |
+| `v0.30/dividers/` | 1500×90 Discord channel headers |
+
+
 Screenshots are from Project Touge in English: the older posts from v0.9 to v0.11 beta, the 0.16 flyers from v0.16.0 beta. Telemetry is from real runs on North Touge (Toyota AE86, record 6:08.89, and Mazda RX-7 FD, 6:07.36).
 Game images © CarX Technologies, used with their permission to the Project Touge community. Project Touge is an unofficial fan-made tool, not affiliated with or endorsed by CarX Technologies.

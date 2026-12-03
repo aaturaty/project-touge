@@ -54,76 +54,19 @@ Class is calculated from peak power, so at the class limit the fastest engine is
 3. Rev limiter as high as the curve carries; on turbo engines lower the boost until the mid-range hump flattens.
 4. Lightening fully on and stock tank. If the power does not fit, lower the sliders first and add mass only as a last resort.
 
-## Engines at the class limit (◐, preliminary)
+## Which engine to pick at the class limit ◐
 
-Search on 17 Nov with the Touge route model on North v2 in C3 (S15 and AE86). For each engine, parts, sliders, lightening and tank were searched from 12 starting points and the result was compared with Touge's own fit. These are simulation model results; the native and in-game checks are below the table.
+The class measures peak power per weight, but on a touge the lap is decided by acceleration out of corners. Two engines with the same class can differ by several seconds on a lap. What separates them:
 
-| Engine | Stock in | S15 gap to best | AE86 gap to best | Gain over Touge's own fit | Native S15 / AE86 vs current |
-| --- | --- | --- | --- | --- | --- |
-| N14B | MCS | 0.0 | 0.0 | −6…−8 s | +1.7 ± 0.3 / −0.2 ± 0.3 |
-| PV2 | MX-5 ND | +0.6 | +0.6 | −3…−5 s | +0.4 ± 0.3 / −0.9 ± 0.1 |
-| DL20 | DTS | +1.6 | +1.6 | −6…−8 s | +3.3 ± 0.2 / +1.0 ± 0.2 |
-| RDA | FST | +0.7 | +1.2 | −0.1…−0.4 s | +1.4 ± 0.2 / +0.1 ± 0.2 |
-| GE4 | E86 | +2.0 | +1.6 | −1…−3 s | – / +1.1 ± 0.2 |
-| 2ZG | LTS | +2.2 | +2.6 | −5…−7 s | – |
-| B13 | FX7 | +2.3 | +2.5 | −9…−10 s | – |
-| S02 | 20R | +2.9 | +2.8 | −4…−6 s | – |
-| BM13 | DX8 | +2.4 | +4.1 | −0.2…−0.4 s | – |
+1. **Acceleration in the 60–150 km/h range predicts the lap time, as long as the engine does not add much mass.** A heavy engine can lead on the straight and still lose in the corners. Top speed hardly matters: drag caps every engine at roughly the same speed.
+2. **A turbo gives mid-range torque that the class does not fully count.** Most of the quickest builds are turbocharged, but a turbo does not make up for a heavy engine.
+3. **For naturally aspirated engines, a flat power curve over the shift band wins** (about 70–100 % of the limiter). The engines that hold close to peak power the longest are fastest.
+4. **Engine braking and inertia do not separate engines.** In the game data they are the same for all of them ●.
+5. **The car decides.** A light car cannot fit an equally strong turbo engine in the class, so the best engine in a heavy car is not always the best in yours. Test your top candidates in your own car, and search the final drive again after a swap.
 
-**Native 17 Nov (8 repetitions, ◐):** the model and the native simulation disagree. In the S15 the current ND tune was fastest and the Mini was 1.7 s slower. In the AE86 the ND engine with the model's tune was 0.9 ± 0.1 s faster than the current 4A-GE tune, and the Mini was within the noise. So the model's ranking cannot be used yet; the most robust finding is the ND engine (PV2) in a light RWD car. A rerun with the AE86's current setup (ratios 2.91/2.04/1.51/1.15/0.97/0.86, decel lock 0.28) gave ±0 at FD 4.50, −1.0 ± 0.1 s at FD 4.35 and −0.3…−0.4 s at other FDs, so the gain depends on gearing and is not yet certain. **In-game test 17 Nov (●, AE86, North v2):** GE4 runs 43–44 371.36 / 371.20 s. PV2 with the player's own tune (limiter 8687 and Peak RPM 9742 at max, High 218, Medium 281, Low 332): FD 4.52 runs 45–46 372.97 / 370.97 s, **FD 4.35 runs 47–48 369.03 / 369.22 s (−2.1 s vs the GE4, repeated)**. The native simulation predicted −1.0 ± 0.1 s for FD 4.35, so the direction was right. The model's Part Setup values were not run in the game. The player shifts up at about 8800–9000 rpm and spends 15–25 % of the lap above 8500 rpm, so lowering the limiter is probably harmful even though the models do not see it ◐. For now the most reliable line: limiter and Peak RPM up, Low up, Mid and High down until the class is filled. According to the model, engines with a high part factor (Mini 0.84 + turbo 1.6, ND and Datsun 0.89) gain the most from the sliders. Touge's fit at the time (17 Nov) left 3–10 s on them; engine selection was changed on 18 Nov (below).
+Keep the rev limiter high. Players shift up at about 90 % of the limiter and spend a large part of the lap near it, so a lowered limiter costs time in the fast sections even when it buys a little mid-range torque ◐.
 
-## Why the same class gives different lap times (Supra test 17 Nov, ◐)
-
-The class measures peak power per weight (PS/t), but on North the lap is decided accelerating out of corners. The test put 30 popular engines (two batches) in a Supra A90 (heavy enough for all of them), each tuned in the model to the class limit with its own gearing, and ran them in the native simulation (8 repetitions, North v2) and in a straight-line test on a flat road.
-
-| Engine | Stock in | North diff (s) | 60–150 km/h (s) | 100–200 km/h (s) | Top speed (km/h) | Mass (kg) | Turbo |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 2TS | V7G | −3.8 | 5.04 | 8.90 | 257 | 903 | factory |
-| G1E6 | YRS | −3.4 | 5.09 | 8.99 | 255 | 889 | factory |
-| GU4 | R86 | −3.0 | 5.15 | 8.95 | 259 | 952 | – |
-| DL20 | DTS | −3.0 | 5.07 | 8.93 | 259 | 925 | kit |
-| N14B | MCS | −2.8 | 5.15 | 9.09 | 255 | 894 | factory |
-| S02 | 20R | −2.7 | 5.22 | 8.85 | 260 | 947 | – |
-| B1A6 | V45 | −2.6 | 5.12 | 9.20 | 257 | 914 | kit |
-| RS20T | S13 | −2.6 | 5.23 | 9.03 | 259 | 945 | factory |
-| E25 | SFR | −2.6 | 5.06 | 8.99 | 256 | 891 | factory |
-| RS20 | Swap | −2.5 | 5.23 | 8.98 | 260 | 959 | kit |
-| RS20T | S15 | −2.4 | 5.40 | 9.37 | 256 | 953 | factory |
-| 4A-GE | Swap | −2.2 | 5.30 | 9.44 | 254 | 908 | kit |
-| 46G3 | EV6 | −2.0 | 5.32 | 9.20 | 257 | 944 | factory |
-| DA15 | HC6 | −1.9 | 5.36 | 9.28 | 256 | 903 | kit |
-| GE4 | E86 | −1.7 | 5.28 | 9.10 | 257 | 908 | – |
-| S1B4 | M30 | −1.3 | 5.28 | 9.30 | 256 | 905 | – |
-| 2ZG | LTS | −1.2 | 5.36 | 9.10 | 257 | 904 | – |
-| RDA | FST | −1.2 | 5.18 | 8.80 | 262 | 1009 | factory |
-| G64 | ECL | −0.9 | 5.38 | 9.26 | 258 | 941 | – |
-| PV2 | MX-5 ND | −0.6 | 5.32 | 9.33 | 255 | 898 | – |
-| GE3 | 2MR | −0.4 | 5.37 | 9.11 | 256 | 902 | – |
-| BR13 | DX7 | −0.3 | 5.44 | 9.48 | 260 | 966 | factory |
-| KA20 | HCR | +0.3 | 5.07 | 8.57 | 266 | 1041 | – |
-| BM13 | DX8 | +0.4 | 5.47 | 9.70 | 256 | 961 | – |
-| F2C0 | HS2 | +0.5 | 5.37 | 9.21 | 260 | 955 | – |
-| 4G63 | Swap | +0.8 | 5.25 | 8.85 | 264 | 1067 | factory |
-| ME10 | B19 | +0.8 | 5.58 | 9.74 | 253 | 923 | – |
-| B13 | FX7 | +0.9 | 5.55 | 10.14 | 253 | 911 | factory |
-| B1B6 | HC9 | +1.5 | 5.40 | 9.44 | 260 | 943 | – |
-| B411T | EVX | +3.6 | 5.21 | 8.72 | 269 | 1113 | factory |
-
-The North difference is against an S02 tune driven in the game (975 kg); the model tunes are ~28 kg lighter (empty tank, full weight reduction), so the order between engines is more reliable than the gap to zero. Mass is the whole car with the model tune; 60–150 is the better of the model gearing and the long-sixth gear set.
-
-**What follows:**
-
-1. **60–150 km/h predicts the North time when the engine does not make the car heavy** (under 1000 kg: correlation 0.85; 0.1 s quicker 60–150 ≈ 0.9 s quicker lap). Heavy engines (RDA, Civic Type R, 4G63, Evo X, 1009–1113 kg) lead on the straight but are slow on North: across all 30 the correlation is only 0.53, and 60–150 plus mass together give 0.83 (10 kg ≈ 0.2 s per lap). 100–200 km/h predicts poorly (0.25) and top speed not at all: air drag caps every engine at 253–269 km/h.
-2. **A turbo gives mid-range torque that the class does not fully count.** Eight of the top ten are turbocharged (factory turbo or a turbo kit chosen by the search). A turbo does not save a heavy engine: the RDA, 4G63 and Evo X pay for their mass in corners.
-3. **For naturally aspirated engines the flatness of the curve over the shift band decides** (70–100 % of the limiter): S02 and GE4 (mean power 96 % of peak) are best, EK9 (81 %), 190E (89 %) and Eclipse (90 %) slowest.
-4. **Engine braking and inertia do not explain the differences**: in the game data they are the same for every engine ●.
-5. **The car decides.** In the S15 the same native test gave the opposite result (DL20 +3.3, Mini +1.7 vs the ND). A lighter car cannot fit an equally strong turbo engine in the class. Test the top candidates in your own car, and search FD again after the swap.
-
-Touge uses this in engine selection from 0.12.0 ◐. The model now shifts up at about 0.90 × the limiter, like the player and the native sim, and parts and sliders are fitted to the class for the shortest acceleration time and lowest mass instead of the highest average power. In the native sim the best predictor is the native 60–150 itself, but in the model 50–120 km/h + mass follows the native North time best (Supra 90 builds r 0.85, S15 r 0.92; the model's 60–150 r 0.73), because the model and the native sim differ in 1st-gear acceleration. Native check on North v2: in the Supra the new builds were 0.4 s faster on average than the earlier search, and 6 of the native sim's 8 best engines are in the selection's top 12 (2 before). In the S15 the selection's top four were 0.35 s faster on average than before, but the best single build (Forester, old fit) beat the new one by 0.5 s. No candidate was faster than the current S15 setup (ND engine).
-
-Two refinements (18 Nov) ◐. **The rev limiter is not lowered in selection:** the 50–120 fit lowered the limiter slider on turbo engines (Forester 7432 → 6630 rpm) to buy a little torque, but in the native sim the low limiter lost in the fast sections: keeping the limiter made the Forester 1.8 s faster in the AE86 and 0.4 s faster in the S15, and in the Supra the high-limiter build was 4.0 s faster. **Finishing:** the top three candidates are finally tuned on route time with the user's weight-reduction and fuel-tank settings, and the build is locked. In the native sim the finished Forester was 3.9 s faster in the S15 and 4.0 s faster in the Supra than the unfinished one. In the Supra, Touge's recommendation (ND or Forester) was 2.6–2.8 s faster natively than the current setup (GT-R engine). In the AE86 and S15 the current ND engine stayed fastest: the model's suggestions were 0.7–2.8 s behind it natively. So the model finds good engines, but differences under 1 s in its predictions are not reliable. Try the recommendation in the game before replacing an engine that works.
-
-Not yet confirmed in the game.
+Touge's engine search follows these points: it fits parts and sliders to the class for the shortest acceleration time and lowest mass, then tunes the best few on route time with your weight-reduction and fuel-tank settings. Its suggestions are good starting points, but differences under about a second between engines are not reliable. Try the recommendation in the game before you replace an engine that already works.
 
 ## Part factors by engine ●
 
@@ -271,7 +214,7 @@ All 137 engines from the game data (part_stat_factors), largest first. The part 
 
 ## Not yet confirmed and sources
 
-- The engine comparison comes from the Touge route model (◐). The native simulation (17 Nov, 8 repetitions) did not confirm the model's ranking; the ND engine in the AE86 (−0.9 s) is worth an in-game test.
+- The engine comparison comes from Touge's route model (◐). Engine rankings in the game's own physics differed for some cars, so test your top candidates in your own car.
 - Whether the part factor explains players' experience of "hidden stats" on the Mini and S02 is an inference (◐). The S02's factor of 0.80 is above average, but in the model it finished 2.8 s off the best because of its heavy mass (199 kg).
 - Sources: Touge's engine searches and the game's engine component data.
 

@@ -15,7 +15,7 @@ The guide uses short everyday words. This table shows the name of each setting i
 | Spring, spring rate | Spring Stiffness | Wheel rate. Game value × 1000 = N/m. |
 | Slow bump, slow rebound | Slow Bump, Slow Rebound | Damping below the 0.1 m/s knee: body motion in braking, turn-in and on throttle. |
 | Fast bump, fast rebound | Fast Bump, Fast Rebound | Damping above the knee: bumps, kerbs and gutters. |
-| Camber | Camber | Tyre angle; the game adds −3…+5° depending on spring extension. |
+| Camber | Camber | Tire angle; the game adds −3…+5° depending on spring extension. |
 | Toe | Wheel Toe | Wheel direction in degrees; + = toe-in. |
 | Caster | Caster Angle | Steering axis tilt; changes camber when steering. |
 | Ackermann | Ackermann Angle | 0 = full Ackermann, 100 = parallel wheels. |
@@ -24,9 +24,9 @@ The guide uses short everyday words. This table shows the name of each setting i
 | Preload | Preload | Constant diff lock in newton-metres, also with the clutch pressed. |
 | Brake balance | Front Brake Balance | Share of brake torque on the front axle. |
 | Offset, spacer | Front / Rear Wheel Offset | Wheel position outwards; track = base track + offset. |
-| Tyre pressure | Pressure | Grip peaks at 2.0 bar; higher pressure lowers rolling resistance. |
-| Tyre profile | Tire profile | Sidewall height in percentage points (±10). |
-| Final drive, FD | Final drive | The last ratio; overall ratio = gear × final drive; at the wheel it acts as (gear × final drive) / tyre radius. |
+| Tire pressure | Pressure | Grip peaks at 2.0 bar; higher pressure lowers rolling resistance. |
+| Tire profile | Tire profile | Sidewall height in percentage points (±10). |
+| Final drive, FD | Final drive | The last ratio; overall ratio = gear × final drive; at the wheel it acts as (gear × final drive) / tire radius. |
 | Centre of gravity | Center of Mass Height (Part Setup) | A percentage of the body box height, not inches. |
 | Front weight | Weight Distribution in Front | Share of the car's weight on the front axle. |
 
@@ -56,8 +56,8 @@ The guide uses short everyday words. This table shows the name of each setting i
 | Natural frequency | √(spring / mass) / 2π. Keeping it equal moves a spring setup to a heavier or lighter car. |
 | Damping ratio, ζ | Damping relative to the spring and mass; Touge uses it to move dampers between cars. |
 | Knee | The wheel speed (0.1 m/s) where damping changes from the slow to the fast value. |
-| Total ratio | (Gear × final drive) / tyre radius: the pull per unit of engine torque; the only gearing number the physics uses. |
-| Rim part | The wheel part chosen for a tyre size; it sets the tyre's friction bonus (+0.03…+0.08). |
+| Total ratio | (Gear × final drive) / tire radius: the pull per unit of engine torque; the only gearing number the physics uses. |
+| Rim part | The wheel part chosen for a tire size; it sets the tire's friction bonus (+0.03…+0.08). |
 | Simulation | The game's physics engine run outside the game with a computer driver, used to compare settings evenly. |
 | Within noise | A difference smaller than the normal run-to-run spread, about 0.8 s on a six-minute run. |
 

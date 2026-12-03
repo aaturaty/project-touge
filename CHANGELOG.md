@@ -1,5 +1,149 @@
 # Changelog
 
+## 0.30.0 beta (2026-12-03)
+
+**0.30 in short.** Build and Parts follow the order the model calculates in. Tune is calmer, Drive and Build open with what you need next, the whole interface shares one look, race fuel no longer raises the rev limiter, and Touge starts faster.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.25.0:**
+
+```
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  one notebook file per car
+    Runs\<route>\Deleted\  runs you deleted, kept for 30 days so you can restore them
+```
+
+**New**
+- **Continue card:** when you come back, Build opens with your current setup, its model time, your best finished run on the route and the one next step.
+- **Parts in calculation order:** Tires, Aero and body, Engine and Gearbox come in the order the model uses them, in Parts and in the build wizard.
+- **Engine module:** the power curve sits above every slider your parts allow, and you can compare it with a snapshot, stock or your previous engine.
+- **Tire drawing:** the tire top view shows track and wheelbase as dimension lines and tells you whether the tire still fits under the fender.
+- **Bottoming-out symptom and Feel quick picks:** Symptom tells bottoming out from bounce, and Feel offers ready answers for the most common complaints.
+- **Build snapshot per run:** every timed run remembers the tires, weight, drivetrain and power it was driven with, so the Notebook keeps runs with different builds apart.
+- **Pooled repeats in the Notebook (`◐`):** when you try the same single change more than once, the Notebook shows the combined effect with its uncertainty.
+- **Route filter:** Routes shows sprint routes by default. One click adds circuit, drift, gymkhana and drag routes.
+- **One look across the app:** every readout and card now shares the same surface, text style and spacing, each view has one main thing to look at, the keyboard focus ring is visible everywhere, and the background map is sharp only at the edges so it never fights the content.
+- **Gearing:** Final drive and Gear spacing sit in one box. The diff has one title row, and AWD cars get a separate Front diff and Rear diff. Profile save and delete are icon buttons beside the profile list.
+- **Fender chip:** grey normally, a warning near the limit, red only when the tire sticks out past the fender.
+
+**Changed**
+- **Faster start:** a new page version no longer freezes Touge for seconds while your own routes are prepared, and a first start shows the stock car's time within a few seconds, before the optimiser finishes.
+- **Race fuel and the rev limiter (`◐`):** race fuel keeps the base rev limiter, as in the game, so model top speeds on long straights drop to about 255 km/h on the reference cars and route times move by −0.3 to +0.1 s.
+- **Transmission loss follows your drivetrain:** the model uses the drivetrain you selected and your gearbox part, so an AWD car swapped to RWD no longer carries the extra AWD loss.
+- **Game physics optimiser (`◐`):** it now uses the most thorough test driver by default. A second driver checks the result only on routes that driver knows well.
+- **Tune is calmer:** My view is gone, Adjust shows every folder, values that match the game carry no GAME mark, and the S / M / L effect chips appear only in Advanced.
+- **One tire notation:** tire sizes read the same everywhere: the game's base size plus your profile setting.
+- **Build wizard:** one set of buttons on every step. **Keep** on the Engine step keeps the parts you see, and the result marks each row as model, default or your own choice.
+- **Drive first run:** the split list has column heads, the first-run card sits above the map, and the clock and splits stay in view at 1080p.
+- **Setups and settings:** a double-click opens a setup, Stabilization is saved as soon as you change it, and the power button only turns red when you point at it.
+- **The Next bar can be turned off for good:** after the **×**, choose **Turn the bar off**, or use **Settings › General › Next step bar** (On / Off).
+- **Readable text:** chart labels and small interface text are larger, and animations feel the same everywhere.
+- **Opening a saved setup** refreshes its model time after a model update, so the Setups list and the notice you see on opening agree.
+
+**Fixed**
+- **Saved setups** are always read from your current tunes file. Before, an older daily backup copy could win if its file date was newer, for example after you copied your Data folder, and you could lose recent setups.
+- **Old setups** open without unsaved changes you did not make, and your own weight no longer counts as a change by itself.
+- **The top bar** no longer jumps when the unsaved-changes counter appears, so clicks land where you aim.
+- **Overview** redraws as soon as a calculation finishes.
+- **Toasts and the Next card** no longer cover each other, and only one chart tooltip is open at a time.
+- **Analyse** says why a run has no analysis yet and lets you open Drive from there; corner names no longer overlap.
+- **Symptom cards:** **Apply** now confirms the card ("Applied: …") instead of offering a new step on every press, so values no longer creep up or down when you click twice.
+- **Chassis Advanced** no longer shows an empty chart for Spring length and Camber and toe, and the top speed field works.
+
+## 0.25.0 beta (2026-12-02)
+
+**0.25 in short.** Faster, route-aware engine building (`◐`), two-driver verification in the game-physics optimiser (`◐`), a cleaner 1080p workspace across Build, Tune, Gearing and Drive, and 90s JDM cockpit touches (custom header banners, VFD readiness telltale, and an RPM shift-bar in Gearing).
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.24.0:**
+
+```
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  one notebook file per car
+    Runs\<route>\Deleted\  runs you deleted, kept for 30 days so you can restore them
+```
+
+**New**
+- **Route-aware engine screening & 6-slider refinement (`◐`):** building with a free engine now screens every fitting engine directly on the selected route (trying both stock-greedy and lightweight high-tier part seeds), refines all six engine tune sliders (including peak torque fall) against route time with strict class bounds, and finalises distinct engines instead of spending budget twice on the same engine with two gearboxes.
+- **Base setup is more consistent across cars (`◐`).** Exit behaviour (power oversteer vs. push) now matches the game's physics for 125 cars far more often than before.
+- **Two-driver check in Game physics (Optimiser, `◐`):** when a winning row passes confirmation, Touge checks it with a second test driver where available (12 North Touge v2 cars). Agreed rows read **confirmed (2 drivers)**; rows where the two drivers disagree downgrade to **driver-dependent — test in game** instead of stamping them confirmed. Single-driver cars carry an `ⓘ` note in the tooltip.
+- **Chassis Advanced auto-focus & 3-tab instrument column:** in Tune › Adjust › Chassis (Advanced), one chassis section opens at a time while the others show a one-line summary, charts switch via tabs, and the right column now holds three tabs (**Character ◐**, **Balance & numbers**, **Monitors**) so the full workspace fits 1920×1080 without scrolling.
+- **Source stamps & effect chips in Chassis:** every Chassis slider row shows `GAME`, `OWN` (yellow for your own changes only) or `MODEL ◐`, plus a compact `S` / `M` / `L` effect chip with a hover explanation and legend.
+- **Gearing 24-segment RPM Shift-bar & monitors card (`◐`):** shows the power band and post-shift gear drops inside the segments, integrates **Accelerate** and the shift light into the bar header, gives Final drive and Gear spacing full width with rubber range buttons, and organises the right column into a tabbed **Effect / Power band & drops** monitors card.
+- **VFD Telltale readiness strip:** the Time tab's readiness chip now displays six bare VFD segments (`GAME`, `CARX`, `CLOCK`, `SPEED`, `PAD`, `SYS`) without a wrapper box and with `⚠` fault counts; clicking or hovering opens the full checklist popover.
+- **Custom header banners & tab-switch tape noise:** Settings › General lets you upload your own images to join the random header photo rotation (stored locally in the browser), and switching tabs triggers a brief VHS tracking jump (disabled when Windows reduces motion).
+- **Analyse quick actions:** the Next card buttons now read **Fix in Tune** and **Practice this corner**, and every row of the Analyse Leaderboard has a one-click **Compare** button to load it as Run B.
+- **Old decel-lock offset notice:** when an older saved tune stores lock on deceleration as an offset that lands well below today's model base, Gearing flags it and offers **Use model value** (explicit own values are left untouched).
+
+**Changed**
+- **Drive & Gearing fit 1080p cleanly:** Drive uses two lanes (clock + Latest runs / Leaderboard on the left, wide route map on the right); Gearing gives the sawtooth the full column width and puts Final drive and Gear spacing side by side on wide windows.
+- **Tune sliders match game steps:** springs and anti-roll bars step by 1 kN/m, dampers by 100, camber and toe by 0.1; two-row layout with a fader-cap thumb that grabs without jumping, SI units (`kN/m`) never uppercased, and a sliding underline on sub-tabs.
+- **Build wizard steps 3–5 unified:** Engine, Drivetrain and Tires share the same component-row layout, underline pickers, fixed work-area height, and live result rail.
+- **Next step moved to a floating card:** appears at the bottom right and can be dismissed; model route time is no longer shown in the top bar while tuning.
+- **Upshift kick calibration (`◐`):** the route model's upshift kick factor moved from `1.26` to `1.23` (median of the native straight-line test, no traction control), shifting model route times by roughly +0.02…+0.09 s.
+- **Open → clutch diff swap in Optimiser (`◐`):** now reports direction only (**faster, size uncertain**), without a seconds estimate.
+- **Race engineer: fewer false "all clear" verdicts (`◐`).** A car that understeers on every lap no longer teaches the engineer that understeer is normal for it. Verdicts also err slightly on the cautious side now.
+- **Symptom minimap rotation hint:** when minimap rotation is unreliable in a run, the Symptom card now includes the borderless-window + default-HUD check hint.
+
+**Fixed**
+- **Engine optimiser weight-reduction bug:** detuned engines that need a negative rev-limiter at maximum weight reduction (such as Yaris GR and RX-8) no longer drop −80 kg of weight reduction during fitting.
+- **Setup export missing rows:** a missing spring length, spring stiffness, anti-roll bar or tyre pressure row in a game-physics setup export now falls back to the car's factory value in the native unit instead of the raw game unit.
+- **Panel layout persistence:** Tune panel order and collapsed states now restore cleanly across reloads.
+- **Tune › Parts at 1150 px:** parts grid buttons stay readable at `--fs-xs` (12 px) and differential pills wrap cleanly without clipping.
+- **Chassis visibility in Advanced mode:** switching from Tune › Adjust › Chassis to Symptom, Overview, or another Adjust folder while in Advanced mode no longer leaves the Chassis panel visible underneath.
+- **Analyse zoomed map cursor & route name:** zooming into a corner on Time › Analyse now keeps the cursor and ghost markers scaled to screen size on both the main map and minimap, and hides the top-right route name label while the zoom bar is open.
+- **Run analysis polling:** requesting setup symptoms while a new run's analysis is still finishing no longer logs 404 errors in the console.
+
+## 0.24.0 beta (2026-11-29)
+
+**0.24 in short.** A layout pass over Tune, Build and Analyse: pick parts without leaving Tune, see front and rear chassis settings side by side, and spot your costliest corners at a glance. ◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.23.1.**
+
+**New**
+- **Tune › Parts quick grid:** under the model's suggestion, one compact grid holds the engine part tiers, gearbox, drivetrain and diff, body and aero, and tyres. Click a tier to change the part; each section shows the model's suggestion next to your choice.
+- **Front | Rear pairs in Adjust › Chassis:** in the Simple view on a wide window, each front slider sits next to its rear pair (springs, ride height, anti-roll bars, dampers, geometry), so the whole chassis fits on one page. The Advanced view keeps one slider per row, so its charts stay beside the slider they explain.
+- **My view sliders in two columns** on a window 1360 px or wider, front and rear side by side. Edit mode stays one column.
+- **Analyse loss bars:** the worst corners list draws a bar for how much time each corner costs against your median, scaled to the worst one.
+
+**Changed**
+- **All / My view** sits at the right end of the Adjust row, next to the Simple / Advanced view selector, and looks like it.
+- **Build › Path B** shows its parts and the result side by side as one workbench, with the change summary under them.
+- **My Monitor tiles** in Adjust › Chassis use the same background as the rest of the column.
+- **Symptom** phases and chips take less room.
+- **HUD:** the clock updates its digits in place instead of redrawing them on every poll.
+
+## 0.23.1 beta (2026-11-29)
+
+**0.23.1 in short.** A fix release after a full review of 0.23.0: the tyre picker updates right away, the leaderboard shows one row per car and setup, the calculator uses your build's own rev limiter and engine braking, and the app is hardened against bad input and other programs on your PC. ◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.23.0.**
+
+**Fixed**
+- **Tyre profile picker:** changing a tyre profile in 01 Build › Build with the model, Path A and Tune › Other now updates the step and its results at once, instead of only after the next change.
+- **Leaderboard, one row per setup:** Drive › Leaderboard and Analyse › Leaderboard rank the fastest finished run of each car and setup, so twelve runs with the same setup no longer fill twelve rows. Run statistics (median, best 5, progress chart, Runs in Cars and setups) still count every finished run.
+- **Calculator rev limiter:** the setup calculator now uses your build's own rev limiter (engine and parts, plus racing fuel) instead of the stock engine's, so its gearing and shift points match the build.
+- **Lift-off warning:** uses the car's own engine braking instead of a common default, and checks the preload and lock on deceleration you set yourself on the Tune page (◐).
+- **Notebook memory:** "you already tried this" now matches spring and other percentage steps by the right size of step.
+- **Diff feedback in a test:** when a test changed the diff together with other settings, the lift-off effect is no longer credited to the other settings.
+- **Toe** in the base setup stays inside the car's toe slider range.
+- **Glance and HUD** close together with the main window, and Glance reopens reliably right after closing.
+- Accessibility and wording fixes (focus rings, screen reader labels, "Apply in game").
+
+**Changed**
+- **Hardening:** the app's pages run under a strict content security policy, request bodies are size-limited, the run trash and backups only touch Touge's own folders, update files are checked for size and contents and a failed restart after an update puts the previous version back, and missing or broken numbers in car or route data are refused instead of producing a time.
+- **Shift cost** in Analyse › Shift points uses the same drivetrain loss as the lap-time model (◐).
+
 ## 0.23.0 beta (2026-11-29)
 
 **0.23 in short.** Touge gets a focused 90s JDM touge refresh — a calm contoured backdrop, 2.5D route silhouettes showing elevation alongside the road, a Chassis MFD instrument frame with mechanical detent sliders, an upgraded HUD overlay with a 300 px COMPACT mode, redesigned live Chassis charts, a sticky corner minimap in Analyse, and paddock micro-details across Tune and Share.

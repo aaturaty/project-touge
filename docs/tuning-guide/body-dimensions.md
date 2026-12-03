@@ -17,7 +17,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 **How the game calculates it:**
 
 1. Longitudinal load transfer is m · a · h / L ●. A short car moves more weight forward under braking and unloads the rear more than a long one.
-2. A short car rotates more easily, because the tyres' lever arm around the car's vertical axis is shorter ○. That is why a short car turns with only a little rear movement, and a long car needs more front.
+2. A short car rotates more easily, because the tires' lever arm around the car's vertical axis is shorter ○. That is why a short car turns with only a little rear movement, and a long car needs more front.
 3. Wheelbase is part of the Ackermann geometry (wheel angle depends on L and track) ●, but Ackermann had no grip effect ◐.
 4. In our experience the front share of roll stiffness (LLTD) minus the front weight share moves forward as the wheelbase grows ●. A short car has worked with a rear-biased split, a long one with an even or front-biased split.
 
@@ -38,17 +38,17 @@ In the gearing, short cars gained most from an about 10 % longer final drive ◐
 
 **How the game calculates it:**
 
-1. Lateral load transfer is m · a · h / t ●. A wider track moves less load to the outer wheel, and since the tyre loses friction as load grows, grip rises.
+1. Lateral load transfer is m · a · h / t ●. A wider track moves less load to the outer wheel, and since the tire loses friction as load grows, grip rises.
 2. Track = the car's base width + offset, and offset = the body kit's fender part + spacer (cm) ●. The body kit changes nothing else in the physics, for example not drag ●. The white offset number in Part Setup is rounded to an integer ●.
-3. Tyre width does not move the wheel's mounting point ●. The offset gain shrinks with a wide tyre: +0.20 m on both axles gave +2.6 % on 185 mm, +1.9 % on 245 mm and +1.6 % on 285 mm ◐.
+3. Tire width does not move the wheel's mounting point ●. The offset gain shrinks with a wide tire: +0.20 m on both axles gave +2.6 % on 185 mm, +1.9 % on 245 mm and +1.6 % on 285 mm ◐.
 4. A wider axle is stiffer in roll (spring and bar stiffness × t²), so it takes a larger share of the roll moment ●. Its grip still rises: rear +0.20 m moved the front share 0.555 → 0.520 and added 2.7 % grip, front +0.20 m only 0.5 % ◐.
-5. Rule: tyres must not stick out of the fenders. In practice this limits the offset.
+5. Rule: tires must not stick out of the fenders. In practice this limits the offset.
 
 **When you widen:**
 
 | Change | Expect | Too much | Experience |
 | --- | --- | --- | --- |
-| Both axles | Grip rises slightly in all corners. | Tyre outside the fender (against the rule). | ◐ +0.10 m +1.4 %, +0.26 m +3.2 %. ◐ On a full run the gain showed only with narrow tyres; otherwise it was within noise. |
+| Both axles | Grip rises slightly in all corners. | Tire outside the fender (against the rule). | ◐ +0.10 m +1.4 %, +0.26 m +3.2 %. ◐ On a full run the gain showed only with narrow tires; otherwise it was within noise. |
 | Rear only | The rear holds better and the exit calms down. | The car starts to understeer if the nose is already at its limit. | ◐ Rear +0.20 m +2.7 %. |
 | Front only | Small grip effect; the nose takes share from the rear. | The nose is heavier to turn. | ◐ Front +0.20 m +0.5 %. ◐ On another car a wide track cost front grip: −4 % in tight corners and +3 % in fast ones. |
 
@@ -77,7 +77,7 @@ So take the centre of gravity into account in the total bar stiffness, but do no
 
 **How the game calculates it:**
 
-1. The tyre loses friction coefficient as load grows, so a heavier car grips relatively less: about −2 % grip per 100 kg ●. Full Prototype weight reduction multiplies body mass by 0.805 ●, and the fuel tank adds 1–4 % to body mass ●.
+1. The tire loses friction coefficient as load grows, so a heavier car grips relatively less: about −2 % grip per 100 kg ●. Full Prototype weight reduction multiplies body mass by 0.805 ●, and the fuel tank adds 1–4 % to body mass ●.
 2. The spring rate is the wheel rate directly, so a heavier car needs a stiffer spring for the same feel ●. Natural frequency f = √(k / m) / 2π, where m is the mass on one wheel ◐ calculated. The spring needed for the same frequency grows directly with wheel mass.
 3. Suitable damping grows with √(k · m) ○. Touge moves dampers to another car by damping ratio ζ, so a heavier car automatically gets larger numbers ◐.
 4. Weight distribution (front weight) splits the static load. The wheelbase relation (front share of roll stiffness − front weight) is relative to front weight, so a nose-heavy car needs a more front-biased bar split for the same balance ●. The weight-reduction slider moves the distribution by ±1.6 points ●.
@@ -121,7 +121,7 @@ These symptoms come from a setup made for a car of different size. Correct them 
 
 ## Final tip
 
-On a new car, look at the wheelbase first. It tells you how far to move the bar split of a working setup, and in our experience this alone cured a nervous rear and braking understeer on every car we moved a setup to ●. Mass tells you the level of springs and dampers, and the centre of gravity the total bar stiffness.
+On a new car, look at the wheelbase first. It tells you how far to move the bar split of a working setup, and this alone has cured a nervous rear and braking understeer on every car a working setup was moved to ●. Mass tells you the level of springs and dampers, and the centre of gravity the total bar stiffness.
 
 In our experience every 10 cm of extra wheelbase has moved the working roll-stiffness split about 4 points forward, up to about 5 points ahead of the front weight share ●.
 

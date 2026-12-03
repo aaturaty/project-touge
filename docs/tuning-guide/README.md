@@ -20,7 +20,7 @@ Everything here is about how this game calculates the car, not how a real car wo
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory, used only as background.
 
-When the guide says "in our experience", the result comes from game tests or simulation runs on a handful of cars. Treat the numbers as an order of magnitude for your car, not a promise.
+Where the guide says "in our experience", the result comes from play and simulation on a handful of cars. Treat the numbers as a starting point for your car, not a promise.
 
 ## How the game differs from a real car
 
@@ -31,9 +31,9 @@ A few things in the game physics change the usual tuning advice. They come up ag
 | The roll centre is at ground level ● | All cornering load transfer goes through springs, bars and dampers. The bars do not reduce total transfer, they only decide which axle carries it. |
 | Spring length is ride height and travel ● | Spring length is one of the biggest levers: it sets how much travel is left before the bump stop. |
 | The damper knee is high, 0.1 m/s ● | The slow values do almost all of the handling work; the fast values act only on bumps, kerbs and gutters. |
-| The game adds −3…+5° to the camber you set ● | Camber on screen is not the tyre's real camber; at rest it is about 2–3° more positive. |
+| The game adds −3…+5° to the camber you set ● | Camber on screen is not the tire's real camber; at rest it is about 2–3° more positive. |
 | The diff lock is a share of driveline torque ● | The same lock locks much more in a low gear. Preload is the only lock with the clutch pressed. |
-| Tyre grip grows with width to the power 0.41 ●, and the rim part sets the friction bonus ● | Width and the right rim part matter more than diameter. |
+| Tire grip grows with width to the power 0.41 ●, and the rim part sets the friction bonus ● | Width and the right rim part matter more than diameter. |
 
 ## How to use it with Touge
 
@@ -58,15 +58,15 @@ Every chapter follows the same pattern:
 ## Chapters
 
 1. [The whole chassis](whole-chassis.md): the biggest levers, setup order, how to test, and a symptom index.
-2. [Tyres](tyres.md): width, rim part, pressure, diameter and track.
+2. [Tires](tyres.md): width, rim part, pressure, diameter and track.
 3. [Springs](springs.md): spring length, stiffness and the front/rear balance.
 4. [Anti-roll bars](anti-roll-bars.md): stiffness, roll and the front/rear split.
 5. [Dampers](dampers.md): slow and fast bump and rebound, and how they work together.
-6. [Camber and toe](camber-and-toe.md): tyre angle and wheel direction.
+6. [Camber and toe](camber-and-toe.md): tire angle and wheel direction.
 7. [Differential](differential.md): lock on acceleration, lock on deceleration and preload.
 8. [Body dimensions](body-dimensions.md): wheelbase, track, centre of gravity and mass as a starting point.
 9. [Engine](engine.md): parts, Part Setup sliders, part factors and engines at the class limit.
-10. [Gearing and gearbox](gearing.md): ratios, final drive, tyre size and gearbox choice.
+10. [Gearing and gearbox](gearing.md): ratios, final drive, tire size and gearbox choice.
 11. [Glossary](glossary.md): the guide's words and the game's setting names.
 
 ## A word of caution

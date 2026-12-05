@@ -8,6 +8,8 @@
 
 Gearing decides which rpm the engine is at in each corner and on each straight. The choice of gearbox (mass and shift time) and the overall ratio are a medium-sized lever, about a second on a North lap ◐. Fine-tuning the gear steps is a small lever, under 0.5 s ◐. Tire diameter changes the overall ratio, so changing tire size always needs an FD correction ●.
 
+Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
+
 ## How the game calculates it
 
 1. Wheel torque = engine torque × gear × FD, and speed = rpm / (gear × FD) × tire radius ●.

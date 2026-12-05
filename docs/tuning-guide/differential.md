@@ -4,6 +4,12 @@
 
 # Differential: throttle lock, decel lock and preload
 
+## In short
+
+Once the throttle lock is above 0, the diff settings hardly changed lap time in the simulation model, so they are mostly feel settings ◐. Throttle lock decides the exit, decel lock the entry, and preload the transitions and the moments with the clutch pressed. In the game, a throttle lock of 0.25–0.30 has been an easy-to-drive starting point ●. A lock of 0 was clearly slowest ◐.
+
+Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
+
 ## What each setting does
 
 This guide is based on the game's own differential code and on simulation runs. Real-diff theory is used only where the game works the same way.

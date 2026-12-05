@@ -32,7 +32,7 @@ Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallis
 
 Vakaajalukuja ei voi verrata autosta toiseen, koska niihin vaikuttavat myös jouset, raide, massa ja painopiste. Vertaa jakoa, älä lukua.
 
-Välityksissä lyhyet autot hyötyivät eniten noin 10 % pidemmästä loppuvälityksestä ◐. Tätä ei voi erottaa rajoittimesta, koska lyhyillä autoilla oli myös korkein rajoitin.
+Välityksissä lyhyet autot hyötyivät eniten noin 10 % pienemmästä loppuvälityksestä (FD × 0,90, pidemmät välitykset) ◐. Tätä ei voi erottaa rajoittimesta, koska lyhyillä autoilla oli myös korkein rajoitin.
 
 ## Raideleveys ja offset
 
@@ -98,11 +98,11 @@ Näin siirrät toimivan setupin uuteen autoon sen dimensioiden avulla. Näin sii
 
 1. **Kirjaa auton tiedot:** akseliväli, etu- ja takaraide, massa, etupaino ja Center of Mass Height (Part Setup).
 2. **Jouset massasta:** pidä sama ominaistaajuus kuin toimivassa autossa. Noin 30 % raskaampi pyörä tarvitsee noin 30 % jäykemmän jousen ◐ laskettu.
-3. **Jousen pituus:** aloita Tougen perusalustasta, joka jättää rajoittimeen vähintään 19 mm joustovaraa ◐. Etu ×1,07 ja taka ×0,90 auton oletuksesta toimi pelissä ennen 0.20:aa ●.
+3. **Jousen pituus:** aloita Tougen perusalustasta, joka jättää rajoittimeen vähintään 19 mm joustovaraa ◐. Etu ×1,07 ja taka ×0,90 auton oletuksesta on toiminut pelissä ●.
 4. **Vakaajajako akselivälistä:** käytä Akseliväli-osion taulukkoa. Kokonaisjäykkyys tulee halutusta kallistuksesta, ja korkea painopiste tarvitsee enemmän ◐.
 5. **Raide lokasuojan sisällä:** offset niin leveäksi kuin lokasuoja sallii. Takavetoisessa takaraiteen levennys auttaa enemmän kuin etu ◐.
 6. **Vaimentimet vaimennussuhteella:** sama ζ kuin toimivassa autossa, jolloin luvut kasvavat √(k · m):n mukana ◐.
-7. **Välitykset:** lyhyellä autolla kokeile noin 10 % pienempää loppuvälitystä (FD × 0,90) ◐.
+7. **Välitykset:** lyhyellä autolla kokeile noin 10 % pienempää loppuvälitystä (FD × 0,90, pidemmät välitykset) ◐.
 
 Hio tämän jälkeen oireiden mukaan: ensin vakaajat, sitten diffi, sitten jouset ja vaimentimet.
 

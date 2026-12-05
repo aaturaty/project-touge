@@ -8,6 +8,8 @@
 
 Class is calculated from peak power, so at the class limit the fastest engine is the one that holds close to peak power over the widest rpm range ◐. Engine tuning is a big lever. In the simulation model the same engine gained 1–10 s on a North lap when parts and sliders were searched for lap time instead of average power ◐. How much a part does varies from engine to engine through a hidden part factor that the game never shows ●.
 
+Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
+
 ## How the game calculates it
 
 1. Every engine has a torque curve with five nodes: start, Low, Mid, High and end. Parts and sliders add newton-metres to the nodes, and the curve is interpolated linearly between them ●.
@@ -15,7 +17,7 @@ Class is calculated from peak power, so at the class limit the fastest engine is
 3. f is the engine's **part factor** (part_stat_factors). Each engine has its own, per part slot, and the game shows it nowhere ●. The table is at the end of this chapter.
 4. Power can drop below stock only with the Prototype part sliders. Sliders on other parts only go positive ●.
 5. Class is calculated from peak power on standard fuel (PS per tonne, C3 = 200–250). Peak power is read from the curve points up to the rev limiter ●.
-6. Racing fuel stretches the curve along the rpm axis: the torque curve moves to 1.10 × the rpm and grows 1.10 ×, and the limiter rises 5 % ●. It does not change the class or the engine's inertia, but adds power at high rpm ◐. The game's menu values, and Touge's engine figures from 0.20, are without racing fuel; Touge shows the racing-fuel effect separately ●.
+6. Racing fuel stretches the curve along the rpm axis: the torque curve moves to 1.10 × the rpm and grows 1.10 ×, and the limiter rises 5 % ●. It does not change the class or the engine's inertia, but adds power at high rpm ◐. The game's menu values and Touge's engine figures are without racing fuel; Touge shows the racing-fuel effect separately ●.
 7. Turbo boost is full at roughly 3150–5400 rpm and fades above that ●. Factory turbo boost can only be lowered with the Prototype ECU ●.
 
 **Prototype part sliders ● (steps: minus / plus):**

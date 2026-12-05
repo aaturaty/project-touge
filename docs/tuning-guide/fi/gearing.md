@@ -8,6 +8,8 @@
 
 Välitykset päättävät, millä kierroksilla moottori on kussakin mutkassa ja suoralla. Laatikon valinta (massa ja vaihtoaika) ja kokonaisvälitys ovat keskikokoinen vipu, sekunnin luokkaa North-kierroksella ◐. Porrastuksen hiominen on pieni vipu, alle 0,5 s ◐. Renkaan halkaisija muuttaa kokonaisvälitystä, joten rengaskoon vaihto vaatii aina FD:n korjauksen ●.
 
+Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
+
 ## Näin peli laskee
 
 1. Pyörän vääntö = moottorin vääntö × vaihde × FD, ja nopeus = kierrokset / (vaihde × FD) × renkaan säde ●.

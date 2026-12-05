@@ -6,9 +6,9 @@
 
 ## In short
 
-Camber and toe are small levers in this game. In the simulation model camber changes lateral grip by at most about 3.5 % and costs braking and traction grip 0.5 % per degree ●. In our experience camber −2 vs −5 was within noise on several cars ◐, but a front camber close to zero has cost more than a second ◐. Toe is a slightly bigger lever: rear toe-in calms the rear and rear toe-out costs grip, but on a full lap the difference stays under a second ◐. Refine bars, springs and the diff first, and use camber and toe to finish.
+Camber and toe are small levers in this game. In the simulation model camber changes lateral grip by at most about 3.5 % ◐. In the game's tire code it costs braking and traction grip 0.5 % per degree and does not raise the lateral peak ●. In our experience camber −2 vs −5 was within noise on several cars ◐, but a front camber close to zero has cost more than a second ◐. Toe is a slightly bigger lever: rear toe-in calms the rear and rear toe-out costs grip, but on a full lap the difference stays under a second ◐. Refine bars, springs and the diff first, and use camber and toe to finish.
 
-The game has two differences from a real car. The camber you set is not the tire's actual camber, because the game adds −3…+5° to it depending on spring extension ●. And the game's physics code has a rigid-axle suspension type (Dependent) on which the camber setting does nothing ●, but no car in the game uses it: every axle is Mcferson or Doublewishbone, and camber acts on both ●.
+The game has two differences from a real car. The camber you set is not the tire's actual camber, because the game adds −3…+5° to it depending on spring extension ●. And the game's physics code has a rigid-axle suspension type (Dependent) on which the camber setting does nothing ●, but no car in the game uses it: every axle is MacPherson or double wishbone, and camber acts on both ●.
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
@@ -20,7 +20,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 2. Camber changes with travel by 8° / stroke, so with a 100 mm stroke it goes 0.8° more negative for every centimetre of compression ●. In a corner the outer wheel compresses and goes more negative, but the body rolls outwards and takes it more positive. On one test car these almost cancelled: at the limit the outer wheel was at about setting + 3.4° to the ground ◐.
 3. In the tire, camber does not raise the lateral peak. It stiffens the grip build-up: −5° gives 14 % more cornering stiffness, which feels like a sharper initial response ●. Lateral force also gets a small offset (−3° → +0.15°) with no practical effect ●.
 4. Longitudinal grip (braking and traction) is multiplied by 1 − 0.005 · |camber|, so it drops 0.5 % per degree ●. At the front a large camber lengthens braking, at the rear it weakens traction.
-5. The game's suspension types are Mcferson = 0, Dependent = 1 and Doublewishbone = 2, and the game passes the car data's type to the physics code as such ●. Type 1 is a rigid axle on which camber is zeroed, but no car uses it ●.
+5. The game's suspension types are MacPherson = 0, Dependent = 1 and double wishbone = 2 (the code spells them Mcferson, Dependent and Doublewishbone), and the game passes the car data's type to the physics code as such ●. Type 1 is a rigid axle on which camber is zeroed, but no car uses it ●.
 6. The adjustment range comes from the control arm parts. The base part gives −4.5° camber, and an adjustable part gives ±3.5°. With Prototype arms the limit is about −21.5° front and −22.5° rear ●.
 
 **When you add negative camber:**
@@ -60,7 +60,7 @@ Camber depends on the suspension, so set it after springs and bars. Toe is nearl
 | Ackermann | Front toe is added on top of the Ackermann angle ●, so change them one at a time. |
 | Differential and brakes | Camber costs 0.5 % longitudinal grip per degree ●. Rear camber weakens exit traction in the same direction as a too-high throttle lock, and front camber lengthens braking. Rear toe-in calms trail braking in the same direction as a more front-biased brake balance ◐. |
 | Tires | The camber coefficient is the same on all tires ●. In the game formula, width does not change the camber effect ◐. |
-| Suspension type | Camber acts on both Mcferson and Doublewishbone axles ●. |
+| Suspension type | Camber acts on both MacPherson and double wishbone axles ●. |
 
 ## Symptoms
 
@@ -85,6 +85,7 @@ Camber −3.5 / −3.5 has been in every setup that worked well in our in-game t
 
 ## Not yet confirmed
 
+- The simulation shows camber raising lateral grip by up to 3.5 %, while the game's tire code does not raise the lateral peak. The likely reason is the faster grip build-up, but this has not been checked ◐.
 - The rest camber examples assume the stroke equals the spring length. That is inferred from the bottoming formula, not read from the game's physics code.
 - The grip results are from the simulation. There is no separate game test of camber or toe alone; the game tests changed another setting at the same time.
 - Toe drag on the straight is inferred, not measured.

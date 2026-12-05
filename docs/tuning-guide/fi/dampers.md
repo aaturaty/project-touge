@@ -10,7 +10,7 @@ Simulaatiomallissa vaimentimet ovat pieni vipu kierrosajalle mutta iso tuntumall
 
 Pelin polvi on korkealla (0,1 m/s), joten slow-arvot tekevät lähes kaiken ajettavuustyön ja fast-arvot vain kuopat, reunat ja gutterit.
 
-Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton tausta.
+Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
 
 ## Näin peli laskee
 
@@ -114,7 +114,7 @@ Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallis
 
 ## Oireet
 
-Muuta yhtä arvoa kerrallaan noin 15–20 % (puoli liukuriaskelta) ja aja sama mutka. Vaimenninoireet tulevat siirtymissä: jos oire on mutkan tasaisessa keskikohdassa, katso ensin jousia ja vakaajia.
+Muuta yhtä arvoa kerrallaan noin 15–20 % (kolmasosa liukuriaskelta) ja aja sama mutka. Vaimenninoireet tulevat siirtymissä: jos oire on mutkan tasaisessa keskikohdassa, katso ensin jousia ja vakaajia.
 
 | Vaihe | Oire | Mitä pelissä tapahtuu | Muutos |
 | --- | --- | --- | --- |

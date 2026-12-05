@@ -32,7 +32,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 
 Bar numbers do not compare from one car to another, because springs, track, mass and centre of gravity also affect them. Compare the split, not the number.
 
-In the gearing, short cars gained most from an about 10 % longer final drive ◐. This cannot be separated from the rev limiter, because the short cars also had the highest limiter.
+In the gearing, short cars gained most from a final drive about 10 % lower (FD × 0.90, longer gears) ◐. This cannot be separated from the rev limiter, because the short cars also had the highest limiter.
 
 ## Track width and offset
 
@@ -98,11 +98,11 @@ This is how to move a working setup to a new car using its dimensions. Setups mo
 
 1. **Note the car's data:** wheelbase, front and rear track, mass, front weight and Center of Mass Height (Part Setup).
 2. **Springs from mass:** keep the same natural frequency as on the working car. A wheel about 30 % heavier needs a spring about 30 % stiffer ◐ calculated.
-3. **Spring length:** start from Touge's Base setup, which keeps at least 19 mm of travel to the bump stop ◐. Front ×1.07 and rear ×0.90 of the car's default worked in game before 0.20 ●.
+3. **Spring length:** start from Touge's Base setup, which keeps at least 19 mm of travel to the bump stop ◐. Front ×1.07 and rear ×0.90 of the car's default has worked in game ●.
 4. **Bar split from wheelbase:** use the table in the Wheelbase section. The total stiffness comes from the roll you want, and a high centre of gravity needs more ◐.
 5. **Track inside the fender:** offset as wide as the fender allows. On a rear-drive car widening the rear track helps more than the front ◐.
 6. **Dampers by damping ratio:** the same ζ as on the working car, so the numbers grow with √(k · m) ◐.
-7. **Gearing:** on a short car, try an about 10 % lower final drive (FD × 0.90) ◐.
+7. **Gearing:** on a short car, try a final drive about 10 % lower (FD × 0.90, longer gears) ◐.
 
 After this, refine by symptom: bars first, then the diff, then springs and dampers.
 

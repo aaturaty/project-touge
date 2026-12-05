@@ -26,7 +26,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 
 | Change | Expect | Too much | Experience |
 | --- | --- | --- | --- |
-| Front length | The nose gets travel: less bottoming and less throttle understeer in fast corners. | A high nose and centre of gravity, more roll and lazier transitions. | ● +4 on the front was worth over two seconds on a twisty road; the next +4 was even. ◐ Lowering both ends by 15 cost about 1 s. |
+| Front length | The nose gets travel: less bottoming and less throttle understeer in fast corners. | A high nose and centre of gravity, more roll and lazier transitions. | ● +4 mm on the front was worth over two seconds on a twisty road; the next +4 mm was even. ◐ Lowering both ends by 15 mm cost about 1 s. |
 | Rear length | The rear gets travel and calms down over bumps. | A high rear moves weight forward under braking and makes the rear light. | ◐ A large rear length change was within noise on the lap. |
 | Length down (both) | A lower centre of gravity and less load transfer. | The suspension hits the bump stop and the car feels stiff. | ◐ More travel cut bump-stop time by three quarters. The game's own tuning help warns about losing control on bumpy roads with too short springs. |
 
@@ -48,7 +48,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Both springs up | Less body movement, a sharper response, and the body rises (see point 2). | The wheels do not follow bumps, and the car bounces on kerbs and gutters. Very stiff combinations were unstable in the simulation. | ◐ Clearly stiffer than the car likes cost about 2 s. ● A moderately stiffer spring gave "attack and grip into corners" in game. |
 | Both springs down | The wheels follow the road and the car calms down over bumps. | The body sinks and hits the bump stop; roll and pitch grow. | ◐ A much softer spring cost up to 4 s. |
 
-![Touge's spring picture under Tune › Adjust › Chassis › Springs ◐ (Advanced view) on an AE86 with the front spring about 40 % stiffer, 82 → 117 kNm. Standing, the front compresses 17 mm instead of 24 mm, and the front frequency is 3.28 Hz.](kuvat/jousi.webp)
+![Touge's spring picture under Tune › Adjust › Chassis › Springs ◐ (Advanced view) on an AE86 with the front spring about 40 % stiffer, 82 → 117 kN/m. Standing, the front compresses 17 mm instead of 24 mm, and the front frequency is 3.28 Hz.](kuvat/jousi.webp)
 
 ## Front/rear ratio
 
@@ -84,15 +84,15 @@ Order: length first (travel and height), then stiffness, and balance with the ba
 
 ## Symptoms
 
-Change one thing at a time: length by 4, stiffness by about 10 %. Drive the same corner in the same gear.
+Change one thing at a time: length by 4 mm, stiffness by about 10 %. Drive the same corner in the same gear.
 
 | Phase | Symptom | What happens in the game | Change |
 | --- | --- | --- | --- |
-| Braking into the corner | The nose dives and the car feels hard or pushes at the end of braking | The front suspension hits the bump stop when travel runs out | Lengthen the front by 4. If the nose still dives a lot, raise the front spring about 10 %. |
+| Braking into the corner | The nose dives and the car feels hard or pushes at the end of braking | The front suspension hits the bump stop when travel runs out | Lengthen the front by 4 mm. If the nose still dives a lot, raise the front spring about 10 %. |
 | Turn-in | The car is lazy to turn and rolls a lot | The body moves more than the tire can follow | Raise the springs about 10 % or shorten the length if there is travel to spare. |
 | Mid-corner | The car is nervous and bounces over bumps in the corner | Too stiff a spring; the wheel leaves the road | Lower the spring about 10 % and keep the height with length. |
 | Exit, full throttle | The nose pushes on throttle in a fast corner | The nose rises and unloads; the front suspension does not move | Lengthen the front ● or soften the front spring ◐. |
-| Exit, opening the throttle | The rear squats and the inside wheel spins | A soft or short rear sinks, and roll unloads the inside wheel | Raise the rear spring about 10 % or the rear length by 4. |
+| Exit, opening the throttle | The rear squats and the inside wheel spins | A soft or short rear sinks, and roll unloads the inside wheel | Raise the rear spring about 10 % or the rear length by 4 mm. |
 | Bumps, kerbs and gutters | The car bounces or is thrown over the verge | The suspension bottoms or the spring is too stiff to follow | Lengthen first. If the car still bounces, lower the spring. |
 
 ## Final tip
@@ -101,7 +101,7 @@ Start with length: give the suspension enough travel not to hit the bump stop, a
 
 The spring value is the wheel rate, so a heavier car needs a stiffer spring for the same feel.
 
-**What the simulation showed ◐** (Touge's model, not tested in the game): lower was slower: both lengths −15 cost about 1 s, and +15 on the front gained about 0.5 s, the same direction as in game. A stiffer rear spring gained a little and a softer one lost almost a second. A soft front spring with a stiff front bar was a poor combination (+1.7 s).
+**What the simulation showed ◐** (Touge's model, not tested in the game): lower was slower: both lengths −15 mm cost about 1 s, and +15 mm on the front gained about 0.5 s, the same direction as in game. A stiffer rear spring gained a little and a softer one lost almost a second. A soft front spring with a stiff front bar was a poor combination (+1.7 s).
 
 ## Not yet confirmed
 

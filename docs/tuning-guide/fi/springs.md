@@ -26,7 +26,7 @@ Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallis
 
 | Muutos | Odota | Liikaa | Kokemus |
 | --- | --- | --- | --- |
-| Etupituus | Keula saa joustovaraa: vähemmän pohjaan lyöntiä ja vähemmän kaasu-aliohjausta nopeissa mutkissa. | Korkea keula ja painopiste, enemmän kallistusta ja laiskemmat siirtymät. | ● +4 edessä oli mutkaisella tiellä yli kaksi sekuntia; seuraava +4 oli tasoissa. ◐ Molempien päiden lasku 15:llä maksoi noin 1 s. |
+| Etupituus | Keula saa joustovaraa: vähemmän pohjaan lyöntiä ja vähemmän kaasu-aliohjausta nopeissa mutkissa. | Korkea keula ja painopiste, enemmän kallistusta ja laiskemmat siirtymät. | ● +4 mm edessä oli mutkaisella tiellä yli kaksi sekuntia; seuraava +4 mm oli tasoissa. ◐ Molempien päiden lasku 15:llä maksoi noin 1 s. |
 | Takapituus | Perä saa joustovaraa ja rauhoittuu kuopissa. | Korkea perä siirtää painoa eteen jarrutuksessa ja keventää perää. | ◐ Iso takapituuden muutos oli kierroksella kohinaa. |
 | Pituus alas (molemmat) | Matalampi painopiste ja vähemmän kuormansiirtoa. | Jousitus lyö rajoittimeen ja auto tuntuu kovalta. | ◐ Lisää joustovaraa vähensi rajoitinaikaa kolme neljäsosaa. Pelin oma säätöohje varoittaa hallinnan menetyksestä kuoppaisilla teillä liian lyhyillä jousilla. |
 
@@ -48,7 +48,7 @@ Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallis
 | Molemmat jouset ylös | Vähemmän korin liikettä, terävämpi vaste, ja kori nousee (ks. kohta 2). | Pyörät eivät seuraa kuoppia, ja auto pomppii reunoilla ja guttereissa. Hyvin jäykät yhdistelmät olivat simulaatiomallissa epävakaita. | ◐ Selvästi jäykempi kuin auto haluaa maksoi noin 2 s. ● Maltillisesti jäykempi jousi antoi pelissä "hyökkäävyyttä ja pitoa mutkaan". |
 | Molemmat jouset alas | Pyörät seuraavat tietä ja auto rauhoittuu kuopissa. | Kori painuu ja lyö rajoittimeen; kallistus ja nyökkäys kasvavat. | ◐ Paljon pehmeämpi jousi maksoi jopa 4 s. |
 
-![Tougen jousikuva kohdassa Säädä › Säädä › Alusta › Jouset ◐ (Laaja-näkymä), AE86, etujousi noin 40 % jäykempänä, 82 → 117 kNm. Paikallaan etu painuu 17 mm entisen 24 mm:n sijaan, ja etutaajuus on 3,28 Hz.](kuvat/jousi.webp)
+![Tougen jousikuva kohdassa Säädä › Säädä › Alusta › Jouset ◐ (Laaja-näkymä), AE86, etujousi noin 40 % jäykempänä, 82 → 117 kN/m. Paikallaan etu painuu 17 mm entisen 24 mm:n sijaan, ja etutaajuus on 3,28 Hz.](kuvat/jousi.webp)
 
 ## Etu–taka-suhde
 
@@ -84,7 +84,7 @@ Järjestys: ensin pituus (joustovara ja korkeus), sitten jäykkyys, ja tasapaino
 
 ## Oireet
 
-Muuta yhtä asiaa kerrallaan: pituutta 4, jäykkyyttä noin 10 %. Aja sama mutka samalla vaihteella.
+Muuta yhtä asiaa kerrallaan: pituutta 4 mm, jäykkyyttä noin 10 %. Aja sama mutka samalla vaihteella.
 
 | Vaihe | Oire | Mitä pelissä tapahtuu | Muutos |
 | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Muuta yhtä asiaa kerrallaan: pituutta 4, jäykkyyttä noin 10 %. Aja sama mutka
 | Sisääntulo | Auto kääntyy laiskasti ja kallistuu paljon | Kori liikkuu enemmän kuin rengas ehtii seurata | Nosta jousia noin 10 % tai lyhennä pituutta, jos joustovaraa on ylimäärin. |
 | Keskikohta | Auto on hermostunut ja pomppii mutkan kuopissa | Liian jäykkä jousi; pyörä irtoaa tiestä | Laske jousta noin 10 % ja pidä korkeus pituudella. |
 | Ulostulo, täysi kaasu | Keula työntää kaasulla nopeassa mutkassa | Keula nousee ja kevenee; etujousitus ei liiku | Pidennä etua ● tai pehmennä etujousta ◐. |
-| Ulostulo, kaasun avaus | Perä kyykkää ja sisäpyörä sutii | Pehmeä tai lyhyt perä painuu, ja kallistus keventää sisäpyörää | Nosta takajousta noin 10 % tai takapituutta 4. |
+| Ulostulo, kaasun avaus | Perä kyykkää ja sisäpyörä sutii | Pehmeä tai lyhyt perä painuu, ja kallistus keventää sisäpyörää | Nosta takajousta noin 10 % tai takapituutta 4 mm. |
 | Kuopat, reunat ja gutterit | Auto pomppii tai heittää pientareen yli | Jousitus lyö pohjaan tai jousi on liian jäykkä seuraamaan | Pidennä ensin. Jos auto pomppii yhä, laske jousta. |
 
 ## Loppuvinkki
@@ -101,7 +101,7 @@ Aloita pituudesta: anna jousitukselle tarpeeksi joustovaraa, ettei se lyö rajoi
 
 Jousiluku on pyöräjäykkyys, joten raskaampi auto tarvitsee jäykemmän jousen samaan tuntumaan.
 
-**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): matalampi oli hitaampi: molemmat pituudet −15 maksoi noin 1 s, ja etu +15 toi noin 0,5 s, samaan suuntaan kuin pelissä. Jäykempi takajousi toi vähän ja pehmeämpi vei lähes sekunnin. Pehmeä etujousi jäykällä etuvakaajalla oli huono yhdistelmä (+1,7 s).
+**Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): matalampi oli hitaampi: molemmat pituudet −15 mm maksoi noin 1 s, ja etu +15 mm toi noin 0,5 s, samaan suuntaan kuin pelissä. Jäykempi takajousi toi vähän ja pehmeämpi vei lähes sekunnin. Pehmeä etujousi jäykällä etuvakaajalla oli huono yhdistelmä (+1,7 s).
 
 ## Varmistamatta
 

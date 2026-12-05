@@ -10,7 +10,7 @@ In the simulation model the dampers are a small lever for lap time but a big one
 
 The game's knee is high (0.1 m/s), so the slow values do almost all of the handling work and the fast values only bumps, kerbs and gutters.
 
-Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car background.
+Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
 ## How the game calculates it
 
@@ -105,7 +105,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Setting | How it links to the dampers in the game physics |
 | --- | --- |
 | Springs | Suitable damping depends on the spring (critical damping ∝ √(spring · mass)). A soft spring with firm slow damping gives quick support in transitions and a soft feel over bumps ○. |
-| Spring length | Travel = length − sag ●. Too much rebound packs the car onto the bump stop, and a short spring brings the stop even closer. In our experience a longer spring cut bump-stop time by three quarters, halving rebound by almost half ◐. |
+| Spring length | Travel = length − sag ●. Too much rebound packs the car onto the bump stop, and a short spring brings the stop even closer. In our experience a longer spring cut bump-stop time by three quarters, and halving a very high rebound cut it by almost half ◐. |
 | Bars | A bar has no damping of its own ●. A stiffer bar on the same dampers makes roll relatively less damped ○. |
 | Differential | Opening the throttle squats the rear (rear bump) while the diff locks. Rear slow bump and throttle lock both act on the rear on exit, so change only one at a time ◐. |
 | Camber | Camber changes with spring travel ●, and the damper slows that change. The effect is small, because camber's grip effect is small ◐. |
@@ -114,7 +114,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 
 ## Symptoms
 
-Change one value at a time by about 15–20 % (half a slider step) and drive the same corner. Damper symptoms come in transitions: if the symptom is in the steady middle of a corner, look at springs and bars first.
+Change one value at a time by about 15–20 % (a third of a slider step) and drive the same corner. Damper symptoms come in transitions: if the symptom is in the steady middle of a corner, look at springs and bars first.
 
 | Phase | Symptom | What happens in the game | Change |
 | --- | --- | --- | --- |

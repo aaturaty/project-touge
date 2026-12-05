@@ -12,7 +12,7 @@ Etene isosta pieneen, yksi muutos kerrallaan, ja ratkaise oire sillä vivulla, j
 
 Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
 
-Aiheluvut: [Vakaajat](vakaajat.md) · [Jouset](jouset.md) · [Renkaat](renkaat.md) · [Vaimentimet](vaimentimet.md) · [Camber ja toe](camber_toe.md) · [Korin dimensiot](korin_dimensiot.md) · [Diffi](diffi.md)
+Aiheluvut: [Vakaajat](anti-roll-bars.md) · [Jouset](springs.md) · [Renkaat](tyres.md) · [Vaimentimet](dampers.md) · [Camber ja toe](camber-and-toe.md) · [Korin dimensiot](body-dimensions.md) · [Diffi](differential.md)
 
 ## Isoimmat vivut
 
@@ -24,7 +24,7 @@ Vivun koko on suurin mitattu ero pitkällä touge-reitillä simulaatiomallissa t
 | Diffin kaasulukko | Iso alapäässä, sitten tasainen | ◐ 0 selvästi hitain ja avoin diffi paljon hitaampi. Sen yläpuolella tulokset ovat ristiriitaisia (ks. Varmistamatta). ● 0,24–0,30 on toiminut pelissä. | Ulostulo |
 | Jousen pituus | Iso | ● Muutama millimetri lisää etupituutta on ollut pelissä yli kaksi sekuntia nopeampi. | Joustovara, kuopat, kaasu-aliohjaus |
 | Rengaskoko | Iso | ◐ 285–325 mm vs 265 mm noin kaksi sekuntia. | Pito ja välityksen pituus |
-| Loppuvälitys | Keskikokoinen | ◐ Lyhyet autot hyötyivät 5–10 %:n muutoksella lähes kaksi sekuntia. | Kiihtyvyys mutkista |
+| Loppuvälitys | Keskikokoinen | ◐ Lyhyet autot hyötyivät 5–10 % pienemmästä loppuvälityksestä lähes kaksi sekuntia. | Kiihtyvyys mutkista |
 | Jousen jäykkyys | Keskikokoinen | ◐ Ääripäät olivat 2–4 s hitaampia kuin alueen keskikohta. | Korin liike ja kuopat |
 | Jarrujako | Keskikokoinen | ◐ 40 % edessä oli useimmilla autoilla 0,5–0,7 s nopeampi. ● Etupainotteinen jako on tehnyt sisäänmenosta turvallisen pelissä. | Jarrutus ja sisääntulo |
 | Vaimentimet | Pieni ajalle, iso tuntumalle | ◐ Lähes neutraaleja simulaatiomallissa. ● Takavaimentimet +20 % tuntui pelissä erittäin hyvältä. | Siirtymien nopeus |
@@ -38,7 +38,7 @@ Järjestys etenee isosta pieneen niin, ettei myöhempi säätö kumoa aiempaa. J
 
 1. **Renkaat ja kori:** rengaskoko, vanneosa ja offset lokasuojan sisällä. Rengas määrää pidon ja säteen, joten se on kaiken muun pohja.
 2. **Välitykset:** vasta renkaan jälkeen, koska vain kokonaisvälitys (vaihde × FD jaettuna renkaan säteellä) ratkaisee ●.
-3. **Jousen pituus:** tarpeeksi joustovaraa, ettei jousitus lyö rajoittimeen (perusalusta jättää vähintään 19 mm joustovaraa ◐; ennen 0.20:aa pelissä toimi etu ×1,07 ja taka ×0,90 oletuksesta ●).
+3. **Jousen pituus:** tarpeeksi joustovaraa, ettei jousitus lyö rajoittimeen (perusalusta jättää vähintään 19 mm joustovaraa ◐; pelissä on toiminut etu ×1,07 ja taka ×0,90 oletuksesta ●).
 4. **Jouset:** jäykkyys massan mukaan, sitten pituus uudelleen, koska jäykempi jousi nostaa koria ●.
 5. **Vakaajat:** jako akselivälin mukaan ja kokonaisjäykkyys kallistuksen mukaan. Tämä on tärkein tasapainosäätö.
 6. **Diffi:** ensin kaasulukko, sitten preload ja moottorijarrulukko ulostuloon ja sisääntuloon.
@@ -46,15 +46,15 @@ Järjestys etenee isosta pieneen niin, ettei myöhempi säätö kumoa aiempaa. J
 8. **Vaimentimet:** slow bump ja slow rebound siirtymien nopeuteen. Fast-arvot vain kuoppiin ja guttereihin.
 9. **Camber ja toe:** viimeistely.
 
-Tougen **perusalusta** (Säädä → Alusta) antaa lähtöarvot vaiheille 2–8 auton omasta fysiikasta ja dimensioista ◐. Varsinainen hionta alkaa sitten oireista.
+Tougen **perusalusta** (Säädä › Säädä › Alusta) antaa lähtöarvot vaiheille 2–8 auton omasta fysiikasta ja dimensioista ◐. Varsinainen hionta alkaa sitten oireista.
 
-**Touge 0.20:ssa järjestys on sisäänrakennettu.** **Perusalusta** (Säädä › Alusta › Luonne) ratkaisee aloitusalustan ja diffin auton omasta fysiikasta niin, että rajoittimeen jää vähintään 19 mm joustovaraa ja preload pysyy alle 3 %:n vetomomentista ◐; **Luonne ◐** -palkit näyttävät, mitä kukin muutos tekee; ja **oireneuvoja** antaa enintään kolme yhden askeleen muutosta ja kertoo myöhemmin, auttoivatko ne. Välitykset ja Alusta kertovat, millä renkailla, moottorilla, massalla ja etupainolla niiden arvot laskettiin, ja rivi muuttuu keltaiseksi, kun olet sen jälkeen vaihtanut jotain niistä. Paina vaiheen 1 tai moottorin vaihdon jälkeen **Laske uudelleen** ennen kuin hiot vaiheita 2–8. Kun yhdistelmä toimii, tallenna se Setupit-ikkunan **Presetit**-välilehdellä ja rastita vain osat, jotka sen kuuluu sisältää: alustan ja diffin preset siirtyy toiseen setupiin koskematta sen välityksiin.
+**Touge noudattaa tätä järjestystä.** **Perusalusta** (Säädä › Säädä › Alusta, Luonne-perusalustapainike) ratkaisee aloitusalustan ja diffin auton omasta fysiikasta niin, että rajoittimeen jää vähintään 19 mm joustovaraa ja preload pysyy alle 3 %:n vetomomentista ◐; **Luonne ◐** -palkit näyttävät, mitä kukin muutos tekee; ja **oireneuvoja** antaa enintään kolme yhden askeleen muutosta ja kertoo myöhemmin, auttoivatko ne. Välitykset ja Alusta kertovat, millä renkailla, moottorilla, massalla ja etupainolla niiden arvot laskettiin, ja rivi muuttuu keltaiseksi, kun olet sen jälkeen vaihtanut jotain niistä. Paina vaiheen 1 tai moottorin vaihdon jälkeen **Laske uudelleen** ennen kuin hiot vaiheita 2–8. Kun yhdistelmä toimii, tallenna se Setupit-ikkunan **Presetit**-välilehdellä ja rastita vain osat, jotka sen kuuluu sisältää: alustan ja diffin preset siirtyy toiseen setupiin koskematta sen välityksiin.
 
 ## Näin testaat
 
 1. **Yksi muutos kerrallaan.** Kun muutat kahta asiaa, et tiedä, kumpi teki eron. Poikkeus on pari, joka kuuluu yhteen, kuten jousi ja sen pituus samaan korkeuteen.
 2. **Riittävän iso askel.** Yksi liukuriaskel jakautuu välityksissä, jousissa, vaimentimissa, camberissa, toessa ja diffin lukoissa 20 pykälään ●, joten välityksen voi asettaa 0,4 %:n tarkkuudella. Pelin näyttämä välitys on fysiikan välitys ●. Pieni askel häviää silti kohinaan. Hyödylliset askeleet: vakaaja noin 10 % kokonaisjäykkyydestä tai 2–4 %-yksikköä jakoa, jousen pituus 4 mm, jousi noin 10 %, vaimennin noin 20 %, diffi 0,05, jarrujako 2 %-yksikköä, camber 0,5° ja toe 0,1°.
-3. **Sama testipaikka.** Aja sama mutka tai osuus samalla vaihteella. Koko kierros kertoo tuloksen, yksittäinen mutka kertoo, mitä muutos teki.
+3. **Sama testipaikka.** Aja sama mutka tai osuus samalla vaihteella. Koko kierros kertoo tuloksen; yksittäinen mutka kertoo, mitä muutos teki.
 4. **Tunne kohina.** Kokemuksemme mukaan saman setupin ajot hajoavat noin 0,8 s kuuden minuutin reitillä ●. Alle sekunnin eroa ei voi osoittaa yhdellä ajolla.
 5. **Kirjaa tuntuma ajan lisäksi.** Kirjaa, mitä auto teki jarrutuksessa, sisääntulossa, keskikohdassa ja ulostulossa, ei pelkkää aikaa. Tougen Säädä-välilehden Oire-näkymä käyttää samoja neljää vaihetta.
 6. **Koko kierros ratkaisee.** Muutos on parempi vain, jos se lyhentää kierrosta tai tekee autosta selvästi hallittavamman. Yhden mittarin, kuten tasaisen ympyrän pidon, parannus voi hidastaa kierrosta: takatoe-in nosti ympyräpitoa 2–4 %, mutta kierros hidastui ◐.
@@ -102,9 +102,9 @@ Nopein setup ei ole kaikille sama, koska kuljettaja ajaa sitä rajalla. Hae ensi
 
 ## Loppuvinkki
 
-Aloita uusi auto Tougen **perusalustasta** (Säädä → Alusta) ◐. Aja muutama kierros ja kirjaa vaihe, jossa auto ei tee mitä haluat. Korjaa yksi oire kerrallaan hakemiston ensisijaisella muutoksella, ja kun auto on tasapainossa, siirry tuntumaan.
+Aloita uusi auto Tougen **perusalustasta** (Säädä › Säädä › Alusta) ◐. Aja muutama kierros ja kirjaa vaihe, jossa auto ei tee mitä haluat. Korjaa yksi oire kerrallaan hakemiston ensisijaisella muutoksella, ja kun auto on tasapainossa, siirry tuntumaan.
 
-Kolme asiaa on toistunut jokaisessa kokeessa:
+Nämä pitivät jokaisessa kokeessa:
 
 1. **Vakaajajako tulee ennen kaikkea muuta.** Yksi jaon korjaus ratkaisee usein useita oireita kerralla.
 2. **Joustovara tulee ennen matalaa koria.** Lisää jousen pituutta on tehnyt autosta sekunteja nopeamman, vaikka painopiste nousi.

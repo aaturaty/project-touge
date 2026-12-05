@@ -4,6 +4,12 @@
 
 # Diffi: kaasulukko, moottorijarrulukko ja preload
 
+## Lyhyesti
+
+Kun kaasulukko on yli 0, diffin säädöt tuskin muuttivat kierrosaikaa simulaatiomallissa, joten ne ovat enimmäkseen tuntumasäätöjä ◐. Kaasulukko ratkaisee ulostulon, moottorijarrulukko sisääntulon ja preload siirtymät sekä hetket kytkin pohjassa. Pelissä kaasulukko 0,25–0,30 on ollut helposti ajettava lähtöpiste ●. Lukko 0 oli selvästi hitain ◐.
+
+Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
+
 ## Mitä kukin säätö tekee
 
 Tämä luku perustuu pelin omaan diffikoodiin ja simulaation ajoihin. Oikean diffin teoriaa käytetään vain siellä, missä peli toimii samoin.

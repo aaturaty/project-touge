@@ -8,6 +8,8 @@
 
 Luokka lasketaan huipputehosta, joten luokan rajalla nopein moottori on se, joka pitää lähes huipputehon laajimmalla kierrosalueella ◐. Moottorin säätö on iso vipu. Sama moottori sai simulaatiomallissa 1–10 s nopeamman North-kierroksen, kun osat ja liukurit haettiin reittiajalle eikä pelkälle keskiteholle ◐. Osien vaikutus vaihtelee moottorista toiseen piilotetun osakertoimen mukaan, jota peli ei näytä ●.
 
+Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
+
 ## Näin peli laskee
 
 1. Jokaisella moottorilla on vääntökäyrä ja viisi solmua: alku, Low, Mid, High ja loppu. Osat ja liukurit lisäävät solmuihin newtonmetrejä, ja käyrä interpoloidaan suoraan solmujen välillä ●.
@@ -15,7 +17,7 @@ Luokka lasketaan huipputehosta, joten luokan rajalla nopein moottori on se, joka
 3. f on moottorin **osakerroin** (part_stat_factors). Se on jokaisella moottorilla oma ja paikkakohtainen, eikä peli näytä sitä missään ●. Taulukko on tämän luvun lopussa.
 4. Teho voi laskea vakiosta vain Prototype-osien liukureilla. Muiden osien liukurit menevät vain plussalle ●.
 5. Luokka lasketaan huipputehosta vakiopolttoaineella (PS / tonni, C3 = 200–250). Huipputeho luetaan käyräpisteistä rajoittimeen asti ●.
-6. Kilpapolttoaine venyttää käyrää kierrosakselilla: vääntökäyrä siirtyy 1,10-kertaisille kierroksille ja kasvaa 1,10-kertaiseksi, ja rajoitin nousee 5 % ●. Se ei muuta luokkaa eikä moottorin hitausmomenttia, mutta tuo lisää tehoa korkeille kierroksille ◐. Pelin valikkoarvot ja Tougen moottoriluvut 0.20:sta alkaen ovat ilman kilpapolttoainetta; Touge näyttää kilpapolttoaineen vaikutuksen erikseen ●.
+6. Kilpapolttoaine venyttää käyrää kierrosakselilla: vääntökäyrä siirtyy 1,10-kertaisille kierroksille ja kasvaa 1,10-kertaiseksi, ja rajoitin nousee 5 % ●. Se ei muuta luokkaa eikä moottorin hitausmomenttia, mutta tuo lisää tehoa korkeille kierroksille ◐. Pelin valikkoarvot ja Tougen moottoriluvut ovat ilman kilpapolttoainetta; Touge näyttää kilpapolttoaineen vaikutuksen erikseen ●.
 7. Turbon ahto on täysi noin 3150–5400 rpm ja hiipuu sen yläpuolella ●. Tehdasturbon ahtoa voi laskea vain Prototype-ECU:lla ●.
 
 **Prototype-osien liukurit ● (askeleet: miinus / plus):**

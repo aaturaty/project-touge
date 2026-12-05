@@ -6,7 +6,7 @@
 
 ## Lyhyesti
 
-Kun kaasulukko on yli 0, diffin säädöt tuskin muuttivat kierrosaikaa simulaatiomallissa, joten ne ovat enimmäkseen tuntumasäätöjä ◐. Kaasulukko ratkaisee ulostulon, moottorijarrulukko sisääntulon ja preload siirtymät sekä hetket kytkin pohjassa. Pelissä kaasulukko 0,25–0,30 on ollut helposti ajettava lähtöpiste ●. Lukko 0 oli selvästi hitain ◐.
+Kun kaasulukko on yli 0, diffin säädöt tuskin muuttivat kierrosaikaa simulaatiomallissa, joten ne ovat enimmäkseen tuntumasäätöjä ◐. Kaasulukko ratkaisee ulostulon, moottorijarrulukko sisääntulon ja preload siirtymät sekä hetket kytkin pohjassa. Pelissä kaasulukko 0,24–0,30 takavetoisen auton taka-akselilla on ollut helposti ajettava lähtöpiste ●; 0,24 on siellä alaraja. Nelivetoautossa etuakselilla voi mennä aina 0,1:een asti ●. Lukko 0 oli selvästi hitain ◐.
 
 Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
 
@@ -84,7 +84,7 @@ Etsi ensin vaihe, jossa oire tulee. Vaihe kertoo, mikä lukko on päällä. Muut
 
 ## Neliveto: etudiffi
 
-Nelivetoautossa on oma etudiffi (FRONT DIFFERENTIAL), jossa on samat kolme säätöä. Se toimii kuten takadiffi, mutta ohjaavilla pyörillä: lukittu etuakseli vetää molempia etupyöriä samalla nopeudella, mikä vastustaa kääntymistä. Pelin nelivetoautot lähtevät arvoista 0,30 / 0 / 0 ●. Alla olevat suunnat on päätelty diffin fysiikasta, eikä niitä ole vielä kokeiltu pelissä ◐.
+Nelivetoautossa on oma etudiffi (FRONT DIFFERENTIAL), jossa on samat kolme säätöä. Se toimii kuten takadiffi, mutta ohjaavilla pyörillä: lukittu etuakseli vetää molempia etupyöriä samalla nopeudella, mikä vastustaa kääntymistä. Pelin nelivetoautot lähtevät arvoista 0,30 / 0 / 0 ●. Etukaasulukko voi mennä 0,1:een asti ●, kun takavetoisen auton taka-akselilla ei pidä mennä alle 0,24:n. Alla olevat suunnat on päätelty diffin fysiikasta, eikä niitä ole vielä kokeiltu pelissä ◐.
 
 | Vaihe | Oire | Mitä pelissä tapahtuu | Muutos |
 | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ Simulaatiomallissa diffisäädöt tuskin muuttivat kierrosaikaa; vain kaasulukko
 
 - Testaa aina samassa mutkassa samalla vaihteella, koska vaihde määrää lukon voiman.
 - Jos auto pyörähtää täydellä kaasulla, katso ensin kaasulukkoa ja sitten preloadia. Molemmat työntävät perää ulos.
-- Kokemuksemme mukaan kaasulukko 0,25–0,30, moottorijarrulukko 0,12–0,20 ja preload 45–100 on ollut pelissä helposti ajettava lähtöalue ●. Tougen diffiluonteet (Forgiving, Touge, Precise, Track) kattavat tämän alueen sekä pehmeämmät ja jäykemmät sen ympärillä.
+- Kokemuksemme mukaan kaasulukko 0,24–0,30 taka-akselilla, moottorijarrulukko 0,12–0,20 ja preload 45–100 on ollut pelissä helposti ajettava lähtöalue ●. Tougen diffiluonteet (Forgiving, Touge, Precise, Track) kattavat tämän alueen sekä pehmeämmät ja jäykemmät sen ympärillä.
 - Tougen perusalusta ja oireneuvoja pitävät preloadin enintään 3 %:ssa vetomomentista eivätkä ehdota alle 0,22:n lukkoa ◐. Pienitehoisessa autossa katto voi olla alle 100; preload-liukuri näyttää sen.
 
 **Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): kun kaasulukko on yli 0, lukot ja preload ovat tuntumasäätöjä: kaasulukko 0,15–1,0, moottorijarrulukko 0–0,5 ja preload 0–250 pysyivät kaikki 0,4 s:n sisällä. Avoin diffi (kaasulukko 0) oli 2,4 s hitaampi, eniten hitaissa mutkissa. Poikkeus on jäykkä takavakaaja, joka halusi vähintään noin 0,3:n kaasulukon (ks. vakaajaluku).

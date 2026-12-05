@@ -6,7 +6,7 @@
 
 ## In short
 
-Once the throttle lock is above 0, the diff settings hardly changed lap time in the simulation model, so they are mostly feel settings ◐. Throttle lock decides the exit, decel lock the entry, and preload the transitions and the moments with the clutch pressed. In the game, a throttle lock of 0.25–0.30 has been an easy-to-drive starting point ●. A lock of 0 was clearly slowest ◐.
+Once the throttle lock is above 0, the diff settings hardly changed lap time in the simulation model, so they are mostly feel settings ◐. Throttle lock decides the exit, decel lock the entry, and preload the transitions and the moments with the clutch pressed. In the game, a throttle lock of 0.24–0.30 on the rear axle of a rear-drive car has been an easy-to-drive starting point ●; 0.24 is the lower limit there. On an all-wheel-drive car the front axle can go as low as 0.1 ●. A lock of 0 was clearly slowest ◐.
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
@@ -84,7 +84,7 @@ First find the phase where the symptom appears. The phase tells you which lock i
 
 ## All-wheel drive: the front diff
 
-An all-wheel drive car has its own front diff (FRONT DIFFERENTIAL) with the same three settings. It works like the rear diff, but on the steering wheels: a locked front axle pulls both front wheels at the same speed, which resists turning. The game's AWD cars start from 0.30 / 0 / 0 ●. The directions below are inferred from the diff physics and not yet tried in the game ◐.
+An all-wheel drive car has its own front diff (FRONT DIFFERENTIAL) with the same three settings. It works like the rear diff, but on the steering wheels: a locked front axle pulls both front wheels at the same speed, which resists turning. The game's AWD cars start from 0.30 / 0 / 0 ●. The front throttle lock can go down to 0.1 ●, where the rear axle of a rear-drive car should not go below 0.24. The directions below are inferred from the diff physics and not yet tried in the game ◐.
 
 | Phase | Symptom | What happens in the game | Change |
 | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ In the simulation model the diff settings hardly changed lap time; only a thrott
 
 - Always test in the same corner in the same gear, because the gear sets the lock force.
 - If the car spins at full throttle, look at the throttle lock first and then the preload. Both push the rear out.
-- In our experience a throttle lock of 0.25–0.30, a decel lock of 0.12–0.20 and a preload of 45–100 has been an easy-to-drive starting range in game ●. Touge's diff characters (Forgiving, Touge, Precise, Track) cover this range and the softer and stiffer ones around it.
+- In our experience a throttle lock of 0.24–0.30 on the rear axle, a decel lock of 0.12–0.20 and a preload of 45–100 has been an easy-to-drive starting range in game ●. Touge's diff characters (Forgiving, Touge, Precise, Track) cover this range and the softer and stiffer ones around it.
 - Touge's Base setup and the symptom advisor keep preload at or under 3 % of the drive torque and never suggest a lock under 0.22 ◐. On a low-torque car that ceiling can sit below 100; the preload slider shows it.
 
 **What the simulation showed ◐** (Touge's model, not tested in the game): once the throttle lock is above 0, the locks and preload are feel settings: throttle lock 0.15–1.0, decel lock 0–0.5 and preload 0–250 all stayed within 0.4 s. An open diff (throttle lock 0) was 2.4 s slower, mostly in slow corners. The exception is a stiff rear bar, which wanted a throttle lock of at least about 0.3 (see the anti-roll bar guide).

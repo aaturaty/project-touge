@@ -21,7 +21,7 @@ Lever size is the largest difference measured on a long touge run, in the simula
 | Setting | Lever size | Experience | Acts most on |
 | --- | --- | --- | --- |
 | Bar split | Large | ◐ Up to about five seconds. ● Moving the split forward cured braking understeer and a nervous rear on a long car in game. | Balance through the whole corner |
-| Diff throttle lock | Large at the bottom, then flat | ◐ 0 clearly slowest and an open diff far slower. Above that the results conflict (see Not yet confirmed). ● 0.24–0.30 has worked in game. | Exit |
+| Diff throttle lock | Large at the bottom, then flat | ◐ 0 clearly slowest and an open diff far slower. Above that the results conflict (see Not yet confirmed). ● 0.24–0.30 on the rear axle has worked in game. | Exit |
 | Spring length | Large | ● A few millimetres more front length has been more than two seconds quicker in game. | Travel, bumps, throttle understeer |
 | Tire size | Large | ◐ 285–325 mm vs 265 mm about two seconds. | Grip and gearing length |
 | Final drive | Medium | ◐ Short cars gained up to almost two seconds with a final drive 5–10 % lower. | Acceleration out of corners |
@@ -75,7 +75,7 @@ This index collects the symptom tables of the topic guides. Try the primary chan
 | Mid-corner | Steady understeer in a long corner | Move the bar split rearwards | Tire size or front track |
 | Mid-corner, high speed | The rear lets go suddenly | Move the bar split forward by wheelbase ● | Wider rear track |
 | Exit | The nose pushes on throttle in a fast corner | More front spring length ● | Front spring down ◐ |
-| Exit | The rear spins on throttle | Diff preload and throttle lock down (careful below 0.2) | Rear bar down |
+| Exit | The rear spins on throttle | Diff preload and throttle lock down (rear axle not below 0.24) | Rear bar down |
 | Exit | The inner wheel spins | Throttle lock up | Rear spring or rear length up, rear camber towards zero |
 | Straight | The limiter comes before the braking point, or the car does not accelerate | Final drive | Tire size (radius changes the gearing) |
 | Bumps, kerbs and gutters | The car bounces or is thrown over the verge | More spring length | Fast bump down, spring down |
@@ -108,14 +108,14 @@ These held in every test:
 
 1. **The bar split comes before anything else.** One split correction often fixes several symptoms at once.
 2. **Travel comes before a low body.** More spring length has made the car seconds quicker even though the centre of gravity rose.
-3. **The throttle lock should not be too low.** In the simulation model 0 was clearly slowest, and 0.24–0.30 has worked in game. Above that the difference is mostly feel.
+3. **The throttle lock should not be too low.** In the simulation model 0 was clearly slowest, and 0.24–0.30 on the rear axle has worked in game; on an AWD car the front axle can go down to 0.1. Above that the difference is mostly feel.
 
 **What the simulation showed ◐** (Touge's model, not tested in the game): the build mattered most, then balance, and the diff last. Downforce, mass and tire size moved the lap by 2–18 s, while chassis settings from a sensible start stayed under a second (the exception was a very soft rear bar, 3.7 s slower). More downforce on both axles was 2.8 s quicker; more only at the rear was 1.4 s slower (understeer in medium corners) and more only at the front 0.6 s quicker. 50 kg less mass was 2.1 s quicker. Balance changes saturate and do not add up. A final drive range of about 15 % stayed within 0.3 s.
 
 ## Not yet confirmed
 
 - The lever sizes come from different cars, different starting setups and partly the simulation. They give the order, not how much your car will gain.
-- The lower limit of the throttle lock conflicts: one model found below 0.25 slow, a hairpin test did not, another test found 0.10 slow, and a newer slide-capable driver saw 0.10–1.0 as noise over a lap with 0.15 quickest in the tightest hairpin. The 0.24–0.30 range that has worked in game is the safe area.
+- The lower limit of the throttle lock conflicts: one model found below 0.25 slow, a hairpin test did not, another test found 0.10 slow, and a newer slide-capable driver saw 0.10–1.0 as noise over a lap with 0.15 quickest in the tightest hairpin. The rear-axle range 0.24–0.30 that has worked in game (0.1 is the lower limit on the front axle of an AWD car) is the safe area.
 - Damper effect on time is small in the simulation model but large on feel. The simulation does not model driver confidence.
 - The feel adjusters are derived from the topic guides and real-car theory. They have not been tested together as a whole.
 - The 0.8 s run-to-run spread is from one series on one car and track. It may differ elsewhere.

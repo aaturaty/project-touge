@@ -21,7 +21,7 @@ Vivun koko on suurin mitattu ero pitkällä touge-reitillä simulaatiomallissa t
 | Säätö | Vivun koko | Kokemus | Vaikuttaa eniten |
 | --- | --- | --- | --- |
 | Vakaajajako | Iso | ◐ Jopa noin viisi sekuntia. ● Jaon siirto eteen korjasi pitkän auton jarrutusaliohjauksen ja herkän perän pelissä. | Tasapaino koko mutkan läpi |
-| Diffin kaasulukko | Iso alapäässä, sitten tasainen | ◐ 0 selvästi hitain ja avoin diffi paljon hitaampi. Sen yläpuolella tulokset ovat ristiriitaisia (ks. Varmistamatta). ● 0,24–0,30 on toiminut pelissä. | Ulostulo |
+| Diffin kaasulukko | Iso alapäässä, sitten tasainen | ◐ 0 selvästi hitain ja avoin diffi paljon hitaampi. Sen yläpuolella tulokset ovat ristiriitaisia (ks. Varmistamatta). ● 0,24–0,30 taka-akselilla on toiminut pelissä. | Ulostulo |
 | Jousen pituus | Iso | ● Muutama millimetri lisää etupituutta on ollut pelissä yli kaksi sekuntia nopeampi. | Joustovara, kuopat, kaasu-aliohjaus |
 | Rengaskoko | Iso | ◐ 285–325 mm vs 265 mm noin kaksi sekuntia. | Pito ja välityksen pituus |
 | Loppuvälitys | Keskikokoinen | ◐ Lyhyet autot hyötyivät 5–10 % pienemmästä loppuvälityksestä lähes kaksi sekuntia. | Kiihtyvyys mutkista |
@@ -75,7 +75,7 @@ Tämä hakemisto kokoaa aihelukujen oiretaulukot. Kokeile ensin ensisijaista muu
 | Keskikohta | Tasainen aliohjaus pitkässä mutkassa | Siirrä vakaajajakoa taakse | Rengaskoko tai etuakselin raide |
 | Keskikohta, kova vauhti | Perä irtoaa yllättäen | Siirrä vakaajajakoa eteen akselivälin mukaan ● | Leveämpi takaraide |
 | Ulostulo | Keula työntää kaasulla nopeassa mutkassa | Lisää etujousen pituutta ● | Etujousi alas ◐ |
-| Ulostulo | Perä pyörähtää kaasulla | Diffin preload ja kaasulukko alas (varovasti alle 0,2) | Takavakaaja alas |
+| Ulostulo | Perä pyörähtää kaasulla | Diffin preload ja kaasulukko alas (taka-akselilla ei alle 0,24) | Takavakaaja alas |
 | Ulostulo | Sisäpyörä sutii | Kaasulukko ylös | Takajousi tai takapituus ylös, takacamber kohti nollaa |
 | Suora | Rajoitin tulee ennen jarrutuspistettä tai auto ei kiihdy | Loppuvälitys | Rengaskoko (säde muuttaa välitystä) |
 | Kuopat, reunat ja gutterit | Auto pomppii tai heittää pientareen yli | Lisää jousen pituutta | Fast bump alas, jousi alas |
@@ -108,14 +108,14 @@ Nämä pitivät jokaisessa kokeessa:
 
 1. **Vakaajajako tulee ennen kaikkea muuta.** Yksi jaon korjaus ratkaisee usein useita oireita kerralla.
 2. **Joustovara tulee ennen matalaa koria.** Lisää jousen pituutta on tehnyt autosta sekunteja nopeamman, vaikka painopiste nousi.
-3. **Kaasulukko ei saa olla liian matala.** Simulaatiomallissa 0 oli selvästi hitain, ja 0,24–0,30 on toiminut pelissä. Sen yläpuolella ero on lähinnä tuntumaa.
+3. **Kaasulukko ei saa olla liian matala.** Simulaatiomallissa 0 oli selvästi hitain, ja 0,24–0,30 taka-akselilla on toiminut pelissä; nelivetoautossa etuakselilla voi mennä 0,1:een asti. Sen yläpuolella ero on lähinnä tuntumaa.
 
 **Mitä simulaatio näytti ◐** (Tougen malli, ei testattu pelissä): build ratkaisi eniten, sitten tasapaino ja viimeisenä diffi. Alavoima, massa ja rengaskoko muuttivat kierrosta 2–18 s, kun taas alustasäädöt järkevästä lähtökohdasta jäivät alle sekunnin (poikkeus oli hyvin pehmeä takavakaaja, 3,7 s hitaampi). Enemmän alavoimaa molemmille akseleille oli 2,8 s nopeampi; enemmän vain taakse 1,4 s hitaampi (aliohjaus keskinopeissa mutkissa) ja vain eteen 0,6 s nopeampi. 50 kg vähemmän massaa oli 2,1 s nopeampi. Tasapainomuutokset kyllästyvät eivätkä summaudu. Noin 15 %:n loppuvälitysalue pysyi 0,3 s:n sisällä.
 
 ## Varmistamatta
 
 - Vivun koot tulevat eri autoista, eri lähtösetupeista ja osin simulaatiosta. Ne kertovat järjestyksen, eivät sitä, paljonko juuri sinun autosi hyötyy.
-- Kaasulukon alaraja on ristiriitainen: yksi malli piti alle 0,25:ttä hitaana, neulakoe ei, toinen koe piti 0,10:tä hitaana, ja uudempi luistokykyinen kuljettaja näki 0,10–1,0 kierroksella kohinana ja tiukimmassa neulassa 0,15 nopeimpana. Pelissä toiminut 0,24–0,30 on turvallinen alue.
+- Kaasulukon alaraja on ristiriitainen: yksi malli piti alle 0,25:ttä hitaana, neulakoe ei, toinen koe piti 0,10:tä hitaana, ja uudempi luistokykyinen kuljettaja näki 0,10–1,0 kierroksella kohinana ja tiukimmassa neulassa 0,15 nopeimpana. Pelissä toiminut taka-akselin alue 0,24–0,30 (nelivedon etuakselilla alaraja on 0,1) on turvallinen alue.
 - Vaimentimien vaikutus aikaan on simulaatiomallissa pieni mutta tuntumaan iso. Simulaatio ei mallinna kuljettajan luottamusta.
 - Tuntuman säätimet on johdettu aiheluvuista ja oikean auton teoriasta. Niitä ei ole testattu yhtenä kokonaisuutena.
 - 0,8 s:n ajojen välinen hajonta on yhdestä sarjasta yhdellä autolla ja reitillä. Muualla se voi olla erilainen.

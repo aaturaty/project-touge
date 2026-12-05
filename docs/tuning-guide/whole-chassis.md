@@ -75,7 +75,7 @@ This index collects the symptom tables of the topic guides. Try the primary chan
 | Mid-corner | Steady understeer in a long corner | Move the bar split rearwards | Tire size or front track |
 | Mid-corner, high speed | The rear lets go suddenly | Move the bar split forward by wheelbase ● | Wider rear track |
 | Exit | The nose pushes on throttle in a fast corner | More front spring length ● | Front spring down ◐ |
-| Exit | The rear spins on throttle | Diff preload and throttle lock down (rear axle not below 0.24) | Rear bar down |
+| Exit | The rear spins on throttle | Diff preload and throttle lock down (rear axle not below 0.22) | Rear bar down |
 | Exit | The inner wheel spins | Throttle lock up | Rear spring or rear length up, rear camber towards zero |
 | Straight | The limiter comes before the braking point, or the car does not accelerate | Final drive | Tire size (radius changes the gearing) |
 | Bumps, kerbs and gutters | The car bounces or is thrown over the verge | More spring length | Fast bump down, spring down |

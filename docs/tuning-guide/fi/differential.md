@@ -6,7 +6,7 @@
 
 ## Lyhyesti
 
-Kun kaasulukko on yli 0, diffin säädöt tuskin muuttivat kierrosaikaa simulaatiomallissa, joten ne ovat enimmäkseen tuntumasäätöjä ◐. Kaasulukko ratkaisee ulostulon, moottorijarrulukko sisääntulon ja preload siirtymät sekä hetket kytkin pohjassa. Pelissä kaasulukko 0,24–0,30 takavetoisen auton taka-akselilla on ollut helposti ajettava lähtöpiste ●; 0,24 on siellä alaraja. Nelivetoautossa etuakselilla voi mennä aina 0,1:een asti ●. Lukko 0 oli selvästi hitain ◐.
+Kun kaasulukko on yli 0, diffin säädöt tuskin muuttivat kierrosaikaa simulaatiomallissa, joten ne ovat enimmäkseen tuntumasäätöjä ◐. Kaasulukko ratkaisee ulostulon, moottorijarrulukko sisääntulon ja preload siirtymät sekä hetket kytkin pohjassa. Pelissä kaasulukko 0,24–0,30 takavetoisen auton taka-akselilla on ollut helposti ajettava lähtöpiste ●; siellä alaraja on 0,22. Nelivetoautossa etuakselilla voi mennä aina 0,1:een asti ●. Lukko 0 oli selvästi hitain ◐.
 
 Merkit: ● vahvistettu pelissä tai pelin koodissa, ◐ Tougen simulaatiomallista tai päätelty, ei testattu pelissä, ○ oikean auton teoria.
 
@@ -84,7 +84,7 @@ Etsi ensin vaihe, jossa oire tulee. Vaihe kertoo, mikä lukko on päällä. Muut
 
 ## Neliveto: etudiffi
 
-Nelivetoautossa on oma etudiffi (FRONT DIFFERENTIAL), jossa on samat kolme säätöä. Se toimii kuten takadiffi, mutta ohjaavilla pyörillä: lukittu etuakseli vetää molempia etupyöriä samalla nopeudella, mikä vastustaa kääntymistä. Pelin nelivetoautot lähtevät arvoista 0,30 / 0 / 0 ●. Etukaasulukko voi mennä 0,1:een asti ●, kun takavetoisen auton taka-akselilla ei pidä mennä alle 0,24:n. Alla olevat suunnat on päätelty diffin fysiikasta, eikä niitä ole vielä kokeiltu pelissä ◐.
+Nelivetoautossa on oma etudiffi (FRONT DIFFERENTIAL), jossa on samat kolme säätöä. Se toimii kuten takadiffi, mutta ohjaavilla pyörillä: lukittu etuakseli vetää molempia etupyöriä samalla nopeudella, mikä vastustaa kääntymistä. Pelin nelivetoautot lähtevät arvoista 0,30 / 0 / 0 ●. Etukaasulukko voi mennä 0,1:een asti ●, kun takavetoisen auton taka-akselilla ei pidä mennä alle 0,22:n. Alla olevat suunnat on päätelty diffin fysiikasta, eikä niitä ole vielä kokeiltu pelissä ◐.
 
 | Vaihe | Oire | Mitä pelissä tapahtuu | Muutos |
 | --- | --- | --- | --- |

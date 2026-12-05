@@ -75,7 +75,7 @@ Tämä hakemisto kokoaa aihelukujen oiretaulukot. Kokeile ensin ensisijaista muu
 | Keskikohta | Tasainen aliohjaus pitkässä mutkassa | Siirrä vakaajajakoa taakse | Rengaskoko tai etuakselin raide |
 | Keskikohta, kova vauhti | Perä irtoaa yllättäen | Siirrä vakaajajakoa eteen akselivälin mukaan ● | Leveämpi takaraide |
 | Ulostulo | Keula työntää kaasulla nopeassa mutkassa | Lisää etujousen pituutta ● | Etujousi alas ◐ |
-| Ulostulo | Perä pyörähtää kaasulla | Diffin preload ja kaasulukko alas (taka-akselilla ei alle 0,24) | Takavakaaja alas |
+| Ulostulo | Perä pyörähtää kaasulla | Diffin preload ja kaasulukko alas (taka-akselilla ei alle 0,22) | Takavakaaja alas |
 | Ulostulo | Sisäpyörä sutii | Kaasulukko ylös | Takajousi tai takapituus ylös, takacamber kohti nollaa |
 | Suora | Rajoitin tulee ennen jarrutuspistettä tai auto ei kiihdy | Loppuvälitys | Rengaskoko (säde muuttaa välitystä) |
 | Kuopat, reunat ja gutterit | Auto pomppii tai heittää pientareen yli | Lisää jousen pituutta | Fast bump alas, jousi alas |

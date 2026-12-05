@@ -6,7 +6,7 @@
 
 ## In short
 
-Once the throttle lock is above 0, the diff settings hardly changed lap time in the simulation model, so they are mostly feel settings ◐. Throttle lock decides the exit, decel lock the entry, and preload the transitions and the moments with the clutch pressed. In the game, a throttle lock of 0.24–0.30 on the rear axle of a rear-drive car has been an easy-to-drive starting point ●; 0.24 is the lower limit there. On an all-wheel-drive car the front axle can go as low as 0.1 ●. A lock of 0 was clearly slowest ◐.
+Once the throttle lock is above 0, the diff settings hardly changed lap time in the simulation model, so they are mostly feel settings ◐. Throttle lock decides the exit, decel lock the entry, and preload the transitions and the moments with the clutch pressed. In the game, a throttle lock of 0.24–0.30 on the rear axle of a rear-drive car has been an easy-to-drive starting point ●; the lower limit there is 0.22. On an all-wheel-drive car the front axle can go as low as 0.1 ●. A lock of 0 was clearly slowest ◐.
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
@@ -84,7 +84,7 @@ First find the phase where the symptom appears. The phase tells you which lock i
 
 ## All-wheel drive: the front diff
 
-An all-wheel drive car has its own front diff (FRONT DIFFERENTIAL) with the same three settings. It works like the rear diff, but on the steering wheels: a locked front axle pulls both front wheels at the same speed, which resists turning. The game's AWD cars start from 0.30 / 0 / 0 ●. The front throttle lock can go down to 0.1 ●, where the rear axle of a rear-drive car should not go below 0.24. The directions below are inferred from the diff physics and not yet tried in the game ◐.
+An all-wheel drive car has its own front diff (FRONT DIFFERENTIAL) with the same three settings. It works like the rear diff, but on the steering wheels: a locked front axle pulls both front wheels at the same speed, which resists turning. The game's AWD cars start from 0.30 / 0 / 0 ●. The front throttle lock can go down to 0.1 ●, where the rear axle of a rear-drive car should not go below 0.22. The directions below are inferred from the diff physics and not yet tried in the game ◐.
 
 | Phase | Symptom | What happens in the game | Change |
 | --- | --- | --- | --- |

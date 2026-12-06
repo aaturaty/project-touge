@@ -1,5 +1,53 @@
 # Changelog
 
+## 0.33.0 beta (2026-12-06)
+
+**0.33 in short.** A finishing pass over 0.32: the build sheet shows what each part is worth in time, the Notebook fills itself from runs you already analysed, names that were cut off or easy to mix up are fixed, and Touge keeps only the newest unfinished run per route.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Highlights**
+- The build sheet shows how much time each part the model picked is worth.
+- The Notebook builds itself from runs you already analysed.
+- Only the newest unfinished run per route keeps its data, so the Runs folder stays small.
+- Body Stage reads Stock / STG1–STG4 everywhere, also in the change list.
+- Saved setups no longer open as changed just because the file format moved on.
+
+**Unfinished runs:** from 0.33, an unfinished run keeps its data (raw data and analysis) only while it is the route's newest run. Its time and splits always stay. The first start of 0.33 applies this to all your routes at once, and the removed data does not go to `Deleted\`, so it cannot be restored. If you want to keep old unfinished runs, copy the `Data\Runs` folder before you update. Finished runs are never touched.
+
+**Your folder is the same as in 0.25.0:**
+
+```
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  one notebook file per car
+    Runs\<route>\Deleted\  runs you deleted, kept for 30 days so you can restore them
+```
+
+**New in 0.33**
+- **Time effect in the build sheet ◐:** each row the model chose shows how much faster the build is with it than with the stock part, calculated in the background after the result. A dash says why when there is no number (for example the stock part leaves the class). The effects do not add up to the total.
+- **Notebook fills itself:** a route you analysed before the Notebook existed, or before its format changed, now gets its rows from the existing analysis. "Building the notebook" shows while it works. Other routes fill when you open them ◐.
+- **Notebook names engine settings:** Part Setup rows read like the Parts table ("ECU · Rev Limiter") instead of "other value".
+- **First-run Notebook:** an empty Notebook explains itself and has one **Go to Drive** button.
+
+**Changed**
+- **Unfinished runs:** only the route's newest unfinished run keeps its data (see above). The 14-day grace period is gone.
+- **Body Stage names:** Build, the wizard, Parts › Aero and body, the change list and Setup compare all read Stock / STG1–STG4 ("STG4 → STG2" instead of "– → 2"). A setup without a stored stage shows the stage the calculation uses.
+- **Two CoG heights, two names:** Parts shows "CoG (physics)" in inches; Tune › Other shows "Center of Mass Height (Part Setup)" in % of body height. Each tooltip says the other is a different quantity.
+- **Chassis panels:** "How to read this" and the damper explanations are an ⓘ next to the heading. The chart and Character & balance panels have one ⠿ menu for Collapse, Hide and moving them.
+- **Overview:** Mark as in game and Adjust share one row, the first game screen has **< Other** back to Adjust › Other, and engine names no longer break in the middle.
+- **Enter my build:** engine part names wrap instead of being cut, and a Part Setup row that the installed tier fixes says so in one line instead of showing an empty field.
+- **Time tooltips:** the VFD chip and the status lights explain themselves, and the Notebook hides filters when there is nothing to filter.
+- **About › Help and feedback** and README: the Discord display name is choriso.
+
+**Fixed**
+- Saved setups opened as "Changed since calculation" only because they were saved in an older format (tire size notation, mass). A setup whose engine Part Setup value is rounded on load can still show as changed.
+- No more 503 errors in the console when the page loads: the timer reads now wait for the game timer to start.
+- The Tune › Parts preset default name follows the UI language.
+
 ## 0.30.0 beta (2026-12-03)
 
 **0.30 in short.** Build and Parts follow the order the model calculates in. Tune is calmer, Drive and Build open with what you need next, the whole interface shares one look, race fuel no longer raises the rev limiter, and Touge starts faster.

@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/tyres.md)
-
 # Tires
 
 ## In short
@@ -20,7 +18,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 2. The same size often has two rim parts. The one with the lower base profile gives +0.08, the higher one +0.03–0.05 ●. For example 265 R16: base profile 40 = +0.08, base profile 45 = +0.03.
 3. The full +0.08 starts at 265 mm. 245–255 mm gets at most +0.05 and 225–235 mm +0.04 ●.
 4. In the game's physics code, width adds grip with a power of 0.41: grip factor = (width / 185)^0.41 × friction ●. Touge's build model uses a simpler width table that levels off above 245 mm ◐.
-5. Tire grip peaks at 2.0 bar. 1.0 or 3.0 bar costs about 1–2.5 % grip ●.
+5. Tire pressure: 3.0 bar is fastest in game ●. Lateral grip is practically flat across 2.0–3.0 bar and drops below 1.5 bar ◐.
 
 | Width | Highest friction bonus | Grip factor | Difference to 265 |
 | --- | --- | --- | --- |
@@ -95,7 +93,7 @@ Setup order: choose the tire size and rim part first, then the offset so the tir
 | Gearing | Only the total ratio matters ●, so a radius change is corrected with the final drive. |
 | Spring length | A larger radius raises the body by the same amount ●. Shorten the spring if you want the same height. |
 | Bars and springs | The tire's vertical stiffness (p + 30 kPa) · (10 · width + 1) · r · 0.8 is in series with the suspension ●. A wide tire is stiffer, and track stiffens roll with the square. Width and bar split overlapped by about a second in our experience ◐. |
-| Tire pressure | Grip peaks at 2.0 bar ●. Pressure lowers rolling resistance (∝ 1 / pressure) ●, so 3.0 bar is fastest on a straight (0–150 km/h about 7 % quicker than at 2.0 bar). Tire type does not change the pressure effect ●. Touge caps the pressure effect at 3.0 bar ◐. |
+| Tire pressure | 3.0 bar is fastest in game ●. Higher pressure lowers rolling resistance (∝ 1 / pressure) ●, making straights quicker (0–150 km/h about 0.2–0.4 s quicker at 3.0 than at 2.0 bar ◐). Lateral grip is practically flat across 2.0–3.0 bar and drops below 1.5 bar ◐. Tire type does not change the pressure effect ●. Touge caps the pressure effect at 3.0 bar ◐. |
 | Mass | A wide and large wheel weighs more. Mass costs about 2 % grip per 100 kg ◐, but the extra wheel mass is small next to the width gain. |
 | Camber | Camber costs 0.5 % longitudinal grip per degree and does not raise the lateral peak ●. |
 | Kerbs and gutters | Leaning on the rising outer edge of a corner added +14…+55 % grip in the simulation model, and an inside gutter +26 % ◐. The effect is larger than the tire size. |
@@ -117,7 +115,7 @@ A tire choice changes the grip level of the whole car, so symptoms usually show 
 
 The widest tire that fits inside the fender, with the lower-base-profile rim part (friction +0.08), gives the most grip. After choosing it, correct the final drive for the radius and the ride height with the spring length. Above 285 mm the simulation shows only a small further gain.
 
-**What the simulation showed ◐** (Touge's model, not tested in the game): pressures 2.5 and 3.0 bar were equally fast. 3.0 → 2.0 bar was 1.2 s slower and 1.5 bar 2.6 s slower, because rolling resistance outweighed the grip gain. Lowering the rear pressure cost more than lowering the front. 265/30 R16 was 1.9 s and 285/30 R16 1.1 s slower than 325/25 R17.
+**What the simulation showed ◐** (Touge's model, not tested in the game): pressures 2.5 and 3.0 bar were equally fast. 3.0 → 2.0 bar was 1.2 s slower and 1.5 bar 2.6 s slower because of higher rolling resistance. Lowering the rear pressure cost more than lowering the front. 265/30 R16 was 1.9 s and 285/30 R16 1.1 s slower than 325/25 R17.
 
 ## Not yet confirmed
 

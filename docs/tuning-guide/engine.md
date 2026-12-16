@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/engine.md)
-
 # Engine: parts, Part Setup sliders and part factors
 
 ## In short
@@ -63,12 +61,12 @@ The class measures peak power per weight, but on a touge the lap is decided by a
 1. **Acceleration in the 60–150 km/h range predicts the lap time, as long as the engine does not add much mass.** A heavy engine can lead on the straight and still lose in the corners. Top speed hardly matters: drag caps every engine at roughly the same speed.
 2. **A turbo gives mid-range torque that the class does not fully count.** Most of the quickest builds are turbocharged, but a turbo does not make up for a heavy engine.
 3. **For naturally aspirated engines, a flat power curve over the shift band wins** (about 70–100 % of the limiter). The engines that hold close to peak power the longest are fastest.
-4. **Engine braking and inertia do not separate engines.** In the game data they are the same for all of them ●.
+4. **Engine braking and inertia do not separate engines at the same rpm.** The game data has no engine-specific value for them ●. At the driven wheels an engine swap still changes engine braking, because the revs and the gearing change with it: in one swap from a high-revving to a low-revving engine less than half was left at most speeds by the game's formula ◐. The car then slows less off the throttle, so brake earlier or shift down. Touge tells you when a swap changes it by about 20 % or more ◐.
 5. **The car decides.** A light car cannot fit an equally strong turbo engine in the class, so the best engine in a heavy car is not always the best in yours. Test your top candidates in your own car, and search the final drive again after a swap.
 
 Keep the rev limiter high. Players shift up at about 90 % of the limiter and spend a large part of the lap near it, so a lowered limiter costs time in the fast sections even when it buys a little mid-range torque ◐.
 
-Touge's engine search follows these points: it fits parts and sliders to the class for the shortest acceleration time and lowest mass, then tunes the best few on route time with your weight-reduction and fuel-tank settings. Its suggestions are good starting points, but differences under about a second between engines are not reliable. Try the recommendation in the game before you replace an engine that already works.
+Touge's engine search follows these points: it fits parts and sliders to the class for the shortest acceleration time and lowest mass, then tunes the best few on route time with your weight-reduction and fuel-tank settings. By default it also keeps at least 92 % of peak power at the shift point (95 % of the cut on racing fuel), so engines that fade at high revs are not favoured ◐; the switch is in the wizard's Engine step. Its suggestions are good starting points, but differences under about a second between engines are not reliable. Try the recommendation in the game before you replace an engine that already works.
 
 ## Part factors by engine ●
 

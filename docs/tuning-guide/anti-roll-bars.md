@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/anti-roll-bars.md)
-
 # Anti-roll bars
 
 ## In short
@@ -27,7 +25,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Both bars up | Less body roll and a quicker steering response. The limit hardly changes, because total transfer stays the same. | One-sided bumps and gutters throw the car; the inside wheel unloads and spins. | ● A very stiff rear bar makes the car sensitive to bumps. ◐ Both very soft was slower and unstable. |
 | Both bars down | More roll, and the car calms down over bumps. | Transitions (S-bends) get lazy and the car wallows. | ◐ The simulation's flat-circle test does not show bump sensitivity; the game decides. |
 
-![Touge's roll picture under Tune › Adjust › Chassis › Anti-roll bars ◐ (Advanced view) on an AE86 with the front bar 60 % stiffer, 36 → 60 kN/m. Roll drops from 0.50° to 0.44° per g, and the front bar's share of the roll stiffness rises from 21 % to 31 %.](kuvat/vakaaja.webp)
+![Touge's roll picture under Tune › Adjust › Suspension › Anti-roll bars ◐ (Advanced view) on an AE86 with the front bar 60 % stiffer, 51 → 82 kN/m. Roll drops from 0.38° to 0.33° per g, and the front bar's share of the roll stiffness rises from 27 % to 37 %.](kuvat/vakaaja.webp)
 
 ## Front/rear split
 
@@ -48,7 +46,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 
 The direction is the same as in a real car, but the limit is car-specific. Start from the car's wheelbase, not from a general "stiffer front" rule.
 
-![The same change mid-corner in the situation view ◐: the front axle's share of the load transfer rises from 52 % to 54 %, towards understeer. Unlike a damper change, a bar change moves where the share settles.](kuvat/tilanne_vakaaja.webp)
+![The same change mid-corner in the situation view ◐: the front axle's share of the load transfer rises from 49 % to 53 %, towards understeer. Unlike a damper change, a bar change moves where the share settles.](kuvat/tilanne_vakaaja.webp)
 
 ## Effect on other settings
 

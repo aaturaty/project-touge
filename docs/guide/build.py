@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Builds the branded user guide page (index.html) from README.md (English) and README.fi.md (Finnish).
+"""Builds the branded user guide page (index.html) from README.md. The guide on the web is in English only.
 
     python docs/guide/build.py
+    python docs/guide/build.py --fi FINNISH.md OUT.html     the copy inside Touge: English and Finnish with a switch
 
 The page works offline: fonts, images and styles are in this folder, nothing is loaded from the network.
 Edit the Markdown files, then run this script again. The same folder can be shipped inside Project Touge."""
-import html, os, re
+import html, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BANDS = {'2': 'band-start', '3': 'band-build', '5': 'band-tune', '6': 'band-time', '8': 'band-share'}
@@ -34,6 +35,8 @@ def inline(s):
     s = re.sub(r'\[([^\]]+)\]\(([^)]+)\)', link, s)
     s = re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', s)
     s = re.sub(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])', r'<i>\1</i>', s)
+    # _name_ = button or view name (quiet), **text** = the topic of a list item or a warning (bright)
+    s = re.sub(r'(?<![\w/."])_(?=\S)([^_]+?)(?<=\S)_(?![A-Za-z0-9_])', r'<span class="ui">\1</span>', s)
     s = s.replace('◐', '<span class="mk">◐</span>')
     return s
 
@@ -117,17 +120,21 @@ def convert(md, lang):
     return body, toc
 
 
-def page():
-    parts = {}
-    for lang, f in (('en', 'README.md'), ('fi', 'README.fi.md')):
-        parts[lang] = convert(open(os.path.join(HERE, f), encoding='utf-8').read(), lang)
+def page(fi=None):
+    parts = {'en': convert(open(os.path.join(HERE, 'README.md'), encoding='utf-8').read(), 'en'), 'fi': ('', [])}
+    if fi: parts['fi'] = convert(open(fi, encoding='utf-8').read(), 'fi')
     def nav(lang):
         return ''.join(f'<li><a href="#{a}"><span>{n}</span>{html.escape(t)}</a></li>' for a, n, t in parts[lang][1])
     tpl = open(os.path.join(HERE, 'template.html'), encoding='utf-8').read()
+    if not fi:      # English only: no language switch, no Finnish parts
+        for pat in (r'  <div class="lang".*?</div>\n', r'    <main data-l="fi".*?</main>\n', r'    <div data-l="fi">.*?</div>\n', r'<span class="doc" data-l="fi">.*?</span>'):
+            tpl, n = re.subn(pat, '', tpl, flags=re.S)
+            assert n == 1, pat
     return (tpl.replace('{{NAV_EN}}', nav('en')).replace('{{NAV_FI}}', nav('fi'))
                .replace('{{BODY_EN}}', parts['en'][0]).replace('{{BODY_FI}}', parts['fi'][0]))
 
 
 if __name__ == '__main__':
-    open(os.path.join(HERE, 'index.html'), 'w', encoding='utf-8').write(page())
-    print('wrote', os.path.join(HERE, 'index.html'))
+    fi, out = sys.argv[2:4] if sys.argv[1:2] == ['--fi'] else (None, os.path.join(HERE, 'index.html'))
+    open(out, 'w', encoding='utf-8', newline='\n').write(page(fi))
+    print('wrote', out)

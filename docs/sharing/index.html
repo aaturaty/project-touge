@@ -92,6 +92,7 @@ b,strong{color:var(--kerma);font-weight:600}
 code{font:500 13px var(--body);background:var(--hiili-2);border:1px solid var(--viiva);padding:1px 5px;color:var(--korostus-kirkas);overflow-wrap:anywhere}
 kbd{font:400 12px var(--display);border:1px solid var(--viiva-2);padding:1px 6px;color:var(--kerma);letter-spacing:.06em;text-transform:uppercase;white-space:nowrap}
 
+main .ui{color:#e0e4d5}
 /* step rows: text left, shot right */
 .step{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:start;margin:18px 0 26px}
 .step.wide{grid-template-columns:1fr}
@@ -140,7 +141,7 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
     <div class="brand"><span class="kanji" aria-hidden="true">峠</span><div><small>choriso's</small><b>Project Touge</b></div></div>
     <h1>Share your <em>tune</em>, your <em>route</em> and your <em>run</em></h1>
     <p class="lead">Touge saves what you made as a small file. You send the file however you like, your friend opens it in their own Touge, and a shared run becomes a ghost they can race.</p>
-    <span class="stamp">v0.23.0 BETA</span>
+    <span class="stamp">v0.40.0 BETA</span>
 
     <div class="flow" aria-label="How a shared file travels">
       <div class="stop"><h3>You</h3><p><b>Save</b> a tune, preset, route or run. It lands in the <code>Shared</code> folder.</p></div>
@@ -156,8 +157,8 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
   <div class="types">
     <div class="type"><span class="ext">.tune.json · TOUGE2: code</span><b>Tune</b><span>The build and every final game value of a setup, so your friend types the same numbers into the game.</span><small>Setup menu → Share and import…</small></div>
     <div class="type"><span class="ext">.chassis.json · .gears.json</span><b>Preset</b><span>Your own chassis preset or gearing profile.</span><small>Setup menu → Share and import…, or Setups → Presets → Share…</small></div>
-    <div class="type"><span class="ext">.route.json</span><b>Route</b><span>An own route with its splits, start and finish images and description.</span><small>Share and import…, or Time → Routes → Share route</small></div>
-    <div class="type"><span class="ext">.run.json</span><b>Run · ghost</b><span>One run that reached the finish, for your friend to race and compare against.</span><small>Time → Analyse → Run comparison → Share run A</small></div>
+    <div class="type"><span class="ext">.route.json</span><b>Route</b><span>An own route with its splits, start and finish images and description.</span><small>Share and import…, or Time → Routes → Share</small></div>
+    <div class="type"><span class="ext">.run.json</span><b>Run · ghost</b><span>One run that reached the finish, for your friend to race and compare against.</span><small>Time → Analyse → Share run</small></div>
   </div>
 
   <section class="track" id="send">
@@ -168,41 +169,40 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
     <div class="step">
       <ol>
         <li>Open the setup you want to share.</li>
-        <li>Click <b>Setup</b> at the top right and choose <b>Share and import…</b></li>
-        <li>On the <b>Share</b> tab, pick what to share under <b>What to share</b>: <b>This tune</b>, a <b>Chassis preset</b>, a <b>Gearing profile</b> or an <b>Own route</b>. The name field changes only the shared copy.</li>
-        <li>Optional: type <b>Your name (optional)</b>. Your friend sees it on the file.</li>
-        <li>Click <kbd>Save as file</kbd>. Touge tells you where it went, for example <code>Shared\Touge AE86.tune.json</code>.</li>
-        <li>Or use <b>Or share as text</b>: press <kbd>Copy code</kbd> next to the <code>TOUGE2:</code> line and paste it straight into a chat message. A tune is about 1 100 characters, so it fits in one Discord message. Touge 0.13.0 and older cannot read a <code>TOUGE2:</code> code, so ask an older version to update or send the file.</li>
+        <li>Click <span class="ui">Setup</span> at the top right and choose <span class="ui">Share and import…</span></li>
+        <li>On the <span class="ui">Share</span> tab, pick what to share under <span class="ui">What to share</span>: <span class="ui">This tune</span>, a <span class="ui">Chassis preset</span>, a <span class="ui">Gearing profile</span> or an <span class="ui">Own route</span>. The name field changes only the shared copy.</li>
+        <li>Optional: type <span class="ui">Your name (optional)</span>. Your friend sees it on the file.</li>
+        <li>Click <kbd>Save as file</kbd>. Touge tells you where it went, for example <code>Shared\Touge AE86.tune.json</code>, and opens the folder with the file selected.</li>
+        <li>Or use <span class="ui">Or share as text</span>: press <kbd>Copy code</kbd> next to the <code>TOUGE2:</code> line and paste it straight into a chat message. A tune is about 1 100–1 500 characters, so it fits in one Discord message. Touge 0.13.0 and older cannot read a <code>TOUGE2:</code> code, so ask an older version to update or send the file.</li>
                 <li><kbd>Open Shared folder</kbd> opens the folder, so you can drag the file into a message.</li>
       </ol>
-      <figure><span class="shot s"><img src="img/601-share-menu.webp" alt="The Setup menu with Share and import…" width="354" height="292"></span><figcaption>Setup menu</figcaption></figure>
+      <figure><span class="shot s"><img src="img/601-share-menu.webp" alt="The Setup menu with Share and import…" width="340" height="405"></span><figcaption>Setup menu</figcaption></figure>
     </div>
     <div class="step">
       <div>
         <p>The tune holds the build and the final values you type into the game, including changes you have not saved yet. A ready-made preset's parameters are not included, so your friend sees exactly your numbers. The diff travels inside the tune.</p>
       </div>
-      <figure><span class="shot m"><img src="img/602-share-dialog.webp" alt="The Share tab of Share and import: what to share, the name, your name and the share text" width="640" height="686" loading="lazy"></span><figcaption>Share and import</figcaption></figure>
+      <figure><span class="shot m"><img src="img/602-share-dialog.webp" alt="The Share tab of Share and import: what to share, the name, your name and the share text" width="640" height="674" loading="lazy"></span><figcaption>Share and import</figcaption></figure>
     </div>
     <div class="step wide">
-      <p>Every own preset and gearing profile is also in the Setups window (<kbd>Ctrl+O</kbd>) on the <b>Presets</b> tab, with what it covers (chassis, diff, gears). <kbd>Share…</kbd> on a row opens the same Share window. A built-in preset can be shared after <kbd>Duplicate as own</kbd>.</p>
-      <figure><span class="shot"><img src="img/80-presets.webp" alt="The Presets tab: own presets with what they cover, own gearing profiles and the built-in presets" width="1320" height="872" loading="lazy"></span><figcaption>Setups → Presets</figcaption></figure>
+      <p>Every own preset and gearing profile is also in the Setups window (<kbd>Ctrl+O</kbd>) on the <span class="ui">Presets</span> tab, with what it covers (chassis, diff, gears). <kbd>Share…</kbd> on a row opens the same Share window. A built-in preset can be shared after <kbd>Duplicate as own</kbd>.</p>
+      <figure><span class="shot"><img src="img/80-presets.webp" alt="The Presets tab: own presets with what they cover, own gearing profiles and the built-in presets" width="1352" height="827" loading="lazy"></span><figcaption>Setups → Presets</figcaption></figure>
     </div>
 
     <h3 class="step-h">A route</h3>
     <div class="step wide">
-      <p>Pick <b>Own route</b> on the Share tab and click <kbd>Save as file</kbd>, or open <b>Time → Routes</b>, choose the route and click <kbd>Share route</kbd>. The six routes that come with Touge count as own routes too.</p>
+      <p>Pick <span class="ui">Own route</span> on the Share tab and click <kbd>Save as file</kbd>, or open <span class="ui">Time → Routes</span>, choose the route and click <kbd>Share</kbd>. The seven routes that come with Touge count as own routes too.</p>
     </div>
 
     <h3 class="step-h">A run, to race as a ghost</h3>
     <div class="step wide">
       <ol>
-        <li>Open <b>Time → Analyse</b> on the route and open <b>Run comparison</b>.</li>
-        <li>Choose the run you want to share as <b>Run A</b>, for example your record.</li>
-        <li>Click <kbd>Share run A</kbd>. Touge saves <code>Shared\&lt;route&gt; &lt;time&gt;.run.json</code>.</li>
+        <li>Open <span class="ui">Time → Analyse</span> on the route.</li>
+        <li>Choose the run you want to share in <span class="ui">Run</span> at the top, for example your record.</li>
+        <li>Click <kbd>Share run</kbd> under the charts. Touge saves it as <code>Shared\&lt;route&gt; &lt;time&gt;.run.json</code>, and the button says <span class="ui">Saved</span> for a moment.</li>
       </ol>
-      <figure><span class="shot"><img src="img/603-share-run.webp" alt="Run comparison with run 3 as A and the Share run A button" width="1288" height="126" loading="lazy"></span></figure>
-      <figure><span class="shot s"><img src="img/604-run-saved.webp" alt="Saved: Shared\North Touge v2 6_08.89.run.json" width="444" height="87" loading="lazy"></span></figure>
-      <p>Only runs that reached the finish on an own route can be shared. Your friend needs the same route. If it is one of the six included routes they already have it; otherwise send the route file along with the run.</p>
+      <figure><span class="shot"><img src="img/603-share-run.webp" alt="Analyse: the Share run button is at the bottom, under Run details" width="825" height="555" loading="lazy"></span></figure>
+      <p>Only runs that reached the finish on an own route can be shared. Your friend needs the same route. If it is one of the seven included routes they already have it; otherwise send the route file along with the run.</p>
     </div>
   </section>
 
@@ -211,17 +211,17 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
     <p class="sub">Three ways in. They all end in the same preview, where you decide.</p>
 
     <div class="ways">
-      <div class="way best"><em>Easiest</em><b>Drop in Shared\Inbox</b><span>Save the file in the <code>Shared\Inbox</code> folder. Touge notices it within a few seconds and shows <b>Review</b>.</span></div>
+      <div class="way best"><em>Easiest</em><b>Drop in Shared\Inbox</b><span>Save the file in the <code>Shared\Inbox</code> folder. Touge notices it within a few seconds and shows <span class="ui">Review</span>.</span></div>
       <div class="way"><b>Drag onto Touge</b><span>Drag the file from Discord or your Downloads folder onto the Touge window.</span></div>
-      <div class="way"><b>Import or paste</b><span>On the <b>Import</b> tab, drop the file on the box or use <kbd>Choose file…</kbd>, or paste a shared code with <kbd>Ctrl+V</kbd> (<kbd>Paste text</kbd> opens a field for it).</span></div>
+      <div class="way"><b>Import or paste</b><span>On the <span class="ui">Import</span> tab, drop the file on the box or use <kbd>Choose file…</kbd>, or paste a shared code with <kbd>Ctrl+V</kbd> (<kbd>Paste text</kbd> opens a field for it).</span></div>
     </div>
 
     <div class="step">
       <div>
-        <p>When a file lands in the Inbox, Touge says so. <kbd>Review</kbd> opens the <b>Import</b> tab, where <b>Waiting in your Shared folder</b> lists the files. Click <kbd>View</kbd> on one, or <kbd>Skip</kbd> to set it aside.</p>
-        <figure><span class="shot s"><img src="img/605-inbox-toast.webp" alt="New shared files in Shared\Inbox, with a Review button" width="444" height="82" loading="lazy"></span></figure>
+        <p>When a file lands in the Inbox, Touge says so. <kbd>Review</kbd> opens the <span class="ui">Import</span> tab, where <span class="ui">Waiting in your Shared folder</span> lists the files. Click <kbd>View</kbd> on one, or <kbd>Skip</kbd> to set it aside.</p>
+        <figure><span class="shot s"><img src="img/605-inbox-toast.webp" alt="A new shared file in Shared\Inbox, with a Review button" width="432" height="67" loading="lazy"></span></figure>
       </div>
-      <figure><span class="shot m"><img src="img/606-inbox-list.webp" alt="Files waiting in Shared\Inbox, each with View and Skip buttons" width="640" height="700" loading="lazy"></span><figcaption>Shared\Inbox</figcaption></figure>
+      <figure><span class="shot m"><img src="img/606-inbox-list.webp" alt="Files waiting in Shared\Inbox, each with View and Skip buttons" width="640" height="629" loading="lazy"></span><figcaption>Shared\Inbox</figcaption></figure>
     </div>
 
     <div class="step">
@@ -232,10 +232,10 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
           <li><kbd>Ignore</kbd> puts it aside without adding. <kbd>Cancel</kbd> leaves it in the Inbox for later.</li>
           <li>Added and ignored files move to <code>Inbox\Imported</code> and <code>Inbox\Ignored</code>.</li>
         </ul>
-        <p style="margin-top:14px">A <b>tune</b> goes to your setups. When it opens, Touge checks its own numbers against the file and says <b>The imported tune matches the sharer's game values</b>, or lists what it calculates differently. If your open build is unsaved, Touge asks first.</p>
-        <p>A <b>preset</b> goes to your own chassis presets and gearing profiles, and shows up in Setups → <b>Presets</b>.</p>
+        <p style="margin-top:14px">A <span class="ui">tune</span> goes to your setups. When it opens, Touge checks its own numbers against the file and says <span class="ui">The imported tune matches the sharer's game values</span>, or lists what it calculates differently. If your open build is unsaved, Touge asks first.</p>
+        <p>A <span class="ui">preset</span> goes to your own chassis presets and gearing profiles, and shows up in Setups → <span class="ui">Presets</span>.</p>
       </div>
-      <figure><span class="shot m"><img src="img/612-tune-preview.webp" alt="Preview of a shared tune: type, name, car, class, model time, game values, shared by, made with" width="640" height="510" loading="lazy"></span><figcaption>Preview of a tune</figcaption></figure>
+      <figure><span class="shot m"><img src="img/612-tune-preview.webp" alt="Preview of a shared tune: type, name, car, class, model time, game values, shared by, made with" width="640" height="457" loading="lazy"></span><figcaption>Preview of a tune</figcaption></figure>
     </div>
   </section>
 
@@ -246,23 +246,23 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
     <div class="step">
       <div>
         <ol>
-          <li>Preview the <b>route</b> file and click <kbd>Add and show</kbd>. A route you already have is recognised, even under another name, and is not added twice.</li>
-          <li>Preview the <b>run</b>. Its <b>Route</b> line should say <i>in your routes</i>. If it says <i>not in your routes</i>, import the route first.</li>
-          <li>Click <kbd>Add and show</kbd>. The ghost is saved in <code>Data\Runs\Ghosts</code> and listed under <b>Ghosts</b> on the route.</li>
+          <li>Preview the <span class="ui">route</span> file and click <kbd>Add and show</kbd>. A route you already have is recognised, even under another name, and is not added twice.</li>
+          <li>Preview the <span class="ui">run</span>. Its <span class="ui">Route</span> line should say <i>in your routes</i>. If it says <i>not in your routes</i>, import the route first.</li>
+          <li>Click <kbd>Add and show</kbd>. The ghost is saved in <code>Data\Runs\Ghosts</code> and listed under <span class="ui">Ghosts</span> on the route.</li>
         </ol>
       </div>
-      <figure><span class="shot m"><img src="img/609-run-preview.webp" alt="Preview of a shared run: route North Touge in your routes, time 6:08.9 unverified" width="640" height="614" loading="lazy"></span><figcaption>Preview of a run</figcaption></figure>
+      <figure><span class="shot m"><img src="img/609-run-preview.webp" alt="Preview of a shared run: its route, time, car and who shared it" width="640" height="553" loading="lazy"></span><figcaption>Preview of a run</figcaption></figure>
     </div>
 
     <div class="step wide">
-      <figure><span class="shot"><img src="img/608-route-added.webp" alt="North Touge v2 in Time → Routes: route list, map with numbered splits, splits, ghosts and start and finish images" width="1440" height="600" loading="lazy"></span><figcaption>Time → Routes after adding the route</figcaption></figure>
+      <figure><span class="shot"><img src="img/608-route-added.webp" alt="North Touge v2 in Time → Routes: route list, map with numbered splits, splits, ghosts and start and finish images" width="1400" height="1010" loading="lazy"></span><figcaption>Time → Routes after adding the route</figcaption></figure>
     </div>
 
     <div class="step wide">
-      <p>Click <kbd>Race</kbd> on the ghost. From your next run on, the timer window shows how far ahead or behind the ghost you are. Click again to stop racing it; <kbd>Delete</kbd> removes it.</p>
-      <figure><span class="shot"><img src="img/610-ghost-race.webp" alt="Ghosts on this route: 6:07.4 choriso, RX-7 FD, unverified, Race and Delete" width="520" height="140" loading="lazy"></span></figure>
-      <p style="margin-top:18px">After a run, open <b>Analyse → Run comparison</b> and pick the ghost as <b>Run B</b>. The gap chart and the map show where you gain and where you lose against it.</p>
-      <figure><span class="shot"><img src="img/611-compare-ghost.webp" alt="Run comparison: own run 40 as A, the ghost 6:08.89 as B" width="1288" height="973" loading="lazy"></span><figcaption>Your run against the ghost</figcaption></figure>
+      <p>Click <kbd>Race</kbd> on the ghost. From your next run on, Glance shows how far ahead or behind the ghost you are. Click again to stop racing it; <kbd>Delete</kbd> removes it.</p>
+      <figure><span class="shot"><img src="img/610-ghost-race.webp" alt="A ghost on the route, marked unverified, with Race and Delete" width="402" height="212" loading="lazy"></span></figure>
+      <p style="margin-top:18px">After a run, open <span class="ui">Time → Analyse</span> and pick the ghost in <span class="ui">Compared with</span>. The charts show where you gain and where you lose against it.</p>
+      <figure><span class="shot"><img src="img/611-compare-ghost.webp" alt="Analyse: your run compared with the ghost" width="1368" height="1380" loading="lazy"></span><figcaption>Your run against the ghost</figcaption></figure>
     </div>
   </section>
 
@@ -285,7 +285,7 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
 
     <div class="rules">
       <div class="rule"><b>Ghost times are unverified</b><span>A shared time cannot be checked, so it never counts as your record.</span></div>
-      <div class="rule"><b>Route before run</b><span>A ghost needs its route in your routes. The six included routes are there already.</span></div>
+      <div class="rule"><b>Route before run</b><span>A ghost needs its route in your routes. The seven included routes are there already.</span></div>
       <div class="rule"><b>Files are checked</b><span>Touge validates every file before it shows the preview. Nothing in a file runs as a program.</span></div>
       <div class="rule"><b>The newest Touge reads it best</b><span>A tune for a car your Touge does not have yet cannot be added. Update and try again.</span></div>
     </div>

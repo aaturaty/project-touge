@@ -1,14 +1,12 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/body-dimensions.md)
-
 # Body dimensions as a setup aid
 
 ## In short
 
 You can hardly adjust the body dimensions, but they tell you where to start your setup. The biggest lesson is the wheelbase: a rear-biased bar split from a short roadster did not carry over to longer cars, and a split corrected for wheelbase has worked in game on nine cars ●. Track width and centre of gravity height decide how much load moves, and mass decides how stiff the springs must be for the same feel.
 
-The only adjustable dimensions are track width (fender part and spacers), centre of gravity (body Stage, weight reduction and spring length) and mass. Everything else comes with the choice of car.
+Only three dimensions can be adjusted: track width, centre of gravity and mass. Track width comes from the fender part and spacers. The centre of gravity comes from the body Stage, weight reduction and spring length. Everything else comes with the choice of car.
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
@@ -59,7 +57,7 @@ The results differ between cars, so the offset gain is not certain on every car 
 **How the game calculates it:**
 
 1. Centre of mass = body box floor + mass_up_percent × box height ●. "Center of Mass Height" in Part Setup is this percentage, not inches ●. The game shows it mass-weighted, because the engine and gearbox stay at the body's stock value ◐.
-2. The centre of gravity changes with the body Stage, weight reduction (×0.99 / 0.97 / 0.95), body reinforcement (×1.007–1.015) and the weight reduction's own slider (step ×1.05) ●. Spring length raises the body and the centre of gravity 1 mm per mm ●.
+2. The centre of gravity changes with the body Stage and three multipliers ●: weight reduction ×0.99 / 0.97 / 0.95, body reinforcement ×1.007–1.015, and ×1.05 per step of the weight reduction's own slider. Spring length raises the body and the centre of gravity 1 mm per mm ●.
 3. Load transfer is directly proportional to the height h, both laterally (m · a · h / t) and longitudinally (m · a · h / L) ●. Lower is always better, but the range is small: the whole weight-reduction slider moves it about 2.8 cm, and the lap time did not stand out from noise ◐.
 4. A tall car needs more roll stiffness for the same roll, a low car less. Scaling roll stiffness by the car's centre of gravity gives a tall car about 30 % stiffer bars and low cars 17–21 % softer ◐ (not tested in game). The setups that worked in game used the same reference height for all cars.
 5. Aero has no ride-height dependence ●, so a low body does not add downforce.

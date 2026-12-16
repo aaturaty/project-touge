@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/springs.md)
-
 # Springs
 
 ## In short
@@ -48,7 +46,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Both springs up | Less body movement, a sharper response, and the body rises (see point 2). | The wheels do not follow bumps, and the car bounces on kerbs and gutters. Very stiff combinations were unstable in the simulation. | ◐ Clearly stiffer than the car likes cost about 2 s. ● A moderately stiffer spring gave "attack and grip into corners" in game. |
 | Both springs down | The wheels follow the road and the car calms down over bumps. | The body sinks and hits the bump stop; roll and pitch grow. | ◐ A much softer spring cost up to 4 s. |
 
-![Touge's spring picture under Tune › Adjust › Chassis › Springs ◐ (Advanced view) on an AE86 with the front spring about 40 % stiffer, 82 → 117 kN/m. Standing, the front compresses 17 mm instead of 24 mm, and the front frequency is 3.28 Hz.](kuvat/jousi.webp)
+![Touge's spring picture under Tune › Adjust › Suspension › Springs ◐ (Advanced view) on an AE86 with the front spring 40 % stiffer, 80 → 112 kN/m. Standing, the front compresses 18 mm instead of 25 mm.](kuvat/jousi.webp)
 
 ## Front/rear ratio
 

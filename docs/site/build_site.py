@@ -8,7 +8,7 @@ Output:
     _site/index.html            landing page with the three guides
     _site/guide/                user guide (docs/guide, index.html rebuilt with build.py)
     _site/sharing/              sharing walkthrough (docs/sharing)
-    _site/tuning-bible/         choriso's Tuning Bible, every .md rendered to .html (fi/ in Finnish)
+    _site/tuning-bible/         choriso's Tuning Bible, every .md rendered to .html
 
 Edit the Markdown in docs/, not the output. The GitHub Actions workflow .github/workflows/pages.yml runs this on every push
 to main that touches docs/ and publishes the result."""
@@ -58,7 +58,6 @@ def render_bible(out):
         os.makedirs(dest, exist_ok=True)
         depth = 0 if sub == '.' else sub.count(os.sep) + 1
         rel = '../' * (depth + 1)
-        lang = 'fi' if sub.split(os.sep)[0] == 'fi' else 'en'
         for f in files:
             src = os.path.join(root, f)
             if not f.endswith('.md'):
@@ -73,7 +72,7 @@ def render_bible(out):
             body = f'<main class="doc bible">{body}</main>'
             name_out = 'index.html' if f == 'README.md' else f[:-3] + '.html'
             with open(os.path.join(dest, name_out), 'w', encoding='utf-8') as o:
-                o.write(page(title, body, rel, lang, 'How CarX Street calculates the car and what each setting really does.'))
+                o.write(page(title, body, rel, 'en', 'How CarX Street calculates the car and what each setting really does.'))
 
 
 def main(out):
@@ -94,7 +93,7 @@ def main(out):
         open(f, 'w', encoding='utf-8').write(t.replace('<body>', '<body>\n' + back, 1) if '<body>' in t else re.sub(r'(<body[^>]*>)', lambda m: m.group(1) + back, t, count=1))
     render_bible(out)
     shutil.copy2(os.path.join(BIBLE, 'banner.png'), os.path.join(out, 'assets', 'bible-banner.png'))
-    shutil.copy2(os.path.join(HERE, '..', '..', 'media', 'v0.30', 'banners', 'banner-build-tune-time.jpg'), os.path.join(out, 'assets', 'banner-build-tune-time.jpg'))
+    shutil.copy2(os.path.join(HERE, '..', '..', 'media', 'v0.40', 'banners', 'banner-build-tune-time.jpg'), os.path.join(out, 'assets', 'banner-build-tune-time.jpg'))
     landing = open(os.path.join(HERE, 'index.html'), encoding='utf-8').read()
     with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8') as o:
         o.write(page('Project Touge guides', landing, '', 'en', 'User guide, sharing walkthrough and Tuning Bible for Project Touge.'))

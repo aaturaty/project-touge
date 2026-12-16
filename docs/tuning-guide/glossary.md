@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/glossary.md)
-
 # Glossary
 
 ## Settings: the guide's words and the game's names
@@ -24,7 +22,7 @@ The guide uses short everyday words. This table shows the name of each setting i
 | Preload | Preload | Constant diff lock in newton-metres, also with the clutch pressed. |
 | Brake balance | Front Brake Balance | Share of brake torque on the front axle. |
 | Offset, spacer | Front / Rear Wheel Offset | Wheel position outwards; track = base track + offset. |
-| Tire pressure | Pressure | Grip peaks at 2.0 bar; higher pressure lowers rolling resistance. |
+| Tire pressure | Pressure | 3.0 bar is fastest in game ●; higher pressure lowers rolling resistance ●, while lateral grip is practically flat across 2.0–3.0 bar and drops below 1.5 bar ◐. |
 | Tire profile | Tire profile | Sidewall height in percentage points (±10). |
 | Final drive, FD | Final drive | The last ratio; overall ratio = gear × final drive; at the wheel it acts as (gear × final drive) / tire radius. |
 | Centre of gravity | Center of Mass Height (Part Setup) | A percentage of the body box height, not inches. |

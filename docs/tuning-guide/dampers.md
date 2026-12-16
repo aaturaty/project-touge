@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/dampers.md)
-
 # Dampers
 
 ## In short
@@ -29,7 +27,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Above 0.1 m/s | Bumps, kerbs, gutters, driving over the verge | fast bump and fast rebound (slow acts up to the knee) |
 | Middle of a long corner | The motion has stopped | none: the dampers do nothing |
 
-![Touge's damper picture under Tune › Adjust › Chassis › Dampers ◐. The slope of each line is the setting: below the 0.1 m/s knee the slow value applies, above it the fast one. Steering, braking and throttle stay in the slow band, while a 3 cm bump reaches the fast range. Below it, the body's response to that bump, with the unsprung mass and the tire included.](kuvat/isku.webp)
+![Touge's damper picture under Tune › Adjust › Suspension › Dampers ◐. The slope of each line is the setting: below the 0.1 m/s knee the slow value applies, above it the fast one. Steering, braking and throttle stay in the slow band, while a 3 cm bump reaches the fast range. Below it, the body's response to that bump, with the unsprung mass and the tire included.](kuvat/isku.webp)
 
 ## Slow and fast bump
 
@@ -50,7 +48,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Fast bump | The body is supported over bumps and does not sink as deep. | A bump or kerb throws the car up and the tire leaves the road for a moment. | ● Fast bump ×1.5 felt very good in game. ◐ Effect in the simulation model only −0.05 s. |
 | All bump down | The wheel follows the road and soaks up bumps. | The body sinks fast and hits the bump stop. | ◐ Bump at minimum was about two seconds slower. |
 
-![Turn-in in Touge's situation view ◐ with front slow bump doubled (solid) against the previous setting (dashed). The front axle takes its share of the load transfer sooner, which reads as more understeer at turn-in. Mid-corner the share settles in the same place, because dampers only act while the body moves.](kuvat/tilanne_bump.webp)
+![Turn-in in Touge's situation view ◐ with front slow bump raised from 7 000 to 13 000 (solid) against the previous setting (dashed). The front axle takes its share of the load transfer sooner, which reads as more understeer at turn-in. Mid-corner the share settles in the same place, because dampers only act while the body moves.](kuvat/tilanne_bump.webp)
 
 ## Slow and fast rebound
 

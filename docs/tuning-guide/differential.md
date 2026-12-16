@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/differential.md)
-
 # Differential: throttle lock, decel lock and preload
 
 ## In short
@@ -43,7 +41,7 @@ With the Prototype diff the throttle lock is always at least 0.6, and in the gam
 
 | Change | Expect | Too much | Experience |
 | --- | --- | --- | --- |
-| Throttle lock | On exit the inner wheel spins less, the car pulls better, and the rear starts to push. | The rear steps out at full throttle in a tight hairpin. | ◐ In a tight hairpin 0.15 was about 0.4 s quicker than 0.25, and 0.40 spun. Over a full lap 0.10–1.0 was within noise and 0 clearly slowest. ● Values around 0.25–0.30 have worked in game on several cars. |
+| Throttle lock | On exit the inner wheel spins less, the car pulls better, and the rear starts to push. | The rear steps out at full throttle in a tight hairpin. | ◐ In a tight hairpin 0.15 was about 0.4 s quicker than 0.25, and 0.40 spun. That gain did not carry over to the real road surface: there 0.15 and 0.22 were about level with the higher lock (7 cars). Over a full lap 0.10–1.0 was within noise and 0 clearly slowest. ● Values around 0.25–0.30 have worked in game on several cars. |
 | Decel lock | Corner entry stabilises, and the rear calms down under braking and on downshifts. | The nose pushes off throttle, and the lock fights rotation on the brakes. | ◐ In a tight hairpin 0–0.8 differed by under 0.1 s; only the rear wheel speed difference changed. ● In our experience a low value suits a style that rotates the car on the brakes. |
 | Preload | Transitions smooth out: the inner wheel spins less and the rear calms down with the clutch pressed. | The rear jerks as the throttle opens, and the car understeers on light throttle. A tight hairpin spun at 150 or more. | ◐ 0–520 was within noise over a lap; the rear wheel speed difference dropped from 0.58 to 0.27. ◐ Lowering preload and lock slowed the growth of a slide (55 → 42–44 °/s). ● Preload 0 has also felt good in game. |
 
@@ -51,7 +49,7 @@ With the Prototype diff the throttle lock is always at least 0.6, and in the gam
 
 Set the throttle lock first, the decel lock second and the preload last. Each has its own phase, and the preload refines the transitions between them.
 
-1. **Throttle lock** decides the exit. In the simulation model 0 is clearly slowest; in a tight hairpin lower values (about 0.15) were quicker, in a medium corner about 0.25. Over a lap 0.10–1.0 is within noise.
+1. **Throttle lock** decides the exit. In the simulation model 0 is clearly slowest; on a flat test surface lower values (about 0.15) were quicker in a tight hairpin and about 0.25 in a medium corner, but on the real road surface the difference was about zero ◐. Over a lap 0.10–1.0 is within noise.
 2. **Decel lock** decides the entry. In a tight hairpin 0–0.8 differed by under 0.1 s. Corner angle and rotation stayed the same; only the rear wheel speed difference changed. When pumping the brakes, the lock calms the rear.
 3. **Preload** refines the transitions. In the simulation model 0–520 was within noise for time, but the rear wheel speed difference on throttle dropped from 0.58 to 0.27. Inner-wheel spin fell from about 45 % to 23 %. In a tight hairpin 150 or more spun at full throttle.
 
@@ -100,7 +98,7 @@ In the simulation model the diff settings hardly changed lap time; only a thrott
 - Always test in the same corner in the same gear, because the gear sets the lock force.
 - If the car spins at full throttle, look at the throttle lock first and then the preload. Both push the rear out.
 - In our experience a throttle lock of 0.24–0.30 on the rear axle, a decel lock of 0.12–0.20 and a preload of 45–100 has been an easy-to-drive starting range in game ●. Touge's diff characters (Forgiving, Touge, Precise, Track) cover this range and the softer and stiffer ones around it.
-- Touge's Base setup and the symptom advisor keep preload at or under 3 % of the drive torque and never suggest a lock under 0.22 ◐. On a low-torque car that ceiling can sit below 100; the preload slider shows it.
+- Touge's Base setup and the symptom advisor keep preload at or under 3 % of the drive torque and never suggest a throttle lock under 0.22 ◐. On a low-torque car that ceiling can sit below 100; the preload slider shows it.
 
 **What the simulation showed ◐** (Touge's model, not tested in the game): once the throttle lock is above 0, the locks and preload are feel settings: throttle lock 0.15–1.0, decel lock 0–0.5 and preload 0–250 all stayed within 0.4 s. An open diff (throttle lock 0) was 2.4 s slower, mostly in slow corners. The exception is a stiff rear bar, which wanted a throttle lock of at least about 0.3 (see the anti-roll bar guide).
 

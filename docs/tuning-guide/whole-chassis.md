@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/whole-chassis.md)
-
 # The chassis as a whole
 
 ## In short
@@ -46,9 +44,9 @@ The order goes from big to small, so that a later setting does not undo an earli
 8. **Dampers:** slow bump and slow rebound for the speed of transitions. Fast values only for bumps and gutters.
 9. **Camber and toe:** finishing.
 
-**Base setup** in Touge (Tune › Adjust › Chassis) gives starting values for steps 2–8 from the car's own physics and dimensions ◐. The real refining then starts from symptoms.
+**Base setup** in Touge (Tune › Adjust › Suspension) gives starting values for steps 2–8 from the car's own physics and dimensions ◐. The real refining then starts from symptoms.
 
-**Touge follows this order.** **Base setup** (Tune › Adjust › Chassis, the Character base setup button) solves a starting chassis and diff from the car's own physics, keeping at least 19 mm of travel to the bump stop and preload under 3 % of drive torque ◐; the **Character ◐** bars show what each change does; and the **symptom advisor** gives up to three one-step changes and later tells whether they helped. Gearing and Chassis show which tires, engine, mass and front weight their values were calculated with, and the line turns yellow when you have changed one of them since. After step 1, or after an engine change, press **Recalculate** before you refine steps 2–8. When a combination works, save it on the **Presets** tab of the Setups window and tick only the parts it should carry: a chassis-and-diff preset moves to another setup without touching its gears.
+**Touge follows this order.** **Base setup** (Tune › Adjust › Suspension, the Character base setup button) solves a starting chassis and diff from the car's own physics, keeping at least 19 mm of travel to the bump stop and preload under 3 % of drive torque ◐; the **Character ◐** bars show what each change does; and the **symptom advisor** gives up to three one-step changes and later tells whether they helped. Gearing and Suspension calculate their values for the tires, engine, mass and front weight you have, and a **Parts changed since the calculation** line appears when you have changed one of them since. After step 1, or after an engine change, press **Recalculate** before you refine steps 2–8. When a combination works, save it on the **Presets** tab of the Setups window and tick only the parts it should carry: a chassis-and-diff preset moves to another setup without touching its gears.
 
 ## How to test
 
@@ -102,7 +100,7 @@ The fastest setup is not the same for everyone, because the driver drives it at 
 
 ## Final tip
 
-Start a new car from Touge's **Base setup** (Tune › Adjust › Chassis) ◐. Drive a few laps and note the phase where the car does not do what you want. Fix one symptom at a time with the index's primary change, and once the car is balanced, move on to the feel.
+Start a new car from Touge's **Base setup** (Tune › Adjust › Suspension) ◐. Drive a few laps and note the phase where the car does not do what you want. Fix one symptom at a time with the index's primary change, and once the car is balanced, move on to the feel.
 
 These held in every test:
 

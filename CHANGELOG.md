@@ -1,5 +1,161 @@
 # Changelog
 
+## 0.40.0 beta (16 Dec 2026)
+
+**0.40 in short.** Every view has a new look, and there is now one small window on top of the game for timing runs and changing your setup. The builder picks engines that still pull at the shift point, the Model chassis only gives values your car's sliders can hold, and Touge tells you when an engine swap costs you engine braking. 0.38 and 0.39 were never released, so their changes are in here too.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Highlights**
+- New look across Build, Tune, Time, Settings and Help.
+- Glance: one small window over the game with Timer, Tuner and Engineer tabs.
+- Reader: press F9 on Glance's Tuner tab to read the game's tuning menu into your tune ◐.
+- Engine wizard can keep your chosen engine and pick its parts for you, keeping power up to the shift point ◐.
+- Model chassis stays inside your car's own sliders, and switching car or class asks before dropping unsaved work.
+
+**New**
+- **Glance, one window:** 440 × 190, on top of the game, shown with the game timer; **F8** hides and shows it. Timer has the clock, the live gap, the last split, your record and the ghost; Engineer has your latest run against the record and the next step.
+- **Glance Tuner:** change suspension, brakes, camber, toe, tire pressure, diff and gears by clicking − / + without leaving the game. **F11** takes the last change back, **save** saves the setup. Nothing is written while a run is on.
+- **Reader ◐:** F9 on the Tuner tab takes one picture of the game's tuning menu, reads it on your own computer and writes only the rows it is sure of. One F11 takes the whole read back. The picture is not saved.
+- **Choose the engine, let the model pick its parts ◐:** in the wizard's Engine step a chosen engine keeps its place and Touge picks the block, turbo and other parts. Switch to your own parts when you want to lock them.
+- **Engine braking notice ◐:** when an engine swap changes the engine braking at the driven wheels by about 20 % or more, Parts and the build sheet say so.
+- **Physics dyno ◐:** with Game physics switched on in Settings, Suspension and Symptom show how each change moves the car's balance in short standard tests (direction only, never lap time). Settings › Game physics also shows your calibration status and lets you refit or reset it.
+- **Symptoms:** three new ones to pick: the rear lets go suddenly on exit, the car is too sudden, and the car feels sloppy. Each symptom shows whether its advice is confirmed (●) or an estimate (◐).
+- **Delete a run from the leaderboard.** Finishes that no car could drive no longer count as records.
+- **Game display:** Settings › Timing lets you choose which display the game is on ◐ (not tried with two displays).
+- **Notebook:** a line counts how many setup changes you made before the first faster verdict, per route.
+
+**Changed**
+- **Power at the shift point ◐:** the builder keeps at least 92 % of the peak power at your shift point, so it no longer favours engines that fade at high revs. On by default; the switch is in the Engine step.
+- **Top speed means one thing:** "Top speed, route" is the route model's own top speed in Parts and Gearing, and the limiter notes use your own measured runs when there are some.
+- **Gearing note:** the note and the limiter cell now always say the same thing.
+- **Gearing ◐:** the chart also shows each gear's own best shift point as a reference. The route time still shifts at 0.90 × the cut. The Gear spacing slider is gone: drag the chart instead.
+- **Tire pressure:** the Model chassis default (all drivetrains), guide and driving tips now use 3.0 bar, the fastest in the game. The old 2.0 bar advice and −0.1 bar rear wheelspin tip were removed.
+- **Suggestions within the noise:** gearing and engine suggestions that gain 0.3 s or less are marked as within noise and no longer highlighted.
+- **Game physics shows direction only:** its seconds are hidden, because they do not repeat well enough to compare small changes.
+- **Game physics bench (version 2) ◐:** the built-in physics engine now clears the new-car 2 s front-brake timer at start, and uses the game's mass calculator for stock cars. When you haven't typed a reading, it uses the centre-of-mass height and front weight of the whole car, engine swap and parts included. Earlier native calibration files are marked out of date and can be refitted from Settings › Game physics.
+- **Game physics driver ◐:** shifts by hand and takes a wider line through hairpins.
+- **Saving:** Save in Touge also marks the setup's values as in game. Glance's **save** does not.
+- **Suspension:** the folder Chassis is called Suspension, with Simple and Advanced levels and one line per value.
+- **Unsaved work:** switching car, rebuilding for another class and importing a tune for another car ask first whether to save or discard what you have open.
+- **Share image:** redrawn, without the trust stamp and the cassette label.
+- **Routes:** the game's own 621 routes and their type groups are gone from the lists. Two groups are left: the Project Touge routes and your own. Tofu Delivery Run is new and makes it seven; you get it when you update, too. Every Project Touge route now has a short description, and North Touge v2 is simply North Touge.
+- **Deleted runs and setups** are kept for 24 hours instead of 30 days. 0.40 removes older ones from the trash for good.
+- **Time › Drive:** Finish and Abort have their own row and the same look as the other buttons. Kilometres and sector times in the split list show one decimal.
+- **Time › Analyse:** the target comes first, then where the run lost time, and the setup suggestion last. Small captions under the figures moved behind an info icon.
+- **Build › Engine:** the Fuel stretch switch is gone. It did not change the chart, but turning it off changed the model's times. The stretch is part of racing fuel and is always counted ◐.
+- **Tune › Chassis › Monitors:** names are no longer cut off, nine readouts show by default, and Choose monitors lets you pick from twelve.
+- **Tune › Character & Balance** is as tall as the settings beside it, so the meters have more room.
+- **Tune › Chassis charts:** the camber and toe, damper, body roll and spring length pictures are clearly bigger.
+- **Drive map:** north is up, as on the game's map; until now the map was a mirror image. Drag it to turn it or to see the elevation, or use **Elevation** and **North**.
+- **Analyse map:** north is up here too.
+- **Drive car card:** now under the map and as wide as it, with a picture, model time, best run, class fit and main parts.
+- **Tune › Gearing:** the front differential card of AWD cars looks like the rear one, without the picture.
+- **Importing setups:** values outside the car's slider range move to the limit, and Touge says how many.
+- **Settings › Game physics:** Refit says in English why it found no runs to fit.
+- **Setup menu:** Recent shows the setup, car and date, without the route. The button in the top bar no longer shows the revision number (R12); it is in the Setups window.
+- **All setups:** the list shows power and weight instead of the route and the number of runs, which are now in the panel on the right.
+- **Setup trash:** **Empty** deletes everything in it for good, after asking once more.
+- **New setups** get a suggested name from the car and class, without the route.
+- **Leaderboard:** with one car chosen, each row shows the setup name and the date.
+- **North Touge:** a false 44 m dip in the route's height data is gone, so its model times are 0.01–0.02 s longer ◐.
+- **Gears and final drive** from the model always land on the game's 0.01 steps.
+- **Model chassis:** the springs no longer end a hair under the bump-stop limit on a few light or low cars (Aston Martin Vantage in C1, Altezza, Charger, Maloo, Cresta).
+- **Guides on the web** are in English only. Touge itself still has the user guide and the Tuning Bible in English and Finnish (Help, F1).
+- **Changing the language** in Settings now updates the whole Analyse view at once.
+- **Weight:** the car's weight can be seen and edited wherever you choose parts that change it.
+- **Classes:** the calculator rounds power to weight as the game does, so it agrees with the builder at class limits.
+
+**Fixed**
+- Sharing: **View** and **Skip** were on top of each other in the list of waiting files, so View could skip the file.
+- The Model chassis no longer gives values that the game's sliders cannot hold. This touched 12 cars, the MX-5 and Civic EK9 among them.
+- No false bump-stop warning after Build now.
+- Symptom advice no longer points the wrong way on setups that are far from the base setup.
+- The weight-reduction slider is no longer counted twice when you have typed the game's weight.
+- The centre of mass height read from Part Setup is used as it is; the engine was added twice ◐.
+- Without that reading, a swapped engine now counts with its own weight and height ◐.
+- A finished build no longer goes over its class when you calculate it again.
+- A run in the trash is no longer the reference for automatic splits.
+- The builder no longer gives the Tesla gearboxes the game does not sell for it.
+- If the calculation, a data file or the texts cannot be loaded, Touge now says so.
+- Buttons you press while Touge is still starting now work.
+- Menus open under their button at Large and Largest text sizes, the small Glance shows one lost and one gained place after a finish, and Compare sizes hides its progress box when done.
+- The game-physics test no longer hangs on very slow builds; it stops with a message.
+- The leaderboard and the result card after a run show in full; their right edge was cut off.
+- The split list shows the sector time during a run, and the gap stands under its own heading.
+- "Ready to time?" marks only the rows that need fixing in red.
+- Sharing a tune, preset, route or run as a file now opens the folder it was saved in, with the file selected. It opened Documents instead when the path had a space in it.
+- A second Touge folder no longer shows the first one's data; starting it while the first is running tells you so.
+- An update whose signature does not name its version is refused.
+- Crash reports made in the same second no longer overwrite each other.
+
+**Removed**
+- The old 420 × 900 Glance and the separate timer window; Glance replaces both. The notebook verdict and the latest run's change are now only in Touge itself.
+- **Ctrl+F8:** move Glance by its title bar.
+- The shift time field: the game has no such value. The clutch slider list is gone too; the calculation always uses the slider's fastest position.
+- The built-in **CalcX** chassis preset and the **Old Meta** gearing profile: Model is now the only built-in one. Setups saved with them still open, and your own presets stay.
+
+**Known limits**
+- The route model shifts at 0.90 × the cut for every car. Whether each gear's own best point is faster in the game is not tested yet ◐.
+- Builder gains come from the model and the game's physics outside the game. Two game tests of an engine swap (AE86, including on its own chassis) were level with the original engine instead of showing the gain the physics promised ◐.
+- The chassis character model behind **Base setup** and **Symptom** was fitted on the earlier version of the physics bench. It will be refitted later ◐.
+
+## 0.37.0 beta (2026-12-08)
+
+**0.37 in short.** 0.34–0.36 were not released, so their changes ship here too. Since 0.33: Racing fuel is now always on and the rev limiter works as in the game: it cuts 5 % above your tuned limiter, and the limiter speeds Touge shows are the speeds the car holds there. Top gears, final drives and route-time estimates move with it. Model builds also follow the game's drivetrain-swap weights and stay inside their class, and a handful of Build and Analyse bugs are fixed.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Highlights**
+- Racing fuel is always on; the Racing fuel choice is gone.
+- The limiter cuts at 1.05 × your tuned limiter, and shown limiter speeds are what the car holds on the limiter ◐.
+- Generated gearing and route-time estimates change: estimates are slightly slower, about 0.3–1.7 s on North Touge v2 ◐.
+- Drivetrain swaps add or remove the weight the game does.
+- Each car's limiter speed uses its own limiter step from the game data ◐.
+- Top speed on a flat straight stops at the limiter for cars that reach it.
+- Open in Tune and Name & save no longer ignore a click while a calculation runs.
+
+**Saved gear profiles:** your own gear profiles store the limiter they were saved with, and its scale changed in 0.30 and again in 0.37. After the first calculation in 0.37, Touge moves each profile you saved to the new scale from its save time, so it should load as you saved it ◐. The save time stands in for the version you saved with, so a profile saved without racing fuel before 0.30, or on an older version after 0.30 came out, can still load about 5 % off: if gears look wrong, check them and save the profile again. A copy of the list from before the move is kept. Two kinds of profile carry no usable save time: profiles you imported from a shared file (unless the share predates 0.30), and profiles saved in the first hour after the change on 7 Dec. These are left as they are and show a ⚠ note under the profile picker: check the gears and save the profile again. Shared gear profiles from 0.37 carry their scale with them.
+
+**New**
+- **Held limiter speed ◐:** limiter speeds in Tune › Gearing (Top speed, Limiter on route) and the gear end speeds in Physics check are the speed at the rpm the car holds on the limiter, a little under the cut. Each has an ⓘ: the value is checked in the game on one rear-drive car and reads about 1 % high when the top gear has little pull left at the cut.
+- **Engine compare:** each curve ends at its racing-fuel cut, and the legend shows the cut.
+- **Diff feel (experimental):** with Game physics switched on in Settings, Tune › Adjust › Gearing has a Diff feel card that shows how power lock, coast lock and preload steps change the car's balance in standard tests. It shows direction only, not lap time.
+
+**Changed**
+- **Limiter speed per car ◐:** the speed a car holds on the rev limiter now uses that car's own limiter step from the game data (300, 400 or 500 rpm on most cars) instead of 300 rpm for every car. On cars with a 400 or 500 rpm step, shown top-gear limiter speeds come out slightly lower and some generated top gears and final drives change; the model's estimate there is good to about ±1.1 % (±0.6 % on most 300 rpm cars). The Skyline R31 (100 rpm step) comes out slightly higher; it and the two cars with 390 and 430 rpm steps are not checked yet. The two cars whose game data gives a step of 0 (MX-5 NA cabrio, Tesla Model S Plaid) keep 300 rpm until it is checked in the game.
+- **Top speed, flat straight:** for a car that reaches the rev limiter in top gear, Tune and Build now show the speed it holds on the limiter instead of the model's uncapped run, which read about 2 % fast.
+- **Package comparison:** the "bump-stop margin crosses" line now uses 0 mm, the same limit as the slider's red zone and the Tune note, instead of 10 mm.
+- **Calculation bar:** a setup whose parts differ from the parts it was loaded with now says "Not calculated for these parts:" instead of "Changed since loading:".
+- **Racing fuel always on:** the model always assumes racing fuel. Enter my build and the wizard no longer ask, the game sheet's Fuel row reads Racing, Engine compare's Racing fuel chip is a fixed indicator, and the Racing fuel scenario is gone.
+- **Rev limiter on racing fuel ◐:** the limiter cuts 5 % above the tuned limiter, as in the game. This reverses the 0.30 change that kept the base limiter on racing fuel; that reading of the game was wrong.
+- **Gearing and route times ◐:** speed per rpm follows each gear's own rolling radius, top-gear and limiter speeds use the held limiter rpm, and the model no longer gives the car a little extra power at the wheels. Generated top gears and final drives shift, and route-time estimates are about 0.3–1.7 s slower on North Touge v2.
+- **Gear search ◐:** the model's gear search also fine-tunes the middle gears, and every ratio it picks is on the game's 0.01 steps.
+- **Class limits:** the optimiser keeps every build it returns inside the class window. With locked parts your current build stays a candidate, so nothing it returns is slower than what you have.
+- **Drivetrain swap weight:** swaps use the game's weights: AWD → RWD −10 kg, RWD → AWD +10 kg, FWD → RWD +10 kg, FWD → AWD +20 kg (was +10 or +20 kg for any swap).
+- **Wizard defaults:** Use defaults in the wizard's body step now sets full weight reduction including the slider.
+- **Base suspension setup:** the model's base setup keeps bump-stop travel on both axles, as in 0.33.
+- **Bump-stop margin note:** the "may bottom out over bumps" note in Tune's symptom view now shows only when a bump-stop margin is below 0 mm, the slider's red zone. Before, it asked for 10 mm more than the slider shows and appeared on almost every Model build.
+
+**Fixed**
+- Optimise no longer changes your weight-reduction slider and fuel tank when the body is not left to the model.
+- Enter my build: a gear the gearbox does not have (6th on a 5-speed car) no longer overwrites the final drive when the build is saved.
+- Build sheet: Open in Tune and Name & save were ignored when a calculation had started after the sheet was drawn. The click now waits for the calculation and then saves.
+- Analyse: a run without recorded data says "No recorded data for this run" instead of retrying for two minutes with errors, and a run that is still being saved waits instead of failing.
+- Tune › Chassis: the Situation rear view draws the car with its glass again instead of a plain outline.
+- Notebook › Restore from run sets the model-level fields again instead of reporting them missing.
+- Saving a setup whose file changed on disk says "Saved in this browser, Touge did not overwrite the file" again, instead of claiming Touge is not running.
+- After loading a setup, the first calculation refreshes its baseline again, so fewer setups open as changed.
+- Engine: the route-time Search button is disabled while a run is in progress.
+- A run saved while Analyse is still working on an earlier one is now analysed too, instead of being skipped until the next save.
+- Game-physics calibration no longer retries a busy request for ever; it waits up to 30 minutes and then stops.
+- Parts › Engine: a saved Part Setup value outside its slider's range no longer shows as your own change right after loading.
+- Updated the JSON library Touge uses (serde_json 1.0.157) for two security advisories published on 6 Dec 2026.
+
+**Known limits**
+- The route model shifts up at 0.90 × the cut. Measured in the game's physics on a straight, that is close to the fastest manual shift on non-turbo engines; turbo engines are fastest a little earlier, and shifting on the limiter is slower ◐.
+- The game-physics (Optimoija) calibration of the 41 cars whose limiter step is not 300 rpm was made with 300 rpm and is out of date for those cars ◐.
+
 ## 0.33.0 beta (2026-12-06)
 
 **0.33 in short.** A finishing pass over 0.32: the build sheet shows what each part is worth in time, the Notebook fills itself from runs you already analysed, names that were cut off or easy to mix up are fixed, and Touge keeps only the newest unfinished run per route.
@@ -47,6 +203,92 @@ Project Touge\
 - Saved setups opened as "Changed since calculation" only because they were saved in an older format (tire size notation, mass). A setup whose engine Part Setup value is rounded on load can still show as changed.
 - No more 503 errors in the console when the page loads: the timer reads now wait for the game timer to start.
 - The Tune › Parts preset default name follows the UI language.
+
+## 0.32.0 beta (2026-12-04)
+
+**0.32 in short.** Tune gets the same frame as Parts: Chassis, Gearing and Other are tabs with a status line each, the controls sit next to what they change, every slider shows only its value and how far it moved from your saved setup, and one calculation bar tells you what the numbers were calculated with. Settings and Help are smaller dialogs that fit without scrolling.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Highlights**
+- Chassis shows front and rear side by side, with springs, bars, arms, dampers, brakes and tires in one table.
+- Gearing fits on one screen: chart, ratio table, final drive and gear spacing together.
+- Compare up to three engines with the chart staying in view while you move the sliders.
+- Sliders show only the value and the change from your saved setup, never stock numbers.
+- One calculation bar in Parts, Chassis, Gearing and Other: what the numbers use, whether they are up to date, and **Recalculate** (key **L**).
+- Recent setups open from a submenu, and saved setups show the game's car and engine names.
+
+**Your folder is the same as in 0.25.0:**
+
+```
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  one notebook file per car
+    Runs\<route>\Deleted\  runs you deleted, kept for 30 days so you can restore them
+```
+
+**New in 0.32**
+- **Adjust tabs:** Parts, Chassis, Gearing and Other are folder tabs with a short status line each (tire and engine, notes, final drive, weight and front share). One bar under the tabs shows unsaved changes with **Revert** and **Save setup**.
+- **Chassis table:** every setting in one table with Front and Rear columns and a model value button per row. Spring length now sits under springs, and the front suspension arms (caster, Ackermann, steering angle) moved here from Other.
+- **Three Chassis views:** Simple (table and the balance panel), Advanced (compact table, chart focus with Situation and Springs, and the panel) and Settings only. In Advanced, a row name picks the chart.
+- **Character first:** the right panel opens on Character, with short one-line scale ends. Balance has the suspension values and the drag bars, Monitors the route-level numbers.
+- **Gearing on one screen:** an effect row (route time ◐, limiter on route, top speeds, 0–100 ◐, time to top speed), a 300 px sawtooth with the ratio table under it, and final drive and gear spacing side by side.
+- **Other as game readings:** weight, weight in front and center of mass height as meters against the model, brakes, and a spacers and fender room table. Tire sizes live in Parts › Tires.
+- **Engine compare:** up to three engines in columns with the chart kept in view, one Racing fuel switch for all, and three tabs: Part setup, Parts and Game values. Each engine shows its class fit in this car (◐).
+- **Settings and Help:** both are 880 px dialogs. Settings has General, Data and backups, Timing, Game physics and About; Help has Getting started, marks, guides and the keyboard on one page.
+- **Calculation bar:** "Calculated with" and the inputs, **✓ Up to date** or a yellow "Changed since calculation:" with what changed, and **Recalculate** (L on Tune). It sits right above what the calculation changes.
+- **Diff in Parts:** Drivetrain › Differential has Accel, Decel and Preload sliders with − and +, and they change your setup like the Gearing diff rows.
+- **Setup menu:** smaller, with **Recent** as a submenu that opens your last four setups beside it.
+
+**Changed**
+- **One slider:** Tires › Spacer, Aero and body, Engine › Part setup and Drivetrain › Differential use the same slider as Chassis: − and + buttons, ticks at the game's steps, the value on the right and the change under it.
+- **Calmer text:** sentences and help lines use the body font, numbers stay mono, and groups are split by a thin line with a title instead of a coloured left edge.
+- **Engine parts:** the Parts title and **Choose yourself** sit on their own row above the matrix, ≑ follows the part name, and the matrix is only as wide as it needs to be.
+- **Room and offset:** Other shows "room 4.8 cm ◐" under each tire size (⚠ only when a tire sticks out), and Parts › Tires shows the wheel offset sum under the Spacer slider.
+- **Only changes are shown:** no stock or step text beside sliders. A changed value turns yellow with the change from your saved setup under it. Stock values remain in tooltips.
+- **Shorter labels:** the calculation basis reads like "Tire size · Engine S02 → RDA T · 930 → 886 kg", engines are named by their game code with T for turbo, and diff sliders read Accel, Decel and Preload.
+- **Saved setups** show the game's car code and engine, for example "E86 · GE4".
+- **Gearing note** sits last and folded; the field reads **Your measured top speed here**.
+- **Build sheet:** the name field and Save are one group next to **Open in Tune**.
+- **Your routes** no longer lists the old North Touge AP004 event route. Its runs are kept.
+- **Settings › Shut down Touge** moved to the power button in the header.
+
+## 0.31.0 beta (2026-12-04)
+
+**0.31 in short.** Build starts in your Garage and shows the class window from the moment you pick a car. The model build and the build you type in from the game end in the same build sheet. Parts gets a frame with one tab per part, and engines show which classes they can be built into.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs.
+
+**Your folder is the same as in 0.25.0:**
+
+```
+Project Touge\
+  Project Touge.exe
+  README.txt
+  Shared\            tunes, runs, ghosts and routes you export; Inbox\ for files from friends
+  Data\              everything Touge keeps for itself (settings, tunes, routes, runs, logs)
+    Tunes\Notebook\  one notebook file per car
+    Runs\<route>\Deleted\  runs you deleted, kept for 30 days so you can restore them
+```
+
+**New**
+- **Garage:** Build opens with your current setup on a Continue card: its class window, model time, your best run, the next step and **Rebuild for another class**. Without an open setup you get three doors: build with the model, enter your build, or open a saved setup.
+- **Class window from the start:** as soon as a car is chosen, a class strip shows the class's hp/t window, where your build sits in it and the power the class allows at your weight.
+- **Engine class search (`◐`):** the Engine step lists your own and buyable engines as cards. Each card shows the engine's range from its weakest to its strongest build and whether that range meets your class, so an engine you can build down into a class is not marked out of class. The ranges are the model's estimate until checked in the game.
+- **One build sheet:** the model build and **Enter my build** both end in the same sheet: class fit, the model time difference to stock, your saved setup or the build before, and each part with where it came from (you, the model or defaults).
+- **Rebuild for another class:** lists every class with your build's place in it and starts the wizard with the same car and the new class. The new build is saved as a new setup; the original is never changed, and leaving the wizard before saving brings it back.
+- **Parts frame:** Tune › Parts has a tab for Tires, Aero and body, Engine, Drivetrain and Physics check. The engine tab has a dyno with a cursor and a compare lane, the aero tab a front and rear downforce chart, and the drivetrain tab a shift chart with the power profile.
+
+**Changed**
+- **One mass and one hp/t everywhere:** the wizard, the Garage, Parts and the build sheet now show the same mass and power-to-weight, and the hp/t is your shown power over your shown mass. Before, the wizard left part of the car's mass out and the class check did not count your in-game weight reading, so the wizard could say "in class" while the sheet said "outside".
+- **Weight reduction slider** shows the step and the kilograms it removes, the same number in the wizard and in Parts.
+- **Enter my build** uses the wizard's frame: a drop zone for screenshots, one card per part with Read, Typed, From your build or Missing, and the in-game readings in their own card.
+- **Top-gear band (`◐`):** the band the model aims the top gear at now follows each car's own top speed on the route instead of one 255–260 km/h cap. On measured C3 routes the measured top speed stays the floor.
+- **Speed per engine rpm (`◐`):** the model's speed per rpm now grows with speed gear by gear, as measured in the game, so shown limiter speeds in the top gears are no longer about 2 % low above 250 km/h.
+- **The wizard and the build sheet** use the full window width.
 
 ## 0.30.0 beta (2026-12-03)
 

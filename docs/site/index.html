@@ -46,19 +46,19 @@
     <a class="card" href="sharing/index.html"><span class="k">02 · Friends and ghosts</span><b>Sharing</b><span>Share tunes, presets, routes and runs, and race a friend's run as a ghost.</span><span class="go">Open →</span></a>
     <a class="card" href="tuning-bible/index.html"><span class="k">03 · The long read</span><b>Tuning Bible</b><span>How the game calculates the car and what each setting really does, from tires to the differential.</span><span class="go">Open →</span></a>
   </div>
-  <p class="note">The user guide has a FI / EN switch at the top. The Tuning Bible is also <a href="tuning-bible/fi/index.html">in Finnish</a>. Get Project Touge from the <a href="https://github.com/aaturaty/project-touge/releases/latest">latest release</a>.</p>
+  <p class="note">Get Project Touge from the <a href="https://github.com/aaturaty/project-touge/releases/latest">latest release</a>.</p>
 </section>
 <section class="files" id="new">
   <h2>Highlights</h2>
   <p class="sub">The main features of the current beta. Release history is in the <a href="https://github.com/aaturaty/project-touge/blob/main/CHANGELOG.md">changelog</a>.</p>
   <div class="rules">
-    <div class="rule"><b>90s JDM theme &amp; 2.5D routes</b><span>A calm contoured night backdrop, 8° primary actions and 2.5D route silhouettes that show elevation in Build, Drive and Share cards. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
-    <div class="rule"><b>Glance</b><span>A small second window beside the game: clock, gap, splits, the open test's progress and the next step. It never takes focus from the game, and Keep on top is one click. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
+    <div class="rule"><b>Reader ◐</b><span>Press F9 on Glance's Tuner tab and Touge reads the game's tuning menu into your tune, on your own computer. It writes only the rows it is sure of. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
+    <div class="rule"><b>Glance</b><span>One small window over the game with three tabs: Timer (clock, live gap, splits, ghost), Tuner (change setup values without leaving the game) and Engineer (your latest run and the next step). F8 hides and shows it. <a href="guide/index.html#en-61-drive">Guide 6.1</a></span></div>
     <div class="rule"><b>Time › Notebook</b><span>Every judged setup change for the car, newest first, with the verdict per corner class and your Feel note. Restore puts an old setup back without overwriting a saved one. <a href="guide/index.html#en-65-notebook">Guide 6.5</a></span></div>
     <div class="rule"><b>Run trash &amp; backups</b><span>Deleted runs wait 30 days in Trash with Restore, and Settings › Data and backups restores your setups, run times or app data from a dated copy. <a href="guide/index.html#en-9-your-data">Guide 9</a></span></div>
-    <div class="rule"><b>Chassis MFD &amp; live charts ◐</b><span>One MFD frame with LIVE / HOLD and detent sliders, a two-group Character card, and live Body Roll and Alignment Jig while you drag. <a href="guide/index.html#en-52-adjust">Guide 5.2</a></span></div>
-    <div class="rule"><b>HUD, minimap &amp; corner CAD ◐</b><span>The timer HUD gains status lights, a centre-zero gap bar and a 300 px COMPACT mode; Analyse keeps a pinned minimap and draws each corner's three phases with its turn angle. <a href="guide/index.html#en-63-analyse">Guide 6.3</a></span></div>
-    <div class="rule"><b>Share Card &amp; paddock tools</b><span>Setup cards carry the route plate and an honest timing stamp (TIMED IN GAME or ◐ MODEL SPEC); Overview adds SET stamps and a cassette setup shelf. <a href="sharing/index.html">Sharing</a></span></div>
+    <div class="rule"><b>Suspension &amp; live charts ◐</b><span>One line per value, LIVE / HOLD comparison, and a Character card that shows how the car changes while you drag. <a href="guide/index.html#en-52-adjust">Guide 5.2</a></span></div>
+    <div class="rule"><b>Analyse ◐</b><span>See where a run gained and lost time, corner by corner, with a pinned minimap and each corner's three phases and turn angle. <a href="guide/index.html#en-63-analyse">Guide 6.3</a></span></div>
+    <div class="rule"><b>Share image</b><span>Make a picture of your build with the route and your best own run. A time the game timer did not take is marked ◐. <a href="sharing/index.html">Sharing</a></span></div>
     <div class="rule"><b>Race engineer ◐</b><span>Verdicts per corner class, noise limits calibrated from your own runs, a car notebook, and Apply that names the exact game page. The leaderboard shows every car. <a href="guide/index.html#en-51-symptom">Guide 5.1</a></span></div>
   </div>
 </section>
@@ -83,9 +83,9 @@
    ├─ Cache\             <i>temporary files (normally empty)</i>
    └─ Legacy\            <i>files from older versions that Touge no longer reads</i></pre>
   <div class="rules">
-    <div class="rule"><b>Nothing outside the folder</b><span>Touge writes only here. The one exception is Windows' WebView2, which keeps the window's browser cache in <code>%LOCALAPPDATA%\fi.projecttouge.app</code>. It holds no tunes or runs.</span></div>
+    <div class="rule"><b>Nothing outside the folder</b><span>Touge writes only here. The one exception is Windows' WebView2, which keeps a browser profile for each Touge folder in <code>%LOCALAPPDATA%\fi.projecttouge.app\profiilit</code>. Your tunes and runs are in <code>Data</code>, not there.</span></div>
     <div class="rule"><b>Earlier versions are only read</b><span>On first start Touge looks for an earlier Project Touge next to it and on your Desktop, Downloads and Documents and copies your data from it. The old folder stays as it was.</span></div>
     <div class="rule"><b>The game is not touched</b><span>Touge never writes to the game or its folder. Times and telemetry are read from the screen.</span></div>
-    <div class="rule"><b>Move, back up, remove</b><span>Copy the folder to move or back it up. Delete it to uninstall, and the WebView2 cache folder above if you want it gone too.</span></div>
+    <div class="rule"><b>Move, back up, remove</b><span>Copy the folder to move or back it up. Delete it to uninstall, and <code>%LOCALAPPDATA%\fi.projecttouge.app</code> if you want the browser profile gone too.</span></div>
   </div>
 </section>

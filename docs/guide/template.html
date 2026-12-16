@@ -6,7 +6,7 @@
 <title>Project Touge user guide</title>
 <meta name="description" content="Step-by-step user guide for Project Touge, the build, tune and timing companion for CarX Street.">
 <link rel="icon" type="image/png" href="assets/touge-64.png">
-<!-- Built by build.py from README.md and README.fi.md. Edit those, not this file. -->
+<!-- Built by build.py from README.md. Edit that, not this file. -->
 <style>
 @font-face{font-family:"VCR OSD Mono";src:url(assets/VCR-OSD-Mono.woff2) format("woff2");font-display:swap}
 @font-face{font-family:"IBM Plex Mono";font-weight:400;src:url(assets/ibm-plex-mono-400-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+2190-21FF,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap}
@@ -89,7 +89,9 @@ nav.toc a.on{border-left-color:var(--korostus-hi);color:var(--kerma)}
 main{padding:28px 0 80px;min-width:0}
 main p{margin:0 0 14px;color:var(--sumu);max-width:72ch}
 main b{color:var(--kerma);font-weight:600}
-main i{color:var(--kerma);font-style:italic}
+/* Kirkas lihavointi vain kohdan aiheelle ja varoitukselle; nappien ja näkymien nimet rauhallisina (.ui) */
+main .ui{color:#e0e4d5}
+main i{color:#e0e4d5;font-style:italic}
 main code{font:500 13px var(--body);background:var(--hiili-2);border:1px solid var(--viiva);padding:1px 5px;color:var(--korostus-kirkas)}
 main pre.code{font:500 13px/1.6 var(--body);background:var(--hiili-2);border:1px solid var(--viiva);padding:12px 14px;margin:0 0 16px;color:var(--korostus-kirkas);overflow-x:auto;white-space:pre}
 .mk{font-family:var(--sym);color:var(--sumu)}
@@ -117,19 +119,20 @@ figure a::before,figure a::after{content:"";position:absolute;width:12px;height:
 figure a::before{top:-4px;left:-4px;border-right:0;border-bottom:0}
 figure a::after{bottom:-4px;right:-4px;border-left:0;border-top:0}
 figure img{display:block;width:100%;height:auto}
-figure img[src*="06-candidates"],figure img[src*="07-save"],figure img[src*="31-help"],figure img[src*="03-route"],figure img[src*="18-panel"],figure img[src*="19-camber"]{max-width:520px}
-figure img[src*="-mod-"]{max-width:760px}
-figure img[src*="601-"],figure img[src*="604-"],figure img[src*="605-"],figure img[src*="615-"]{max-width:440px}
-figure img[src*="602-"],figure img[src*="606-"],figure img[src*="607-"],figure img[src*="609-"],figure img[src*="612-"],figure img[src*="614-"]{max-width:600px}
-figure:has(img[src*="/60"]) a,figure:has(img[src*="/61"]) a{display:inline-block}
-figure:has(img[src*="06-candidates"]) a,figure:has(img[src*="07-save"]) a,figure:has(img[src*="31-help"]) a,figure:has(img[src*="03-route"]) a,figure:has(img[src*="18-panel"]) a,figure:has(img[src*="19-camber"]) a,figure:has(img[src*="-mod-"]) a{display:inline-block}
+/* small windows and cards keep their own size (the files are 2 x sharp) */
+figure img[src*="03-route"]{max-width:320px}
+figure img[src*="02-car"],figure img[src*="07-save"],figure img[src*="22-lead"],figure img[src*="601-"],figure img[src*="605-"],figure img[src*="610-"],figure img[src*="615-"],figure img[src*="76-read"],figure img[src*="77-latest"],figure img[src*="78-result"],figure img[src*="84-balance"],figure img[src*="86-glance"],figure img[src*="87-glance"],figure img[src*="88-glance"]{max-width:440px}
+figure img[src*="53-route"],figure img[src*="602-"],figure img[src*="606-"],figure img[src*="607-"],figure img[src*="609-"],figure img[src*="612-"],figure img[src*="614-"]{max-width:600px}
+figure img[src*="18-panel"],figure img[src*="19-camber"],figure img[src*="25-analyse"]{max-width:700px}
+figure:has(img[src*="03-route"]) a,figure:has(img[src*="02-car"]) a,figure:has(img[src*="07-save"]) a,figure:has(img[src*="22-lead"]) a,figure:has(img[src*="601-"]) a,figure:has(img[src*="605-"]) a,figure:has(img[src*="610-"]) a,figure:has(img[src*="615-"]) a,figure:has(img[src*="76-read"]) a,figure:has(img[src*="77-latest"]) a,figure:has(img[src*="78-result"]) a,figure:has(img[src*="84-balance"]) a,figure:has(img[src*="86-glance"]) a,figure:has(img[src*="87-glance"]) a,figure:has(img[src*="88-glance"]) a,figure:has(img[src*="53-route"]) a,figure:has(img[src*="602-"]) a,figure:has(img[src*="606-"]) a,figure:has(img[src*="607-"]) a,figure:has(img[src*="609-"]) a,figure:has(img[src*="612-"]) a,figure:has(img[src*="614-"]) a,figure:has(img[src*="18-panel"]) a,figure:has(img[src*="19-camber"]) a,figure:has(img[src*="25-analyse"]) a{display:inline-block}
 figcaption{font:400 12px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--himmea);margin-top:9px}
 
 .tbl{overflow-x:auto;margin:6px 0 20px;max-width:72ch}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th{font:400 12px var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--himmea);text-align:left;padding:8px 12px;border-bottom:1px solid var(--viiva-2)}
 td{padding:9px 12px;border-bottom:1px solid var(--viiva);color:var(--sumu);vertical-align:top}
-td:first-child{color:var(--kerma);white-space:nowrap}
+td:first-child{color:var(--kerma);min-width:8em}
+td kbd{white-space:nowrap}
 p.fine{font-size:13px;color:var(--himmea);margin-top:30px;padding-top:16px;border-top:1px solid var(--viiva)}
 
 [data-l]{display:none}
@@ -137,7 +140,8 @@ html[lang="en"] [data-l="en"],html[lang="fi"] [data-l="fi"]{display:revert}
 html[lang="en"] main[data-l="en"],html[lang="fi"] main[data-l="fi"]{display:block}
 
 @media (max-width:900px){
-  .wrap{grid-template-columns:1fr;gap:0}
+  .wrap{grid-template-columns:minmax(0,1fr);gap:0}
+  main code{overflow-wrap:anywhere}
   nav.toc{position:static;max-height:none;padding:20px 0 0}
   .hero{min-height:280px}
   .brand h1{font-size:32px}.kanji{font-size:52px}
@@ -161,7 +165,7 @@ html[lang="en"] main[data-l="en"],html[lang="fi"] main[data-l="fi"]{display:bloc
     <div class="brand"><span class="kanji" aria-hidden="true">峠</span><div><small>user guide</small><h1>Project Touge</h1></div></div>
     <p class="tag"><b>One gutter away from being the fastest on the touge.</b></p>
   </div>
-  <div class="stamp" aria-hidden="true">v0.23.0 BETA</div>
+  <div class="stamp" aria-hidden="true">v0.40.0 BETA</div>
 </header>
 <div class="bar"><div class="bar-in">
   <a class="mini" href="#top"><span>峠</span>Project Touge</a>
@@ -200,7 +204,8 @@ html[lang="en"] main[data-l="en"],html[lang="fi"] main[data-l="fi"]{display:bloc
   var q = new URLSearchParams(location.search).get('lang'), saved = null;
   try { saved = localStorage.getItem(KEY); } catch (e) {}
   var h = (location.hash.match(/^#(en|fi)-/) || [])[1];  /* a deep link (#en-… / #fi-…) opens its own language */
-  var start = q === 'fi' || q === 'en' ? q : h || saved || ((navigator.language || '').slice(0, 2) === 'fi' ? 'fi' : 'en');
+  var fi = !!document.querySelector('main[data-l="fi"]');  /* only the copy inside Touge has Finnish */
+  var start = !fi ? 'en' : q === 'fi' || q === 'en' ? q : h || saved || ((navigator.language || '').slice(0, 2) === 'fi' ? 'fi' : 'en');
   document.querySelectorAll('.lang button').forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.set, true); }); });
   var links = [];
   function spy() {

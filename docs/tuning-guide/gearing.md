@@ -1,7 +1,5 @@
 [![Project Touge choriso's Tuning Bible](banner.png)](README.md)
 
-[Suomeksi](fi/gearing.md)
-
 # Gearing and gearbox
 
 ## In short

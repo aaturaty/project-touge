@@ -1,6 +1,6 @@
 # Project Touge 峠
 
-<p><img src="media/v0.30/github/readme-hero.jpg" alt="Project Touge 0.30: Build, Tune, Time"></p>
+<p><img src="media/v0.40/github/readme-hero.jpg" alt="Project Touge 0.40: Build, Tune, Time"></p>
 
 **One gutter away from being the fastest on the touge.**
 
@@ -9,7 +9,7 @@ Project Touge is a companion app for CarX Street on Windows. It helps you build 
 > Project Touge is an unofficial fan-made tool. It is not a CarX Technologies product and is not affiliated with or endorsed by them. It never reads, changes or injects anything into the game: time and telemetry are read from the screen, the same way you see them.
 
 <p>
-<a href="docs/guide/README.md"><img src="media/v0.30/github/readme-screenshot-strip.png" alt="Build, Tune and Time in Project Touge 0.30"></a>
+<a href="docs/guide/README.md"><img src="media/v0.40/github/readme-screenshot-strip.png" alt="Build, Tune and Time in Project Touge 0.40"></a>
 </p>
 
 ## Download
@@ -26,26 +26,25 @@ If SmartScreen warns about an unknown publisher, choose **More info → Run anyw
 
 ### Updates
 
-When a new version is out, Touge shows a notice with an **Update now** button. It downloads the release from GitHub, checks it against GitHub's checksum, replaces itself and restarts in a few seconds. Your tunes, runs and routes are not touched.
+When a new version is out, Touge shows a notice with an **Update now** button. It downloads the release from GitHub, checks its checksum and signature, replaces itself and restarts in a few seconds. Your tunes, runs and routes are not touched.
 
-Coming from 0.10 or 0.9.x? Update by hand this one time: copy the new `Project Touge.exe` over the old one, or unzip it into a new folder and Touge will find your earlier Project Touge and copy your data. From 0.10.1 on, the button does it.
+You can also copy the new `Project Touge.exe` over the old one.
 
-## What it does
+## Highlights
 
-The main parts:
-
-- **Build Wizard:** 01 Build starts with two paths. Enter the build you already have, or let the model build the car step by step (target, body and aero, engine, drivetrain, tires) and see the estimated time gain against stock or your saved build.
-- **Car character model (125 cars, ◐):** Tune › Chassis shows how your setup changes mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and bump-stop travel, live while you drag a slider. **Base setup** solves chassis and diff from each car's own physics and keeps what you set yourself.
-- **Symptom advisor and race engineer (◐):** pick a symptom and get up to three concrete changes for your exact car. After your next runs Touge tells whether the change **Helped**, was a **Trade-off** or **Did not help**, sorts symptoms by the seconds they cost and marks where to **Start here**.
-- **Timing on a second monitor:** Drive follows the car live with the gap, next split and the ghost on the map; with one monitor the small timer window (F8) sits on top of the game.
-- **Presets:** the built-in chassis presets are **Model** and **CalcX by StepUnique**. Setups saved with an older preset keep their own values.
-- **Game physics (Experimental):** tests settings with the game's car physics. It needs no files from the game.
+- **Glance:** one small window on top of the game. It times your run and shows the live gap and the ghost, and you can change suspension, brakes, tires, diff and gears in it with − / +. After a run it tells you what to try next. **F8** hides and shows it.
+- **Reader (◐):** press **F9** on Glance's Tuner tab and Touge reads the game's tuning menu into your tune, on your own computer. It writes only the rows it is sure of.
+- **Build Wizard:** enter the build you already have, or let the model build the car step by step (target, tires, aero and body, engine, drivetrain). Keep the engine you want and let the model pick its parts (◐), and see the estimated time difference against stock or your saved build.
+- **Car character model (125 cars, ◐):** drag a slider in Tune › Adjust › Suspension and you see right away what it does to the car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and bump-stop travel. **Base setup** works out a starting suspension and diff for your car and keeps what you set yourself.
+- **Symptom advisor and race engineer (◐):** tell Touge what the car does wrong and it gives you one change to try first, with a couple of others under it. Drive a few more runs and it says whether the change **Helped**, was a **Trade-off** or **Did not help**. The symptom that costs you most time is marked **Start here**.
+- **Timing on a second monitor:** Drive follows the car live with the gap, next split and the ghost on the map.
+- **Game physics (Experimental, ◐):** shows which way a change moves the car's balance, using the game's car physics. It needs no files from the game and gives no lap times.
 
 Release history is in the [changelog](CHANGELOG.md).
 
 ## Where your files live
 
-Project Touge is one folder. Everything it saves stays inside it: what you share in `Shared`, everything else in `Data` (an update from 0.12 or older moves your old files there on its first start):
+Project Touge is one folder. Everything it saves stays inside it: what you share in `Shared`, everything else in `Data`:
 
 ```text
 Project Touge\
@@ -57,7 +56,7 @@ Project Touge\
    ├─ settings.json      window, timer and reader settings
    ├─ Tunes\             your setups, presets, notes and calibrations
    │  └─ History\        automatic backup, one copy per day for 14 days
-   ├─ Routes\            the six included routes and your own
+   ├─ Routes\            the seven included routes and your own
    ├─ Runs\              timed runs and their analysis, one folder per route
    │  └─ Ghosts\         ghosts you have added
    ├─ Logs\              attach these when you report a problem
@@ -66,17 +65,17 @@ Project Touge\
    └─ Legacy\            files from older versions that Touge no longer reads
 ```
 
-- **Nothing outside the folder.** Touge writes only here. The one exception is Windows' WebView2, which keeps the window's browser cache in `%LOCALAPPDATA%\fi.projecttouge.app`. It holds no tunes or runs.
-- **Updating keeps everything.** The first start of 0.13 moves your tunes, runs, routes and settings into `Data` and lists every move in `Data\Logs\migration.txt`. Nothing is deleted, and files Touge no longer reads go to `Data\Legacy`.
+- **Nothing outside the folder.** Touge writes only here. The one exception is Windows' WebView2, which keeps a browser profile for each Touge folder in `%LOCALAPPDATA%\fi.projecttouge.app\profiilit`. Your tunes and runs are in `Data`, not there.
+- **Updating keeps everything.** Your tunes, runs, routes and settings stay in `Data`, and nothing is deleted.
 - **Earlier versions are only read.** On first start Touge looks for an earlier Project Touge next to it and on your Desktop, Downloads and Documents and copies your data from it. The old folder stays as it was.
 - **The game is not touched.** Touge never writes to the game or its folder.
-- **Move, back up, remove.** Copy the folder to move or back it up. Delete it to uninstall, and the WebView2 cache folder above if you want it gone too.
+- **Move, back up, remove.** Copy the folder to move or back it up. Delete it to uninstall, and `%LOCALAPPDATA%\fi.projecttouge.app` if you want the browser profile gone too.
 
 ## User guide
 
 All three guides are online at **[aaturaty.github.io/project-touge](https://aaturaty.github.io/project-touge/)**: the user guide, the sharing walkthrough and the Tuning Bible.
 
-Step by step, page by page with screenshots: **[Project Touge user guide](docs/guide/README.md)** · [suomeksi](docs/guide/README.fi.md). The same guide as a branded offline page: `docs/guide/index.html`.
+Step by step, page by page with screenshots: **[Project Touge user guide](docs/guide/README.md)**. The same guide as a branded offline page: `docs/guide/index.html`.
 
 **Sharing tunes, routes and runs**: chapter 8 of the guide, and a one-page [visual walkthrough](https://aaturaty.github.io/project-touge/sharing/).
 
@@ -88,10 +87,10 @@ Values come from the game's own data and are checked in game. Anything not yet v
 
 [![Build](media/readme/build.webp)](docs/guide/README.md)
 
-Start with one of two paths: **enter the build you already have** (Part Setup screenshots, the **CarX Street Tuning Template** as xlsx or CSV, or by hand), or **build with the model** in the Build Wizard, step by step or all at once with **Build now**. Engine, gearbox and diff, aero and body, suspension, tires and route model use the game's own names, order and units, so you can type the values straight into the game. The model compares engines and gearboxes for your class, and the wizard's result shows the estimated time gain between builds (a difference, not a lap-time prediction).
+Start in the Garage: open a saved setup, **enter the build you already have** (Part Setup screenshots, the **CarX Street Tuning Template** as xlsx or CSV, or by hand), or **build with the model** in the Build Wizard, step by step or all at once with **Build now**. Engine, gearbox and diff, aero and body, suspension, tires and route model use the game's own names, order and units, so you can type the values straight into the game. The model compares engines and gearboxes for your class, and the wizard's result shows the estimated time gain between builds (a difference, not a lap-time prediction).
 
 <p>
-<a href="docs/guide/img/en/05a-start-paths.webp"><img src="media/readme/thumbs/05a-start-paths.webp" width="32%" alt="two start paths"></a>
+<a href="docs/guide/img/en/05a-start-paths.webp"><img src="media/readme/thumbs/05a-start-paths.webp" width="32%" alt="Garage"></a>
 <a href="docs/guide/img/en/05c-wizard-result.webp"><img src="media/readme/thumbs/05c-wizard-result.webp" width="32%" alt="Build Wizard result"></a>
 <a href="docs/guide/img/en/50-import.webp"><img src="media/readme/thumbs/50-import.webp" width="32%" alt="import"></a>
 </p>
@@ -100,9 +99,9 @@ Start with one of two paths: **enter the build you already have** (Part Setup sc
 
 [![Tune](media/readme/tune.webp)](docs/guide/README.md)
 
-- **Symptom:** pick what the car does by corner phase and get up to three concrete changes for your exact car (◐). After your next runs, the race engineer tells whether the change helped.
-- **Adjust:** move the chassis, gearing and diff yourself while the **Character ◐** bars show how balance, rotation, wheelspin, roll and bump-stop travel move, calculated from the game's own physics. **Base setup** solves a starting chassis and diff for each car. Each change explains why it helps, with a link to the matching chapter of the Tuning Bible.
-- **Presets:** keep chassis, diff and gear sets and apply only the parts you want; after a tire or engine change, **Recalculate** brings the gears and chassis up to date.
+- **Symptom:** pick what the car does by corner phase and get one change to try first for your exact car, with other options under it (◐). After your next runs, the race engineer tells whether the change helped.
+- **Adjust:** move the suspension, gearing and diff yourself while the **Character ◐** bars show how balance, rotation, wheelspin, roll and bump-stop travel move, calculated from the game's own physics. **Base setup** solves a starting suspension and diff for each car. Every suggested change says why it helps and links to the right chapter of the Tuning Bible.
+- **Presets:** keep chassis, diff and gear sets and apply only the parts you want; after a tire or engine change, **Recalculate** brings the gears and suspension up to date.
 
 <p>
 <a href="docs/guide/img/en/10-symptom.webp"><img src="media/readme/thumbs/10-symptom.webp" width="32%" alt="symptom"></a>
@@ -119,7 +118,7 @@ A timer with automatic splits and a leaderboard per route. Speed, gear and minim
 - Run the game borderless or full screen. A window works if the whole HUD is visible.
 - Tested resolutions: 3440×1440 (recommended), 2560×1440, 2560×1080, 1920×1440 and 1920×1080.
 - Open the **Time** tab, pick a route and press **Start**. Touge finds the speedometer, gear display and minimap by itself on the first run.
-- **On a second monitor**, Drive follows the car live: clock, gap to the run you race against, next split, and your dot and the ghost on the map. With one monitor, the small timer window (**F8**) shows time and gap on top of the game.
+- **On a second monitor**, Drive follows the car live: clock, gap to the run you race against, next split, and your dot and the ghost on the map. With one monitor, **Glance** (**F8** hides and shows it) puts the clock, gap and splits on top of the game and lets you change setup values without leaving it.
 - **Ready to time?** in the Drive view checks the game timer, screen reader, window mode, controller and disk space before you start, with a button for anything that needs work.
 
 <p>
@@ -144,7 +143,7 @@ Every run is saved with its telemetry. The Analyse view shows where you gain and
 
 [![Routes](media/readme/routes.webp)](docs/guide/README.md)
 
-Six routes included, an overview map of the whole road network with start and finish pins, and an editor for your own routes.
+Seven routes included, an overview map of the whole road network with start and finish pins, and an editor for your own routes.
 
 ```text
 North Touge - Run
@@ -185,7 +184,7 @@ Share tunes, presets, routes and runs as files (tunes also as a short share code
 
 **[choriso's Tuning Bible](docs/tuning-guide/README.md)** is the long read behind the Tune tab: how CarX Street calculates the car and what each setting really does, from tires and springs to anti-roll bars, dampers, camber and toe, the differential and body dimensions, plus engine, gearing and a glossary. Every claim is marked: ● confirmed in game or in the game code, ◐ simulation, ○ real-car theory.
 
-Read it here, as a [PDF](docs/tuning-guide/Project-Touge-Tuning-Guide.pdf), or inside Touge on the Tune tab. Also [in Finnish](docs/tuning-guide/fi/README.md).
+Read it here, as a [PDF](docs/tuning-guide/Project-Touge-Tuning-Guide.pdf), or inside Touge on the Tune tab.
 
 ## Feedback
 

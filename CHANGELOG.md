@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.44.0 beta (RELEASE DATE)
+## 0.44.0 beta (19 Dec 2026)
 
 **0.44 in short.** Touge now follows CarX Street 1.17: the gearbox, clutch and front wing sliders the game removed are gone from the calculation too, and the model shifts by hand in a fixed 0.04 s. Sliders no longer jump when you grab them, Glance helps you start, and your run times are saved more safely. Touge is now English only. 0.41 was never released, so its changes are in here too.
 

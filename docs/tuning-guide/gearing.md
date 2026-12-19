@@ -4,7 +4,7 @@
 
 ## In short
 
-Gearing decides which rpm the engine is at in each corner and on each straight. The choice of gearbox (mass and shift time) and the overall ratio are a medium-sized lever, about a second on a North lap ◐. Fine-tuning the gear steps is a small lever, under 0.5 s ◐. Tire diameter changes the overall ratio, so changing tire size always needs an FD correction ●.
+Gearing decides which rpm the engine is at in each corner and on each straight. The choice of gearbox (mass; with a manual clutch the shift time does not depend on the box) and the overall ratio are a medium-sized lever, about a second on a North lap ◐. Fine-tuning the gear steps is a small lever, under 0.5 s ◐. Tire diameter changes the overall ratio, so changing tire size always needs an FD correction ●.
 
 Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation model or inferred, not tested in the game, ○ real-car theory.
 
@@ -65,7 +65,7 @@ Pick a light gearbox (T50S), size the top gear to the route's top speed and corr
 
 ## Not yet confirmed and sources
 
-- The 8-speeds' shift time is scaled from the game's delay, so the result for them is not confirmed in the game ◐.
+- The model shifts by hand in a fixed 0.04 s with every gearbox, a value inside the range player runs support; the exact shift time is not confirmed ◐.
 - The wide spread the model favoured (short first, long sixth) did not show up in the game, so it is not recommended ◐.
 - Sources: Touge's gearing calculator and a search over 130 gearboxes on North Touge in C3.
 

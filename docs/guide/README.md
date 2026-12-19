@@ -178,7 +178,7 @@ _Weight reduction_ and _Fuel tank_ are picked by tier, with the mass change next
 
 ![Drivetrain module](img/en/42-mod-drivetrain.webp)
 
-Gearbox and drive layout. The calculation assumes the clutch slider is at its fastest position, fully left. _Gear ratios_ shows each gear and the final drive. _Shift at_ is the rpm the model shifts up at, and _Drop to_ the rpm the next gear starts at. Point at a ratio to see how far it is from stock. The _gearing profile_ picks a ready set of ratios or your own. The _shift chart_ draws rpm against speed through the gears with the shift point and the limiter, and _Effect on route_ shows the route time, the top speed on the route, 0–100 and 100–200 km/h. _More_ opens the limiter, the time to top speed and the top speed on a flat straight. The _Differential_ row shows the locks and preload; _Tune →_ takes you to the diff in Tune (5.4).
+Gearbox and drive layout. The calculation shifts by hand with a fixed shift time of 0.04 s ◐; CarX Street 1.17 removed the clutch's Shift time slider. _Gear ratios_ shows each gear and the final drive. _Shift at_ is the rpm the model shifts up at, and _Drop to_ the rpm the next gear starts at. Point at a ratio to see how far it is from stock. The _gearing profile_ picks a ready set of ratios or your own. The _shift chart_ draws rpm against speed through the gears with the shift point and the limiter, and _Effect on route_ shows the route time, the top speed on the route, 0–100 and 100–200 km/h. _More_ opens the limiter, the time to top speed and the top speed on a flat straight. The _Differential_ row shows the locks and preload; _Tune →_ takes you to the diff in Tune (5.4).
 
 ### 3.6 Compare engines: torque and power
 
@@ -581,7 +581,7 @@ Your own routes are saved in the `Routes` folder.
 
 ![Settings](img/en/30-settings.webp)
 
-- **General**: language, text size, view level for Adjust, animations and _Header_, and:
+- **General**: text size, view level for Adjust, animations and _Header_, and:
    - **Density**: Comfortable or Compact.
    - **Units**: km/h and kg, or mph and lb. Only the numbers on screen change. Touge still calculates in metric, and charts and help texts stay metric.
    - **Background map**: Normal, Dim or Off.

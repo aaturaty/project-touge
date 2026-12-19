@@ -1,5 +1,62 @@
 # Changelog
 
+## 0.44.0 beta (RELEASE DATE)
+
+**0.44 in short.** Touge now follows CarX Street 1.17: the gearbox, clutch and front wing sliders the game removed are gone from the calculation too, and the model shifts by hand in a fixed 0.04 s. Sliders no longer jump when you grab them, Glance helps you start, and your run times are saved more safely. Touge is now English only. 0.41 was never released, so its changes are in here too.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs, and changes that were built and tested but not yet tried in the game.
+
+**Highlights**
+- CarX Street 1.17: Transmission loss, Shift time and Air resistance are fixed values now, in the game and in Touge ◐.
+- Sliders don't jump when you grab them, and Shift gives ten times finer control ◐.
+- The Reader reads the game's tuning menu in a few seconds and plays a short sound when it is done ◐.
+- Your run times are saved more safely: a locked or unreadable file no longer wipes the history.
+- English only: the Finnish language switch and the Finnish guides are gone.
+
+**New**
+- **Fine slider control ◐:** the sliders in Tune › Adjust, on Overview and in Parts and Build move from where they are instead of jumping to the pointer. Hold **Shift** for ten times finer steps, or move the pointer up or down away from the track to slow it down gradually. Values snap to the game's own steps, and a click without dragging changes nothing. In Parts and Build, Shift + mouse wheel moves the slider you last touched one step, and the plain wheel scrolls the page.
+- **Reader sound ◐:** after F9 Glance plays a short rising tone when the Reader wrote rows and a lower one when it found nothing to write or could not read the menu.
+- **Start the timer from Glance ◐:** when the game timer is off, Glance's Timer tab says so and has a **start timer** link. On the first run it reminds you to press F9 to arm the timer before you drive.
+- **Symptom to Suspension ◐:** the recommended parameter name on a Symptom card is a link. It opens Tune › Adjust › Suspension (Gearing for the diff and gearing values), unfolds the group, highlights the row and puts the focus on its slider. It never changes a value by itself.
+- **Notebook trial banner ◐:** while a Symptom suggestion is applied and waits for a timed run, Time › Notebook shows a banner with the changed setting and two buttons, **Open Symptom** and **Dismiss**. It clears itself after a timed run on that route.
+
+**Changed**
+- **CarX Street 1.17 ◐:** the game removed the Transmission loss slider (gearbox), the Shift time slider (clutch) and the Air resistance slider (front wing) on the upper part tiers and fixed their values. Touge uses the game's new values, and the Air resistance row is gone from Touge too.
+- **Manual shift time ◐:** the calculation shifts by hand in a fixed 0.04 s, inside the range that player runs support. The clutch part's own delay only applies to the game's automatic gearbox, so the clutch no longer changes the shift time; it still sets the clutch's torque.
+- **Model times ◐:** with the 1.17 values a fixed build on North Touge is about 1–2 s (0.3–0.5 %) faster in the model than before, and the builder can pick a different build in some classes.
+- **English only:** Touge no longer offers Finnish. The EN / FI switch, the Finnish in-app guides and the "Suomeksi" links are gone. If your saved language was Finnish, Touge opens in English. This includes the Glance windows.
+- **Reader:** reading now happens in the small Glance window with four readers side by side, so a read took about 4–5 seconds in a trial of a test build. It no longer stops early.
+- **Glance Tuner ◐:** the sections follow the game menu's order and headings (Springs with Length before Stiffness, Anti-roll bars, Camber and toe, Dampers, Brakes) and it opens on Springs. The undo link stays visible after the first of the Reader's two passes when rows changed.
+- **Drive pickers ◐:** the car and setup pickers on Time › Drive lock while the game timer is armed or running, and unlock if the link to the game is lost.
+- **Marks and words:** yellow now means a value changed in Touge that is not in the game yet. "Not saved" is a text mark without colour. A setup is the saved thing, a build is the parts, and **Tune** is only the file type. "Set in game" is something you do; **Apply** only changes the value in Touge.
+- **Slider edges** are clearer: the track and the handle edge have at least 3:1 contrast against the panel, also at the ends.
+- **Model times are marked ◐** in setup compare and in the Tune strip.
+- **Plain English:** the calibration notes and the build note about hand shifting no longer use shorthand such as "the FD" or "spread", and the share image names the car as the game does.
+- **Glance:** the Tuner tab keeps fast clicks and tells you when a key press is refused. Only Touge's own answer that the game timer is not running shows "timer is off"; a failed check keeps the last state and the Tuner stays locked while a run is on.
+- **Busy Touge:** when too many requests wait at once, Touge answers "busy" instead of looking like a stopped game timer.
+- **Lighter in the background:** the builder, Optimoija and the physics fit work at the lowest priority while a run is on, and the analysis after a finish reads far less when you have many runs.
+- **Run history:** after a finish the page sends only the new run, and Touge adds it to the file.
+
+**Fixed**
+- **Run times could be lost.** Windows can lock a file for a moment (a backup program, antivirus or the file explorer). Touge now tries again, says "File is busy or temporarily locked" when it cannot, and never writes over a file it could not read or treats it as empty. A copy that is shorter than the one on disk is refused unless you restore on purpose, and a broken file is kept. This also covers setups, the run trash, notes, settings and shared parts.
+- **A finish could be saved over an older copy:** a finish now waits for a whole run copy that is on its way, and the new run is never added on top of an older or history copy.
+- **The Tuner could write mid-run:** a congested Touge no longer looks like a stopped game timer, so Glance's Tuner cannot write while a run is on.
+- **+ / − stuck:** the arrows no longer stick on a row whose own value equals the calculator's.
+- **R33 V-Spec** is all-wheel drive from the factory, as the game's own transmission says, so the calculator now treats it as AWD ◐.
+
+**Removed**
+- The EN / FI switch, the Finnish in-app guides and the guides' Finnish link.
+- The Air resistance setting, because CarX Street 1.17 removed it from the game.
+
+**Known limits**
+- The five cars CarX Street 1.17 added are not in Touge yet.
+- The 0.04 s shift time is chosen from the range player runs support; the exact value in the game is not confirmed ◐.
+- Game physics (the built-in physics bench) still shifts in 0.16 s, so its calibration and dyno results are from the earlier shift time until the next bench version ◐.
+- The changes marked ◐ were built and tested on a computer but not yet tried in the game.
+- Builder gains come from the model and the game's physics outside the game. Two game tests of an engine swap were level with the original engine instead of showing the gain the physics promised ◐.
+- The chassis character model behind **Base setup** and **Symptom** was fitted on the earlier version of the physics bench. It will be refitted later ◐.
+- The guide pictures still show the old look in a few places.
+
 ## 0.40.0 beta (16 Dec 2026)
 
 **0.40 in short.** Every view has a new look, and there is now one small window on top of the game for timing runs and changing your setup. The builder picks engines that still pull at the shift point, the Model chassis only gives values your car's sliders can hold, and Touge tells you when an engine swap costs you engine braking. 0.38 and 0.39 were never released, so their changes are in here too.

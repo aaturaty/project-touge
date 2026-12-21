@@ -1,5 +1,41 @@
 # Changelog
 
+## 0.45.0 beta (not released yet)
+
+**0.45 in short.** The five cars CarX Street 1.17 added are in Touge. The Builder now offers only the drivetrains, rim sizes and body kits the game really sells for each car. The physics Touge runs outside the game was measured again from scratch, so the Model base setup and the Symptom advice changed for every car.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs, and changes that were built and tested but not yet tried in the game.
+
+**Highlights**
+- Five new cars from CarX Street 1.17: Bentley Continental GT, BMW M1, Chevrolet Corvette C5, Koenigsegg Agera and Pagani Huayra ◐.
+- The Builder's drivetrain list follows the game: front-wheel drive is offered only on the 17 cars that can have it.
+- The Model base setup and the Symptom advice come from a new measurement of all cars ◐.
+- An old setup that uses a part the game no longer sells is kept as it is and marked with a warning.
+
+**New**
+- **Five 1.17 cars ◐:** Bentley Continental GT, BMW M1, Chevrolet Corvette C5, Koenigsegg Agera and Pagani Huayra, with their engines, gearboxes, body kits, slider ranges and pictures from the game's files. Each has its own Model base setup and its own measured effect of every setting. None of them has been driven against Touge's numbers in the game yet.
+- **Warning for parts the game no longer sells:** when a saved setup uses a drivetrain or a tyre size that the game no longer offers for that car, Touge keeps your value, marks it with ⚠ and says what to pick instead. It never changes a saved setup by itself.
+- **Share as image ◐:** **Setup ▾** and **Share and import** can save a setup as a picture to post or send.
+- **Browser storage readout ◐:** Settings › Data shows how much of the browser storage Touge uses, with a warning above 80 %. If the storage fills up, Touge shows a notice that stays until it is solved.
+- **Reader summary in Glance ◐:** after F9 the Tuner tab says how many rows were read and how many were skipped.
+
+**Changed**
+- **Drivetrain choices:** the Builder used to offer FWD, RWD and AWD on every car. It now offers what the game offers: FWD on 17 cars, and RWD and AWD on the rest.
+- **Rim and tyre sizes:** the size menus list only the sizes the game sells.
+- **Body kits and fenders:** the ShinobiWorks kits of the RX-7 FD, Silvia S15 and Volvo are in, and three fender rows that were missing are back (Camaro '70 R&T, Mustang RTX Stock and Street X).
+- **Front wing drag ◐:** CarX Street 1.17 lowered the drag of the upper front wing tiers. The Builder's table now has the game's values.
+- **Model base setup ◐:** Touge measured every car again on its newest copy of the game's physics (gamepad steering as in the game, tyre grip per axle, three repeats per limit). The Model base for springs, anti-roll bars, camber, toe and differential changed on every car.
+- **Symptom advice ◐:** the advice uses the same new measurement, so the setting it suggests first can differ from 0.44.
+- **Setting effects on lap time ◐:** the per-car table that says how much each setting step changes the lap time was measured again for all cars.
+
+**Fixed**
+- **Final drive limits ◐:** the final drive slider keeps to the range of the gearbox tier you picked, as the game does.
+- **Lighter while you drive ◐:** Touge answers the game timer's state from memory and writes its files at the lowest priority.
+
+**Known issues**
+- **BMW M1, Koenigsegg Agera and Pagani Huayra ◐:** their spring length sliders are short (front up to 108 mm, Agera rear up to 86 mm). With them the Model base sits up to 7 mm below the bump-stop margin Touge aims for, and Touge shows its bump-stop warning. Raise the spring stiffness on that axle if the car bottoms out in the game.
+- The new measurement was checked against Touge's own tests, not against timed runs in the game.
+
 ## 0.44.0 beta (19 Dec 2026)
 
 **0.44 in short.** Touge now follows CarX Street 1.17: the gearbox, clutch and front wing sliders the game removed are gone from the calculation too, and the model shifts by hand in a fixed 0.04 s. Sliders no longer jump when you grab them, Glance helps you start, and your run times are saved more safely. Touge is now English only. 0.41 was never released, so its changes are in here too.

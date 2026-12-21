@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.45.0 beta (not released yet)
+## 0.45.0 beta (21 Dec 2026)
 
 **0.45 in short.** The five cars CarX Street 1.17 added are in Touge. The Builder now offers only the drivetrains, rim sizes and body kits the game really sells for each car. The physics Touge runs outside the game was measured again from scratch, so the Model base setup and the Symptom advice changed for every car.
 

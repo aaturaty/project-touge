@@ -1,5 +1,58 @@
 # Changelog
 
+## 0.50.0 beta (27 Dec 2026)
+
+**0.50 in short.** Touge has a new layout. The three pages are now Build, Tune and Drive, with a page list on the left and the numbers of the open page on the right. Build is one wizard for a new car, Drive takes you from the clock to the next change to try, and the small Glance window is redrawn to match.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs, and changes that were built and tested but not yet tried in the game.
+
+**Highlights**
+- New layout ◐: Build, Tune and Drive, each with a page list on the left and its numbers on the right.
+- Build is one six-step wizard for a new car, and your open tune waits while you build ◐.
+- Drive shows where the last run lost time and suggests one change to try ◐.
+- Glance is redrawn: the clock and one gap while you drive, one change at a time after the run ◐.
+- The timer now compares your run with the route record, whichever car drove it ◐.
+
+**New**
+- **Build wizard ◐:** Car & class, Body & aero, Tires, Engine, Gears & diff and Ready. Start from the stock car, the tune in use, or an import (Part Setup screenshots, xlsx, CSV or JSON). **Model does the rest** fills only the parts you have not chosen. An unfinished build waits, also over a restart.
+- **Power when built ◐:** the first step shows for every class about how much power the finished car can have there, at the weight it will have.
+- **Lists fitted to your car ◐:** engines, gearboxes and tire sizes are listed with this car's own numbers, fitted to the class.
+- **With this change ◐:** when you change a setting by hand in Tune, the bar on the right lists what follows directly from it: spring length at the bump stop, dampers with the spring, final drive with the tire. You take a line with **Use it**. It never balances the whole car again.
+- **Set now:** Tune › Overview is one list with Touge's value, the game's value and the change. **Set now** takes you through the open values one at a time.
+- **Feels wrong? ◐:** opens from Drive › Last run. Pick the phase and what the car does, and try one change with **Try it**. The runs before and after it give the verdict.
+- **Lateral G ◐:** the bar shows the model's lateral G at 100 and 200 km/h.
+- **Corner gaps ◐:** Drive › Last run shows for every corner the gap, its three phases (Straight, Braking, Exit) and the reason, against what you pick in **Compared with**: the median, a record, one of your runs or a ghost. Nothing is asked while a run is being timed. Old runs show their old corner numbers until your next finished run on that route.
+
+**Changed**
+- **Drive replaces Time ◐:** Timer, Last run, Runs & records, Notebook and Routes & ghosts. On Last run the map, the gap strip and the charts follow the corner you pick. The route editor is a page of its own.
+- **Suspension & brakes ◐:** one table with front and rear side by side and the model's value at the end of the row, and six picture tabs under it. On **Auto** the model sets the chassis again when you change a part. One value of your own or a chassis preset makes it **Manual**, and your values stay.
+- **Gears & diff ◐:** a slider for each gear, and **Auto** or **Manual**. **Details** adds the step, the shift point and the optimum.
+- **Glance ◐:** Timer, Tuner and Engineer are redrawn. Engineer takes one change through three steps: set, drive, result.
+- **Timer comparison ◐:** the route record is the default for everybody once after the update. Car record, median and a ghost are still choices under **Race against**.
+- **Settings, About and Help ◐:** pages in the same frame instead of windows. **Restore a copy** lists the saved copies of setups, runs, settings and timer data.
+- **Guide and Tuning Bible ◐:** *Using Touge step by step* on Help describes the new layout, with new pictures. The Tuning Bible uses the new page names and pictures.
+- **Engines in class ◐:** the Engine step counts from the stock engine up, so it no longer calls most engines a possible fit in most classes.
+- **Faster model search:** the search for an engine and gearbox gives the same results and took less than half the time in our tests outside the game.
+- **The five 1.17 cars ◐:** their Model base setup and advice were measured a second time. The BMW M1 and the Koenigsegg Agera no longer sit below the bump-stop margin.
+- **Routes and calibrations ◐:** your own routes and route calibrations are kept in Touge's files only, not also in the browser's storage, so a full browser storage no longer stops them from being saved.
+
+**Removed**
+- The header photo strip, the Next step bar, the driving view and the pop-out timer. Glance does the last two.
+- **Enter my build** as its own path: use **Import tune** in Build, or type weight, power, front weight and CoG in the bar in Tune.
+- The Simple and Advanced levels, the Recalculate bar and its L key. Values are calculated as you change them.
+- **No place in the new Tune yet:** the preset mix, *Reset the suspension to the session start*, the character's base setup button and the change timeline. Which of them come back is open.
+
+**Fixed**
+- **Deleted runs stay deleted ◐:** a timer run you deleted could come back later. It no longer does.
+- **An old run keeps its car ◐:** a timer run brought in from the files no longer takes the car that happens to be open.
+- **Corner losses ◐:** time could be counted to the wrong corner when you drove a corner much slower than in the reference. Your old runs are analysed again once per route.
+- **Import of a comma-separated tune file ◐:** a row like `Spring Length,100,86` was read as one decimal number, so the front value was wrong and the rear was lost. Front and rear are now read apart.
+- **Import tune keeps your build ◐:** **Import tune** on the start page no longer throws away a build you had not finished.
+- **Front wing text:** the wing card showed a different drag change than the calculation used. The calculation was right.
+- **Engine names, comparisons and error texts:** no more raw codes in the engine list and the setup comparison, and calculation errors are told in plain words.
+- **Notebook ◐:** **Restore** works again for runs that were saved with a build.
+- **Lighter at rest ◐:** the page no longer reads the controller a second time when the program already does.
+
 ## 0.45.0 beta (21 Dec 2026)
 
 **0.45 in short.** The five cars CarX Street 1.17 added are in Touge. The Builder now offers only the drivetrains, rim sizes and body kits the game really sells for each car. The physics Touge runs outside the game was measured again from scratch, so the Model base setup and the Symptom advice changed for every car.

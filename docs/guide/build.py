@@ -13,8 +13,9 @@ BANDS = {'2': 'band-start', '3': 'band-build', '5': 'band-tune', '6': 'band-time
 
 
 def slug(t):
+    # same anchors as GitHub makes ("Runs & records" -> runs--records), so a link works in README.md and on the page
     t = re.sub(r'[^\w\s-]', '', t.lower(), flags=re.U)
-    return re.sub(r'\s+', '-', t.strip())
+    return re.sub(r'\s', '-', t.strip())
 
 
 LANG = ['en']
@@ -85,6 +86,7 @@ def convert(md, lang):
             continue
         if re.match(r'(\d+\.|-) ', r):
             ordered = r[0].isdigit()
+            first = int(r.split('.')[0]) if ordered else 1   # a list that goes on after a picture keeps its numbers
             items = []   # [text, [sub items]]
             while i < len(L) and re.match(r'(\d+\.|-) ', L[i]):
                 items.append([re.sub(r'^(\d+\.|-) ', '', L[i]), []]); i += 1
@@ -98,7 +100,7 @@ def convert(md, lang):
                     i += 1
             tag = 'ol' if ordered else 'ul'
             li = lambda x: inline(x[0]) + ('<ul>' + ''.join(f'<li>{inline(y)}</li>' for y in x[1]) + '</ul>' if x[1] else '')
-            out.append(f'<{tag}>' + ''.join(f'<li>{li(x)}</li>' for x in items) + f'</{tag}>')
+            out.append(f'<{tag}' + (f' start="{first}"' if first > 1 else '') + '>' + ''.join(f'<li>{li(x)}</li>' for x in items) + f'</{tag}>')
             continue
         if r.startswith('!['):
             m = re.match(r'!\[([^\]]*)\]\(([^)]+)\)', r)

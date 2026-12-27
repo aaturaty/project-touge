@@ -36,7 +36,7 @@ The order goes from big to small, so that a later setting does not undo an earli
 
 1. **Tires and body:** tire size, rim part and offset inside the fender. The tire sets grip and radius, so it is the base for everything else.
 2. **Gearing:** only after the tire, because only the total ratio (gear × FD divided by tire radius) matters ●.
-3. **Spring length:** enough travel that the suspension does not hit the bump stop (Base setup keeps at least 19 mm of travel ◐; front ×1.07 and rear ×0.90 of the default has worked in game ●).
+3. **Spring length:** enough travel that the suspension does not hit the bump stop (Touge's Model preset keeps at least 19 mm of travel ◐; front ×1.07 and rear ×0.90 of the default has worked in game ●).
 4. **Springs:** rate by mass, then length again, because a stiffer spring raises the body ●.
 5. **Bars:** split by wheelbase and total stiffness by roll. This is the main balance setting.
 6. **Differential:** throttle lock first, then preload and decel lock for exit and entry.
@@ -44,9 +44,9 @@ The order goes from big to small, so that a later setting does not undo an earli
 8. **Dampers:** slow bump and slow rebound for the speed of transitions. Fast values only for bumps and gutters.
 9. **Camber and toe:** finishing.
 
-**Base setup** in Touge (Tune › Adjust › Suspension) gives starting values for steps 2–8 from the car's own physics and dimensions ◐. The real refining then starts from symptoms.
+Touge's model (the Model preset in Setups › Presets) gives starting values for steps 2–8 from the car's own physics and dimensions ◐. The real refining then starts from symptoms.
 
-**Touge follows this order.** **Base setup** (Tune › Adjust › Suspension, the Character base setup button) solves a starting chassis and diff from the car's own physics, keeping at least 19 mm of travel to the bump stop and preload under 3 % of drive torque ◐; the **Character ◐** bars show what each change does; and the **symptom advisor** gives up to three one-step changes and later tells whether they helped. Gearing and Suspension calculate their values for the tires, engine, mass and front weight you have, and a **Parts changed since the calculation** line appears when you have changed one of them since. After step 1, or after an engine change, press **Recalculate** before you refine steps 2–8. When a combination works, save it on the **Presets** tab of the Setups window and tick only the parts it should carry: a chassis-and-diff preset moves to another setup without touching its gears.
+**Touge follows this order.** The **Model** preset (Setups › Presets) solves a starting chassis and diff from the car's own physics, and **Auto ◐** on Tune › Suspension & brakes does the same for the chassis alone, keeping at least 19 mm of travel to the bump stop and preload under 3 % of drive torque ◐; the **Character ◐** bars show what each change does; and **Feels wrong?** (Drive › Last run) gives one-step changes and later tells whether they helped. Gears & diff and Suspension & brakes calculate their values for the tires, engine, mass and front weight you have. While the gears or the chassis are on Auto, the model sets them again when one of these changes; once you set a value yourself they are on Manual and your values stay. The Auto switches do not cover the diff. After step 1, or after an engine change, press **Auto ◐** where the switch is on Manual before you refine steps 2–8. When a combination works, save it on the **Presets** tab of the Setups window and tick only the parts it should carry: a chassis-and-diff preset moves to another setup without touching its gears.
 
 ## How to test
 
@@ -54,7 +54,7 @@ The order goes from big to small, so that a later setting does not undo an earli
 2. **A big enough step.** Every slider step is divided into 20 ticks for gearing, springs, dampers, camber, toe and diff locks ●, so a gear ratio can be set to 0.4 %. The ratio the game shows is the physics ratio ●. A small step still disappears into noise. Useful steps: bar about 10 % of total stiffness or 2–4 points of split, spring length 4 mm, spring about 10 %, damper about 20 %, diff 0.05, brake balance 2 points, camber 0.5° and toe 0.1°.
 3. **The same test spot.** Drive the same corner or section in the same gear. The full lap tells you the result; a single corner tells you what the change did.
 4. **Know the noise.** Runs of the same setup spread by about 0.8 s on a six-minute run ●. A difference under a second cannot be shown with one run.
-5. **Note the feel as well as the time.** Write down what the car did under braking, at turn-in, mid-corner and on exit, not only the time. The Symptom view on Touge's Tune tab uses the same four phases.
+5. **Note the feel as well as the time.** Write down what the car did under braking, at turn-in, mid-corner and on exit, not only the time. The Feels wrong? page in Touge (Drive › Last run) uses the same four phases.
 6. **The whole lap decides.** A change is better only if it shortens the lap or makes the car clearly easier to control. Improving one measure, such as steady-circle grip, can slow the lap: rear toe-in raised circle grip 2–4 % but the lap got slower ◐.
 
 **On a controller the steering assist is always on ●.** The steering assist's Off level does not give direct steering on a controller or keyboard. The game still uses the assist, with its tightest front slip limit (105 %). Direct steering is only available on a wheel. On a controller the Off/Gamepad profile is used, which has no extra keyboard stabilisation. In a simulation test the assist changed grip only a little (−1.2 % in a tight corner, 0 in a fast one) ◐, so it does not explain differences between the simulation and the game. It may still affect the feel, because it keeps the front tires near peak grip ◐.
@@ -100,7 +100,7 @@ The fastest setup is not the same for everyone, because the driver drives it at 
 
 ## Final tip
 
-Start a new car from Touge's **Base setup** (Tune › Adjust › Suspension) ◐. Drive a few laps and note the phase where the car does not do what you want. Fix one symptom at a time with the index's primary change, and once the car is balanced, move on to the feel.
+Start a new car from the chassis Touge's model sets (Tune › Suspension & brakes, **Auto ◐**). Drive a few laps and note the phase where the car does not do what you want. Fix one symptom at a time with the index's primary change, and once the car is balanced, move on to the feel.
 
 These held in every test:
 

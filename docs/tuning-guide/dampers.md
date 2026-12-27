@@ -27,7 +27,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Above 0.1 m/s | Bumps, kerbs, gutters, driving over the verge | fast bump and fast rebound (slow acts up to the knee) |
 | Middle of a long corner | The motion has stopped | none: the dampers do nothing |
 
-![Touge's damper picture under Tune › Adjust › Suspension › Dampers ◐. The slope of each line is the setting: below the 0.1 m/s knee the slow value applies, above it the fast one. Steering, braking and throttle stay in the slow band, while a 3 cm bump reaches the fast range. Below it, the body's response to that bump, with the unsprung mass and the tire included.](kuvat/isku.webp)
+![Touge's damper picture on Tune › Suspension & brakes, Dampers tab ◐. The slope of each line is the setting: below the 0.1 m/s knee the slow value applies, above it the fast one. Steering, braking and throttle stay in the slow band, while a 3 cm bump reaches the fast range. Below it, the body's response to that bump, with the unsprung mass and the tire included.](kuvat/isku.webp)
 
 ## Slow and fast bump
 
@@ -48,7 +48,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 | Fast bump | The body is supported over bumps and does not sink as deep. | A bump or kerb throws the car up and the tire leaves the road for a moment. | ● Fast bump ×1.5 felt very good in game. ◐ Effect in the simulation model only −0.05 s. |
 | All bump down | The wheel follows the road and soaks up bumps. | The body sinks fast and hits the bump stop. | ◐ Bump at minimum was about two seconds slower. |
 
-![Turn-in in Touge's situation view ◐ with front slow bump raised from 7 000 to 13 000 (solid) against the previous setting (dashed). The front axle takes its share of the load transfer sooner, which reads as more understeer at turn-in. Mid-corner the share settles in the same place, because dampers only act while the body moves.](kuvat/tilanne_bump.webp)
+![Turn-in in the Corner tab ◐ with front slow bump raised from 4 600 to 8 600 (solid) against the previous setting (dotted). The front axle takes its share of the load transfer sooner, which reads as more understeer at turn-in. Mid-corner the share settles in the same place, because dampers only act while the body moves.](kuvat/tilanne_bump.webp)
 
 ## Slow and fast rebound
 
@@ -95,7 +95,7 @@ Markers: ● confirmed in game or in the game code, ◐ from Touge's simulation 
 - In roll the outer wheel compresses and the inner wheel extends at the same speed. The axle's transient load transfer is then about (bump + rebound) / 2 × speed, and if rebound is larger, the difference (rebound − bump) × speed pulls the body down ◐ derived.
 - When you stiffen a spring but not the dampers, the suspension becomes relatively less damped, because critical damping grows with the square root of the spring ○ (same formula in the game). Raise damping by roughly √(new spring / old spring).
 - The ratios above (rebound 3.6–4.5 × bump, fast about 0.6 × slow) come from a preset that has worked in game on several cars. They are a starting point, not a searched-out value ◐.
-- Touge's Base setup and Model preset take the slow values from the car's character model, scaled to the build's weight, and set fast bump to 0.45 × slow bump and fast rebound to 0.55 × slow rebound ●. That fixed rule sits a little below the working preset's fast bump, and has not been searched separately ◐.
+- Touge's Model preset takes the slow values from the car's character model, scaled to the build's weight, and sets fast bump to 0.45 × slow bump and fast rebound to 0.55 × slow rebound ●. That fixed rule sits a little below the working preset's fast bump, and has not been searched separately ◐.
 - Real-car rules of thumb, such as a damping ratio of 0.5–0.7, are background only ○. Front rebound that works in game is still clearly above them.
 
 ## Effect on other settings
@@ -127,7 +127,7 @@ Change one value at a time by about 15–20 % (a third of a slider step) and dri
 
 ## Final tip
 
-Keep the dampers near stock or Touge's Base setup first: in the simulation model stock and maximum differed little, but too little damping ruined the car. Then refine one phase at a time: rebound for packing over bumps, front slow rebound for throttle understeer, and fast values for gutters. If the car feels hard, look at the bump/rebound ratio and the spring length before the spring.
+Keep the dampers near stock or Touge's Model preset first: in the simulation model stock and maximum differed little, but too little damping ruined the car. Then refine one phase at a time: rebound for packing over bumps, front slow rebound for throttle understeer, and fast values for gutters. If the car feels hard, look at the bump/rebound ratio and the spring length before the spring.
 
 In our experience rebound is clearly larger than bump in every working setup, and relatively larger at the rear than at the front. A heavier car uses larger numbers with the same ratios.
 

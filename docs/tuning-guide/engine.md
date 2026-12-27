@@ -66,7 +66,7 @@ The class measures peak power per weight, but on a touge the lap is decided by a
 
 Keep the rev limiter high. Players shift up at about 90 % of the limiter and spend a large part of the lap near it, so a lowered limiter costs time in the fast sections even when it buys a little mid-range torque ◐.
 
-Touge's engine search follows these points: it fits parts and sliders to the class for the shortest acceleration time and lowest mass, then tunes the best few on route time with your weight-reduction and fuel-tank settings. By default it also keeps at least 92 % of peak power at the shift point (95 % of the cut on racing fuel), so engines that fade at high revs are not favoured ◐; the switch is in the wizard's Engine step. Its suggestions are good starting points, but differences under about a second between engines are not reliable. Try the recommendation in the game before you replace an engine that already works.
+Touge's engine search follows these points: it fits parts and sliders to the class for the shortest acceleration time and lowest mass, then tunes the best few on route time with your weight-reduction and fuel-tank settings. By default it also keeps at least 92 % of peak power at the shift point (95 % of the cut on racing fuel), so engines that fade at high revs are not favoured ◐; the switch is Keep power at the shift point in the engine list on Tune › Engine. Its suggestions are good starting points, but differences under about a second between engines are not reliable. Try the recommendation in the game before you replace an engine that already works.
 
 ## Part factors by engine ●
 

@@ -6,7 +6,7 @@
 
 ## About this guide
 
-This is the long read behind Touge's Tune tab. The Tune tab tells you which setting to try for a symptom; this guide explains why it works in CarX Street, what happens when you go too far, and how the settings affect each other. Read it from start to finish if you want the whole picture, or open one chapter when a setting puzzles you.
+This is the long read behind Touge's Feels wrong? page (Drive › Last run). The page tells you which setting to try for a symptom; this guide explains why it works in CarX Street, what happens when you go too far, and how the settings affect each other. Read it from start to finish if you want the whole picture, or open one chapter when a setting puzzles you.
 
 Everything here is about how this game calculates the car, not how a real car works. Where the game behaves like a real car, the guide says so. Where it does not, the game wins.
 
@@ -35,11 +35,11 @@ A few things in the game physics change the usual tuning advice. They come up ag
 
 ## How to use it with Touge
 
-1. **Build** the car on Touge's Build tab, or enter it from your screenshots.
-2. **Start** from Touge's Base setup (Tune › Adjust › Suspension), then drive a few laps in the game.
+1. **Build** the car on Touge's Build tab, or import it from your screenshots.
+2. **Start** from the chassis Touge's model sets for the car (Tune › Suspension & brakes, Auto ◐), then drive a few laps in the game.
 3. **Find the phase** where the car does not do what you want: braking, turn-in, mid-corner, exit, straight, or bumps and gutters.
-4. **Pick the symptom** in the Symptom view on the Tune tab. It shows the change to try first and second, and links to the chapter of this guide that explains it.
-5. **Change one thing at a time** and drive the same corner in the same gear. Set it in the game from the list in the Overview view.
+4. **Pick the symptom** on the Feels wrong? page (Drive › Last run). It shows the changes to try, and links to the chapter of this guide that explains it.
+5. **Change one thing at a time** and drive the same corner in the same gear. Set it in the game from the list on Tune › Overview.
 
 ## How to read a chapter
 

@@ -4,7 +4,7 @@
 
 ## Settings: the guide's words and the game's names
 
-The guide uses short everyday words. This table shows the name of each setting in the game's own menus, as Touge also shows them in the Overview view.
+The guide uses short everyday words. This table shows the name of each setting in the game's own menus, as Touge also shows them on Tune › Overview.
 
 | In this guide | Name in the game | What it is |
 | --- | --- | --- |

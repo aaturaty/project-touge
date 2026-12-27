@@ -34,13 +34,22 @@ Images for posts, profiles and link previews. Free to share when you talk about 
 | `feature-flyer-10-presets-1080x1350.png` | 1080 × 1350 | 0.16 feature: presets that cover chassis, diff or gears, and Recalculate |
 | `icon-1024.png` … `icon-128.png`, `icon.ico` | square | Profile picture, server icon |
 
+## 0.50 pictures (`v0.50/`)
+
+Free to share when you talk about Project Touge. The screenshots are from 0.50 with a made-up car, setup and runs; the photos are the ones from 0.40 and the first releases.
+
+| Folder | What is in it |
+|---|---|
+| `v0.50/github/` | `readme-screenshot-strip.png` (1280×360): Build, Tune and Drive |
+| `v0.50/banners/` | `banner-build-tune-drive.jpg` (1500×500): Driver, Car, Road |
+
 ## 0.40 media kit (`v0.40/`)
 
 Release, social, Reddit and Discord images for 0.40, all in English. Free to share when you talk about Project Touge. Screenshots are from 0.40 and the photos mix new ones with favourites from the first releases and 0.30.
 
 | Folder | What is in it |
 |---|---|
-| `v0.40/github/` | `readme-hero.jpg` (1280×320), `readme-screenshot-strip.png` (1280×360), `release-header-040.jpg` (1280×400), `social-preview.jpg` (1280×640, for Settings › Social preview) |
+| `v0.40/github/` | `readme-hero.jpg` (1280×320), `release-header-040.jpg` (1280×400), `social-preview.jpg` (1280×640, for Settings › Social preview) |
 | `v0.40/banners/` | Four 1500×500 headers |
 | `v0.40/discord/` | Server icon, server banner, invite background and the welcome picture |
 | `v0.40/flyers/` | Four 1080×1350 flyers: what is new (two), how it works, safe by design |

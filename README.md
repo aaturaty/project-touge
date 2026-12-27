@@ -1,6 +1,6 @@
 # Project Touge 峠
 
-<p><img src="media/v0.40/github/readme-hero.jpg" alt="Project Touge 0.40: Build, Tune, Time"></p>
+<p><img src="media/v0.40/github/readme-hero.jpg" alt="Project Touge: One gutter away from being the fastest"></p>
 
 **One gutter away from being the fastest.**
 
@@ -9,7 +9,7 @@ Project Touge is a companion app for CarX Street on Windows. It helps you build 
 > Project Touge is an unofficial fan-made tool. It is not a CarX Technologies product and is not affiliated with or endorsed by them. It never reads, changes or injects anything into the game: time and telemetry are read from the screen, the same way you see them.
 
 <p>
-<a href="docs/guide/README.md"><img src="media/v0.40/github/readme-screenshot-strip.png" alt="Build, Tune and Time in Project Touge 0.40"></a>
+<a href="docs/guide/README.md"><img src="media/v0.50/github/readme-screenshot-strip.png" alt="Build, Tune and Drive in Project Touge 0.50"></a>
 </p>
 
 ## Download
@@ -32,12 +32,13 @@ You can also copy the new `Project Touge.exe` over the old one.
 
 ## Highlights
 
-- **Glance:** one small window on top of the game. It times your run and shows the live gap and the ghost, and you can change suspension, brakes, tires, diff and gears in it with − / +. After a run it tells you what to try next. **F8** hides and shows it.
-- **Reader (◐):** press **F9** on Glance's Tuner tab and Touge reads the game's tuning menu into your tune, on your own computer. It writes only the rows it is sure of.
-- **Build Wizard:** enter the build you already have, or let the model build the car step by step (target, tires, aero and body, engine, drivetrain). Keep the engine you want and let the model pick its parts (◐), and see the estimated time difference against stock or your saved build.
-- **Car character model (130 cars, ◐):** drag a slider in Tune › Adjust › Suspension and you see right away what it does to the car: mid-corner balance, entry rotation, exit wheelspin, body roll, inner-wheel load and bump-stop travel. **Base setup** works out a starting suspension and diff for your car and keeps what you set yourself.
-- **Symptom advisor and race engineer (◐):** tell Touge what the car does wrong and it gives you one change to try first, with a couple of others under it. Drive a few more runs and it says whether the change **Helped**, was a **Trade-off** or **Did not help**. The symptom that costs you most time is marked **Start here**.
-- **Timing on a second monitor:** Drive follows the car live with the gap, next split and the ghost on the map.
+- **Three pages (◐):** Build, Tune and Drive, each with a page list on the left and the numbers of the open page on the right.
+- **Build wizard (◐):** one six-step wizard for a new car: Car & class, Body & aero, Tires, Engine, Gears & diff and Ready. Start from the stock car, the tune you have open, or an import of the build you already have. **Model does the rest** fills only the parts you have not chosen, and your open tune waits while you build.
+- **Car character model (130 cars, ◐):** move a setting in Tune › Suspension & brakes and the right bar and the pictures show what it does to the car: balance, entry rotation, load on each tire and how much travel is left to the bump stop. On **Auto** the model sets the chassis for your parts; one value of your own makes it **Manual**, and your values stay.
+- **Set now:** Tune › Overview lists Touge's value, the game's value and the change, and takes you through the open values one at a time, in the game's own names and units.
+- **Last run and Feels wrong? (◐):** Drive shows for every corner what you gained or lost against the median, a record, another run or a ghost, and in which phase. Tell Touge what the car does wrong and it gives you a change to try. The runs before and after it say whether it helped.
+- **Glance (◐):** one small window on top of the game. It shows the clock and one gap while you drive, changes setup values without leaving the game, and after the run follows one change through three steps: set, drive, result. **F8** hides and shows it.
+- **Reader (◐):** press **F9** on Glance's Tuner tab and Touge reads the game's tuning menu into your tune, on your own computer. It writes only the values that check out.
 - **Game physics (Experimental, ◐):** shows which way a change moves the car's balance, using the game's car physics. It needs no files from the game and gives no lap times.
 
 Release history is in the [changelog](CHANGELOG.md).
@@ -55,10 +56,12 @@ Project Touge\
 └─ Data\                 everything Touge keeps for itself
    ├─ settings.json      window, timer and reader settings
    ├─ Tunes\             your setups, presets, notes and calibrations
-   │  └─ History\        automatic backup, one copy per day for 14 days
+   │  ├─ History\        automatic backup, one copy per day for 14 days
+   │  └─ Notebook\       one car notebook per car
    ├─ Routes\            the seven included routes and your own
    ├─ Runs\              timed runs and their analysis, one folder per route
-   │  └─ Ghosts\         ghosts you have added
+   │  ├─ Ghosts\         ghosts you have added
+   │  └─ <route>\Deleted\  runs you deleted, kept 24 hours so you can restore them
    ├─ Logs\              attach these when you report a problem
    │  └─ Reader\         screen reader logs; minimap images only if turned on
    ├─ Cache\             temporary files (normally empty)
@@ -85,65 +88,67 @@ Values come from the game's own data and are checked in game. Anything not yet v
 
 ### Build
 
-[![Build](media/readme/build.webp)](docs/guide/README.md)
+[![Build](media/readme/build.webp)](docs/guide/README.md#3-build-get-your-car-in)
 
-Start in the Garage: open a saved setup, **enter the build you already have** (Part Setup screenshots, the **CarX Street Tuning Template** as xlsx or CSV, or by hand), or **build with the model** in the Build Wizard, step by step or all at once with **Build now**. Engine, gearbox and diff, aero and body, suspension, tires and route model use the game's own names, order and units, so you can type the values straight into the game. The model compares engines and gearboxes for your class, and the wizard's result shows the estimated time gain between builds (a difference, not a lap-time prediction).
+Six steps take you to a finished car. Pick the car, the route and the class, and start from the stock car, from the tune you have open, or from **the build you already have**: Part Setup screenshots, or the **CarX Street Tuning Template** as xlsx or CSV. Choose each part yourself, or let **Model does the rest ◐** fill in what you have not chosen. Parts use the game's own names, order and units, so you can type the values straight into the game. The engine, gearbox and tire lists are fitted to your car and class (◐), and the class strip shows whether the car fits. The model's times compare builds; they do not predict your lap time.
 
 <p>
-<a href="docs/guide/img/en/05a-start-paths.webp"><img src="media/readme/thumbs/05a-start-paths.webp" width="32%" alt="Garage"></a>
-<a href="docs/guide/img/en/05c-wizard-result.webp"><img src="media/readme/thumbs/05c-wizard-result.webp" width="32%" alt="Build Wizard result"></a>
-<a href="docs/guide/img/en/50-import.webp"><img src="media/readme/thumbs/50-import.webp" width="32%" alt="import"></a>
+<a href="docs/guide/img/en/03-build-car.webp"><img src="media/readme/thumbs/03-build-car.webp" width="32%" alt="Step 1: car, class and route"></a>
+<a href="docs/guide/img/en/06-build-ready.webp"><img src="media/readme/thumbs/06-build-ready.webp" width="32%" alt="Step 6: the finished car"></a>
+<a href="docs/guide/img/en/04-import.webp"><img src="media/readme/thumbs/04-import.webp" width="32%" alt="Import a tune"></a>
 </p>
 
 ### Tune
 
-[![Tune](media/readme/tune.webp)](docs/guide/README.md)
+[![Tune](media/readme/tune.webp)](docs/guide/README.md#5-tune-change-a-value-and-set-it-in-the-game)
 
-- **Symptom:** pick what the car does by corner phase and get one change to try first for your exact car, with other options under it (◐). After your next runs, the race engineer tells whether the change helped.
-- **Adjust:** move the suspension, gearing and diff yourself while the **Character ◐** bars show how balance, rotation, wheelspin, roll and bump-stop travel move, calculated from the game's own physics. **Base setup** solves a starting suspension and diff for each car. Every suggested change says why it helps and links to the right chapter of the Tuning Bible.
-- **Presets:** keep chassis, diff and gear sets and apply only the parts you want; after a tire or engine change, **Recalculate** brings the gears and suspension up to date.
+- **A page for each part of the car:** Body & aero, Tires, Engine, Gears & diff, and Suspension & brakes with front and rear side by side. The right bar shows the numbers of the page and what changed.
+- **Auto or Manual (◐):** on Auto the model sets the gears and the chassis for the parts you have. Change one value and it is yours until you go back to Auto. **With this change ◐** lists what follows directly from it.
+- **Overview and Set now:** see what is still different in the game and set it one value at a time.
+- **Presets:** keep chassis, diff and gear sets and apply only the parts you want.
 
 <p>
-<a href="docs/guide/img/en/10-symptom.webp"><img src="media/readme/thumbs/10-symptom.webp" width="32%" alt="symptom"></a>
-<a href="docs/guide/img/en/11-adjust-chassis.webp"><img src="media/readme/thumbs/11-adjust-chassis.webp" width="32%" alt="adjust chassis"></a>
-<a href="docs/guide/img/en/12-adjust-gearing.webp"><img src="media/readme/thumbs/12-adjust-gearing.webp" width="32%" alt="adjust gearing"></a>
+<a href="docs/guide/img/en/10-suspension.webp"><img src="media/readme/thumbs/10-suspension.webp" width="32%" alt="Suspension & brakes"></a>
+<a href="docs/guide/img/en/11-gears.webp"><img src="media/readme/thumbs/11-gears.webp" width="32%" alt="Gears & diff"></a>
+<a href="docs/guide/img/en/15-overview.webp"><img src="media/readme/thumbs/15-overview.webp" width="32%" alt="Overview: Set now"></a>
 </p>
 
-### Time
+### Drive
 
-[![Time](media/readme/time.webp)](docs/guide/README.md)
+[![Drive](media/readme/drive.webp)](docs/guide/README.md#6-drive-time-your-runs-and-see-where-the-time-goes)
 
-A timer with automatic splits and a leaderboard per route. Speed, gear and minimap are read from the screen; controller buttons work while the game is focused.
+A timer with automatic splits, and your runs and records per route. Speed, gear and minimap are read from the screen; controller buttons work while the game is focused.
 
 - Run the game borderless or full screen. A window works if the whole HUD is visible.
 - Tested resolutions: 3440×1440 (recommended), 2560×1440, 2560×1080, 1920×1440 and 1920×1080.
-- Open the **Time** tab, pick a route and press **Start**. Touge finds the speedometer, gear display and minimap by itself on the first run.
-- **On a second monitor**, Drive follows the car live: clock, gap to the run you race against, next split, and your dot and the ghost on the map. With one monitor, **Glance** (**F8** hides and shows it) puts the clock, gap and splits on top of the game and lets you change setup values without leaving it.
-- **Ready to time?** in the Drive view checks the game timer, screen reader, window mode, controller and disk space before you start, with a button for anything that needs work.
+- Open **Drive**, pick the setup, the route and what to race against, and press **F9** at the start. Touge finds the speedometer, gear display and minimap by itself on the first run.
+- **On a second monitor**, Timer follows the car: clock, gap to the run you race against, splits, and your place on the map. With one monitor, **Glance** puts the clock and the gap on top of the game.
+- When something is missing for timing, the right bar shows what to fix, with a button for it.
+- **Runs & records** has your runs, the leaderboard and a practice list of the corners where you lose most. **Notebook** keeps what every tested change did to the car.
 
 <p>
-<a href="docs/guide/img/en/20-drive.webp"><img src="media/readme/thumbs/20-drive.webp" width="32%" alt="drive"></a>
-<a href="docs/guide/img/en/22-leaderboard.webp"><img src="media/readme/thumbs/22-leaderboard.webp" width="32%" alt="leaderboard"></a>
-<a href="docs/guide/img/en/21-timing-settings.webp"><img src="media/readme/thumbs/21-timing-settings.webp" width="32%" alt="timing settings"></a>
+<a href="media/readme/timer-live.webp"><img src="media/readme/thumbs/timer-live.webp" width="32%" alt="Timer during a run"></a>
+<a href="docs/guide/img/en/24-runs.webp"><img src="media/readme/thumbs/24-runs.webp" width="32%" alt="Runs & records"></a>
+<a href="docs/guide/img/en/86-glance-timer.webp"><img src="media/readme/thumbs/86-glance-timer.webp" width="32%" alt="Glance on a run"></a>
 </p>
 
 ### Telemetry
 
-[![Telemetry](media/readme/telemetry.webp)](docs/guide/README.md)
+[![Telemetry](media/readme/telemetry.webp)](docs/guide/README.md#62-last-run)
 
-Every run is saved with its telemetry. The Analyse view shows where you gain and lose time corner by corner: braking point, apex speed, throttle and gear on the map, speed along the route, a practice list of the corners where you lose most, and a side-by-side comparison of two runs. The **race engineer** (◐) turns recurring car symptoms into one setup change, sorted by the seconds they cost.
+Every run is saved with its telemetry. **Last run** shows on the map where you gained and lost time, corner by corner, with charts of speed, gap, pedals, steering, gear and rpm. **All corners › Phases** splits the gap of each corner into Straight, Braking and Exit, against the median, a record, one of your runs or a ghost (◐). **Feels wrong? ◐** turns what the car does into one setup change to try, and your next runs tell whether it helped.
 
 <p>
-<a href="docs/guide/img/en/23-analyse.webp"><img src="media/readme/thumbs/23-analyse.webp" width="32%" alt="analyse"></a>
-<a href="docs/guide/img/en/25-analyse-zoom.webp"><img src="media/readme/thumbs/25-analyse-zoom.webp" width="32%" alt="analyse zoom"></a>
-<a href="docs/guide/img/en/29-run-comparison.webp"><img src="media/readme/thumbs/29-run-comparison.webp" width="32%" alt="run comparison"></a>
+<a href="docs/guide/img/en/22-last-run.webp"><img src="media/readme/thumbs/22-last-run.webp" width="32%" alt="Last run: where the time went"></a>
+<a href="docs/sharing/img/22c-phases.webp"><img src="media/readme/thumbs/22c-phases.webp" width="32%" alt="All corners: the phases of every corner"></a>
+<a href="docs/guide/img/en/23-feels-wrong.webp"><img src="media/readme/thumbs/23-feels-wrong.webp" width="32%" alt="Feels wrong?"></a>
 </p>
 
 ### Routes
 
-[![Routes](media/readme/routes.webp)](docs/guide/README.md)
+[![Routes](media/readme/routes.webp)](docs/guide/README.md#66-routes--ghosts)
 
-Seven routes included, an overview map of the whole road network with start and finish pins, and an editor for your own routes.
+Seven routes included, each on the map of the road network with its splits, and an editor for your own routes.
 
 ```text
 North Touge - Run
@@ -156,35 +161,37 @@ Fujiwara - Run
 └─  First half of North Touge, from the iconic Fujiwara shop to the top of the mountain.
 Touge Loop
 └─  Circuit-like mountain route with a fast-paced final section and tight hairpins with big elevation changes.
+Tofu Delivery Run
+└─  The uphill delivery: from the lighthouse by the sea to the village on the mountain.
 Sunset Speedway
 └─  Outside the touge realm, but a must for CarX racing.
 ```
 
 <p>
-<a href="docs/guide/img/en/53-route-map.webp"><img src="media/readme/thumbs/53-route-map.webp" width="32%" alt="route map"></a>
-<a href="docs/guide/img/en/27-routes.webp"><img src="media/readme/thumbs/27-routes.webp" width="32%" alt="routes"></a>
-<a href="docs/guide/img/en/28-route-editor.webp"><img src="media/readme/thumbs/28-route-editor.webp" width="32%" alt="route editor"></a>
+<a href="docs/guide/img/en/27-routes.webp"><img src="media/readme/thumbs/27-routes.webp" width="32%" alt="Routes & ghosts"></a>
+<a href="docs/guide/img/en/28-route-editor.webp"><img src="media/readme/thumbs/28-route-editor.webp" width="32%" alt="The route editor"></a>
+<a href="docs/sharing/img/610-ghost-race.webp"><img src="media/readme/thumbs/610-ghost-race.webp" width="32%" alt="A ghost on the route"></a>
 </p>
 
 ### Sharing
 
 [![Sharing](media/readme/sharing.webp)](https://aaturaty.github.io/project-touge/sharing/)
 
-Share tunes, presets, routes and runs as files (tunes also as a short share code; presets also from Setups › Presets). Drop a friend's file in `Shared\Inbox`, preview it and add it with one click. A shared run becomes a ghost you can race on the timer and compare against in Analyse. See the [sharing walkthrough](https://aaturaty.github.io/project-touge/sharing/).
+Share tunes, presets, routes and runs as files (tunes also as a short share code; presets also from Setups › Presets). Drop a friend's file in `Shared\Inbox`, preview it and add it with one click. A shared run becomes a ghost you can race on the timer and compare your run against on Last run. See the [sharing walkthrough](https://aaturaty.github.io/project-touge/sharing/).
 
 <p>
-<a href="docs/guide/img/en/602-share-dialog.webp"><img src="media/readme/thumbs/602-share-dialog.webp" width="32%" alt="share dialog"></a>
-<a href="docs/guide/img/en/606-inbox-list.webp"><img src="media/readme/thumbs/606-inbox-list.webp" width="32%" alt="inbox list"></a>
-<a href="docs/guide/img/en/611-compare-ghost.webp"><img src="media/readme/thumbs/611-compare-ghost.webp" width="32%" alt="compare ghost"></a>
+<a href="docs/sharing/img/602-share-dialog.webp"><img src="media/readme/thumbs/602-share-dialog.webp" width="32%" alt="Share a setup"></a>
+<a href="docs/sharing/img/606-inbox-list.webp"><img src="media/readme/thumbs/606-inbox-list.webp" width="32%" alt="Files waiting in the Inbox"></a>
+<a href="docs/sharing/img/611-compare-ghost.webp"><img src="media/readme/thumbs/611-compare-ghost.webp" width="32%" alt="Your run against a ghost"></a>
 </p>
 
 ## Tuning Bible
 
 [![Project Touge choriso's Tuning Bible](docs/tuning-guide/banner.png)](docs/tuning-guide/README.md)
 
-**[choriso's Tuning Bible](docs/tuning-guide/README.md)** is the long read behind the Tune tab: how CarX Street calculates the car and what each setting really does, from tires and springs to anti-roll bars, dampers, camber and toe, the differential and body dimensions, plus engine, gearing and a glossary. Every claim is marked: ● confirmed in game or in the game code, ◐ simulation, ○ real-car theory.
+**[choriso's Tuning Bible](docs/tuning-guide/README.md)** is the long read behind Tune: how CarX Street calculates the car and what each setting really does, from tires and springs to anti-roll bars, dampers, camber and toe, the differential and body dimensions, plus engine, gearing and a glossary. Every claim is marked: ● confirmed in game or in the game code, ◐ simulation, ○ real-car theory.
 
-Read it here, as a [PDF](docs/tuning-guide/Project-Touge-Tuning-Guide.pdf), or inside Touge on the Tune tab.
+Read it here, as a [PDF](docs/tuning-guide/Project-Touge-Tuning-Guide.pdf), or inside Touge on the Help page.
 
 ## Feedback
 

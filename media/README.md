@@ -36,11 +36,11 @@ Images for posts, profiles and link previews. Free to share when you talk about 
 
 ## 0.50 pictures (`v0.50/`)
 
-Free to share when you talk about Project Touge. The screenshots are from 0.50 with a made-up car, setup and runs; the photos are the ones from 0.40 and the first releases.
+Free to share when you talk about Project Touge. The screenshots are from 0.50 with a made-up car, setup and runs; the photos are a mix of new ones and the ones from 0.40 and the first releases.
 
 | Folder | What is in it |
 |---|---|
-| `v0.50/github/` | `readme-screenshot-strip.png` (1280×360): Build, Tune and Drive |
+| `v0.50/github/` | `readme-hero.jpg` (1280×320), `readme-screenshot-strip.png` (1280×360): Build, Tune and Drive |
 | `v0.50/banners/` | `banner-build-tune-drive.jpg` (1500×500): Driver, Car, Road |
 
 ## 0.40 media kit (`v0.40/`)

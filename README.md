@@ -1,6 +1,6 @@
 # Project Touge 峠
 
-<p><img src="media/v0.40/github/readme-hero.jpg" alt="Project Touge: One gutter away from being the fastest"></p>
+<p><img src="media/v0.50/github/readme-hero.jpg" alt="Project Touge: One gutter away from being the fastest"></p>
 
 **One gutter away from being the fastest.**
 

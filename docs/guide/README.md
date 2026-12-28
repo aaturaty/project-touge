@@ -177,7 +177,7 @@ Tune has one page for each part of the car: _Body & aero_, _Tires_, _Engine_, _G
 **Auto and Manual.** Gears & diff and Suspension & brakes can each be on _Auto ◐_ or _Manual_:
 
 - **Auto**: the model sets the section again when you change another part, such as the tires or the engine. _With this change ◐_ tells what moved with it.
-- **Manual**: your values stay. _With this change ◐_ only lists what would follow from the change, and _Use it_ takes a row.
+- **Manual**: your values stay. _With this change ◐_ only lists what would follow from the change, and _Use it_ takes a row. Its final drive comes from the calculated route time with your gears: torque curve, boost, parts, weight and tire size all count.
 
 In Gears & diff the switch is for the gears, not for the diff. In Suspension & brakes, Auto holds while the section has no values of your own. One value you set yourself, or a chassis preset, makes it Manual, and those values stay when you change another part. Press _Auto ◐_ to let the model set the section again; _Undo_ brings your values back.
 
@@ -226,9 +226,10 @@ In Gears & diff the switch is for the gears, not for the diff. In Suspension & b
 - **Gears**: a slider for the _Final drive_ and one for each gear, with the speed at the end of the gear.
 - **Details** adds the step to the next gear, the shift rpm, the _Optimum_ ◐ and handles on the chart. Drag a handle to make a gear shorter or longer, or choose the first and the last gear and move the range together.
 - If you know your real top speed on the route, type it in _Your top speed on this route_.
-- **Saved gears**: the disk icon next to the list (_Save gears_) keeps this set under a name, and the list brings it back.
+- **Gearing preset**: the disk icon next to the list (_Save gears_) keeps this set under a name, and the list brings it back.
+- _Fit gears ◐_ lets the model set every gear and the final drive once for this car on this route. The result stays as your own Manual gears, and one _Undo_ takes it back.
 - **Gearboxes for this car ◐** lists the gearboxes with their estimated acceleration and top speed.
-- **The diff** has lock on acceleration, lock on deceleration and preload when the part is adjustable. Preload changes the feel, not the lap time: stay inside the _feel window_ ◐, because above it the car understeers more in tight corners. If the page warns that the rear may get nervous when you lift off, raise the lock on deceleration first, then the preload.
+- **The diff** has lock on acceleration, lock on deceleration and preload when the part is adjustable. Preload changes the feel, not the lap time: stay inside the _feel window_ ◐ (point at the small mark next to the slider), because above it the car understeers more in tight corners. If the page warns that the rear may get nervous when you lift off, raise the lock on deceleration first, then the preload. _M◐_ at the end of a row brings back the model's value.
 
 ### 5.6 Suspension & brakes
 

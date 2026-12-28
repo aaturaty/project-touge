@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.51.1 beta (28 Dec 2026)
+
+**0.51.1 in short.** A small update: gearing presets work again, and Touge now works out gearing from your car's own power curve.
+
+◐ marks results from the model that are not yet confirmed by measured runs, and changes that were built and tested but not yet tried in the game.
+
+**Highlights**
+- **Gearing presets work again ◐:** choosing one of your saved gearings on Gears & diff now takes it into use.
+- **Better final drive suggestions ◐:** they now count the torque curve, boost, engine parts, weight and tire size.
+- **Fit gears in Tune ◐:** one press lets the model set every gear and the final drive for your car and route.
+
+**New**
+- **Fit gears in Tune ◐:** the button on Gears & diff runs the model's full gearing search once. The result stays as your own Manual gears, and one Undo takes it back.
+- **Back to the model value for the differential ◐:** every differential slider in Tune has an **M◐** button, like the Suspension rows.
+
+**Changed**
+- **Final drive in With this change ◐:** on Manual gearing, the suggestion after a tire, engine or boost change comes from the calculated route time. Before, it was a plain ratio of tire size and rev limit.
+- **Saved gears is now called Gearing preset.**
+- **Calmer differential card ◐:** the model's notes on the differential moved behind a small mark. Point at it to read them.
+
+**Fixed**
+- **Gearing preset went back to Auto ◐:** picking a preset from the list changed nothing. This was also broken in 0.50 and 0.51.0.
+- **Undo after a gearing change ◐:** choosing Auto or a preset now takes one Undo, not two.
+- **Stretched power chart ◐:** the chart on Engine no longer grows too tall when you make the window wider.
+- **Folder names in the user guide:** the guide now shows the folders of the 0.51 `Data` layout.
+
 ## 0.51.0 beta (28 Dec 2026)
 
 **0.51 in short.** Tune sliders that follow your hand again, a cleaner `Data` folder, stricter route-record checks, instant monitor readouts when you release a Tune slider, clearer Tune pages that use a wide window, and a one-click example car on a fresh start.

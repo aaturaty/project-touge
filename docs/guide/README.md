@@ -29,7 +29,7 @@ Project Touge is one program file, _Project Touge.exe_. The timer, auto splits, 
 
 1. Unzip the download into a folder of its own, anywhere except `Program Files` (for example on the Desktop or next to your games).
 2. Double-click _Project Touge.exe_. Touge opens in its own window; close the window to quit.
-3. On the first start Touge creates the `Data` folder next to the exe and adds the seven included routes to `Data\Routes`.
+3. On the first start Touge creates the `Data` folder next to the exe and adds the seven included routes to `Data\My Data\Routes`.
 
 Windows 10 or 11 with Microsoft Edge WebView2 is enough. If SmartScreen warns about an unknown publisher, choose _More info → Run anyway_.
 
@@ -50,7 +50,7 @@ Every page has the same three parts: the **page list on the left**, the **page i
 - **The right bar** holds the numbers of the page you are on (_Monitors_) and the main button, such as _Next_, _Set values_ or _Start game timer_. In a narrow window the bar moves under the page.
 - **Setup** at the top right shows the open setup and whether it is saved. Click it for Save, Save as, the list of changes, a new build, Share and import, Share as image, your latest setups and All setups. A dot on it means a change is still waiting to be written to the disk.
 - **?** opens Help, the _gear_ opens Settings and the _power_ button shuts Touge down after asking.
-- On a first start Touge is empty: _Build a car_ starts a new build and _Import tune_ brings in a tune you already have.
+- On a first start Touge is empty: _Build a car_ starts a new build and _Import tune_ brings in a tune you already have. _Try AE86 · C3 · North Touge v2 ◐_ opens an example car the model builds for you, straight in Tune. Nothing is saved until you save it.
 - Point at the name of a number, or click it, for a short description.
 
 Some marks appear everywhere and are worth learning first:
@@ -200,7 +200,7 @@ In Gears & diff the switch is for the gears, not for the diff. In Suspension & b
 
 ### 5.4 Engine
 
-![Engine: parts, sliders, the power curve and the engine list](img/en/14-engine.webp)
+![Engine: the power curve, parts, sliders and the engine list](img/en/14-engine.webp)
 
 - Pick the _Engine_ and the tier of each part: S Stock, St Street, Sp Sport, R Racing, E Elite, U Ultimate and P Prototype. A part that would take the car over the class says so.
 - **Part setup · engine** has the game's sliders: rev limiter, turbo pressure, peak rpm and torque at low, medium and high.
@@ -257,7 +257,7 @@ Overview is the list you follow with the game open next to Touge.
 
 1. The four pages follow the game's menus: _Car & engine_, _Transmission_, _Suspension_ and _Wheels & aero_. Each shows how many rows are still to set, and a _SET_ stamp when the whole page is in the game.
 2. **To set** lists only the values that are not in your game yet, so the list gets shorter as you go; _All_ shows every value. The columns are _Touge_, _In game_ and _Change_.
-3. **Set now** in the right bar shows one value at a time. Set it in the game and press _Mark as in game_, or _Space_, to go to the next one. _Mark section as in game_ marks a whole group, and _All set_ marks everything that is left. _Undo_ takes the last mark back.
+3. **Set now** in the right bar shows one value at a time. Set it in the game and press _Mark as in game_, or _Space_, to go to the next one. _Mark page as in game_ marks a whole page of the game (in _All_, _Mark section as in game_ marks one group), and _All set_ marks everything that is left. _Undo_ takes the last mark back.
 4. _−_ and _+_ change a value in the list, _Shift_ ten steps at a time. _Adjust_ takes you to its page.
 5. **Saving marks every setting as in game**, so you can also set the values first and press _Ctrl+S_. A value you change after that comes back to the list. The save at the end of Build does not mark anything, because a new build is not in your game yet.
 6. _Compare with the game_ in the right bar holds the readings: weight, power, front weight and CoG.
@@ -297,7 +297,7 @@ Drive has five pages: _Timer_, _Last run_, _Runs & records_, _Notebook_ and _Rou
 
 **Abort** stops the clock. You can press _Undo_ for a few seconds and the run carries on, or _Discard now_ to drop it. An aborted run with at least one split is kept in your runs, but never becomes a record.
 
-**At the finish** the bar shows the time and the gaps _To route record_ and _To median_. _See last run_ opens the analysis, _Drive again_ gets the timer ready, and _Discard run_ moves a test or a bad run to the trash. A finish that would mean an average over 250 km/h is not a record.
+**At the finish** the bar shows the time and the gaps _To route record_ and _To median_. _See last run_ opens the analysis, _Drive again_ gets the timer ready, and _Discard run_ moves a test or a bad run to the trash. Only a full, measured run can be a record: at least 90 % of the route length, with an average under 250 km/h.
 
 **Timing settings.** _Settings_ on Timer, or Settings › _Timing_, opens them:
 
@@ -308,7 +308,7 @@ Drive has five pages: _Timer_, _Last run_, _Runs & records_, _Notebook_ and _Rou
 - **Reading the game** takes effect the next time the reader starts:
    - **Game display**: which monitor CarX runs on.
    - **Minimap reading rate**: 15 Hz, or 30 Hz for finer data with more CPU use.
-   - **Save minimap images**: about 10 MB a run, kept for a day in `Data\Logs\Reader`.
+   - **Save minimap images**: about 10 MB a run, kept for a day in `Data\Logs\Reader`. Works only when _Reader diagnostics_ is on in Settings › Data & backups.
 - **Runs from elsewhere**: import an older timer file or LiveSplit splits, restore runs from the backup, or enter a time by hand.
 
 ### 6.2 Last run
@@ -358,7 +358,7 @@ Then keep the change, take another step the same way, undo it, or undo it and tr
 
 ![Runs & records](img/en/24-runs.webp)
 
-- **Runs** lists your runs on the route with the gap to the record and the setup. _Model ◐_ is the model's time for that build: use it to compare builds, it does not predict your time. The _…_ menu on a row has _Open in Last run_, _Share_ and _Delete_.
+- **Runs** lists your runs on the route with the gap to the record and the setup. _Model ◐_ is the model's time for that build: use it to compare builds, it does not predict your time. The _…_ menu on a row has _Open in Last run_, _Share_ and _Delete_. Runs marked _Not counted: too fast for the whole route_, _Not counted for record: no measured distance_ or _Not counted for record: shorter than the route_ stay listed with their times and splits, but cannot set a record.
 - **Leaderboard** shows the best run of each car and setup.
 - **Practice** lists the corners where your median run loses the most to your best, so you know what to work on.
 - **The right bar** chooses the route and the car, or _All cars_, and shows your record, median, the average of your last five runs, the theoretical best ◐ (the best time of every corner joined) and your progress.
@@ -399,7 +399,7 @@ Every setup change that Touge has compared on your runs is written to the car's 
 6. Turn on _Also in reverse_ if you want the opposite direction in the list too.
 7. _Save route_, or _Save and drive_ to start timing it right away.
 
-**Your first run on a new route.** Drive it from start to finish and press _F10_ yourself at each split. Auto splits learn the split points from that run and work by themselves from the next one on. Your own routes are saved in `Data\Routes`.
+**Your first run on a new route.** Drive it from start to finish and press _F10_ yourself at each split. Auto splits learn the split points from that run and work by themselves from the next one on. Your own routes are saved in `Data\My Data\Routes`.
 
 ### 6.7 Glance
 
@@ -439,7 +439,7 @@ The _gear_ opens Settings and _?_ or _F1_ opens Help. They are pages in the same
    - **Units**: km/h and kg, or mph and lb. Only the numbers shown change; charts and help texts stay metric.
    - **Background map**: Normal, Dim or Off.
    - **Start page**: Auto, Build, Tune or Drive.
-- **Data & backups**: _All setups_, _Export all setups_, the _Data folder_ and _Restore a copy_ (see [chapter 9](#9-your-data)). If you came from Touge 0.12 or older, _Old run files_ can be removed here; Touge no longer uses them.
+- **Data & backups**: _All setups_, _Export all setups_, the _Data folder_ and _Restore a copy_ (see [chapter 9](#9-your-data)). _Reader diagnostics_ saves the logs of the screen reader in `Data\Logs\Reader`. It is off at first; turn it on when a problem report needs them. If you came from Touge 0.12 or older, _Old run files_ can be removed here; Touge no longer uses them.
 - **Game physics** (experimental ◐, off at first): lets Touge test setup changes with the game's physics. The results show the difference to your current setup, not lap times. Set the drive assist and stabilization as in your game.
 - **Timing**: opens the Timing settings on Drive ([6.1](#61-timer)).
 - **About**: the version, _Check_ for a new one, _Tell me about new versions_, _Preview versions too_ for versions released a little earlier for testing, _What's new_, _Report a problem_ and the licenses.
@@ -536,7 +536,7 @@ Import the _route before the run_. A route you already have is recognised from i
 
 A run then shows which route it belongs to. If it says *not in your routes*, import the route file first.
 
-The run is saved as a ghost in `Data\Runs\Ghosts` and listed on the _Ghosts_ tab of the route in Drive › Routes & ghosts:
+The run is saved as a ghost in `Data\My Data\Runs\Ghosts` and listed on the _Ghosts_ tab of the route in Drive › Routes & ghosts:
 
 - **Race** makes it your opponent. From the next run on, Timer and Glance show how far ahead or behind the ghost you are. You can also choose it in _Race against_ on Timer. _Delete_ removes the ghost.
 - On _Last run_, pick the ghost in _Compared with_ to see where you gain and lose against it.
@@ -554,27 +554,32 @@ Project Touge\
 ├─ Shared\               files you saved for sharing, and diagnostics files
 │  └─ Inbox\             drop files you receive here
 └─ Data\                 everything Touge keeps for itself
+   ├─ README.txt         short guide to the folders
    ├─ settings.json      window, timer and reader settings
-   ├─ Tunes\             your setups, presets, notes and calibrations
-   │  ├─ History\        automatic backup, one copy per day for 14 days
-   │  └─ Notebook\       one car notebook per car
-   ├─ Routes\            the seven included routes and your own
-   ├─ Runs\              timed runs and their analysis, one folder per route
-   │  ├─ Ghosts\         ghosts you have added
-   │  └─ <route>\Deleted\  runs you deleted, kept 24 hours so you can restore them
+   ├─ layout.json        data layout version (3)
+   ├─ My Data\           everything you created (back this folder up)
+   │  ├─ Tunes\          your setups, presets, notes, calibrations and car notebooks
+   │  ├─ Routes\         the seven included routes, your own routes, and Images\
+   │  ├─ Runs\           timed runs, timing, reference data, and Ghosts\
+   │  └─ Media\          your share and header banner images
+   ├─ Backups\           automatic copies
+   │  ├─ Previous\       previous save of setups, runs, settings, timing and notebooks
+   │  ├─ Daily\          dated daily copies (14 newest per file)
+   │  ├─ Recovery\       copies made before a restore, and files Touge could not read
+   │  └─ Deleted\        copies of deleted runs, ghosts and calibrations (24 hours)
+   ├─ Cache\             files Touge can calculate again (safe to delete)
    ├─ Logs\              attach these when you report a problem
-   │  └─ Reader\         screen reader logs; minimap images only if turned on
-   ├─ Cache\             temporary files (normally empty)
+   │  └─ Reader\         screen reader files; run logs and images only with Reader diagnostics on
    └─ Legacy\            files from older versions that Touge no longer reads
                          (Settings › Data & backups › Old run files removes Legacy\Runs)
 ```
 
 - **Nothing outside the folder.** Touge writes only here. The one exception is Windows' WebView2, which keeps each install folder's own browser profile in `%LOCALAPPDATA%\fi.projecttouge.app\profiilit\<hash>` (no tunes or runs; starting a second install while one is already running stops with a message).
-- **Updating keeps everything.** Your tunes, runs, routes and settings stay in `Data`, and nothing is deleted.
+- **Updating keeps everything.** The first start of 0.51 moves the files in `Data` into the folders above ◐. Your tunes, runs, routes, images and settings stay. **Going back to 0.50 or older** needs a copy of `Data` made before the update: older versions cannot read the new folders.
 - **Earlier versions are only read.** On first start Touge looks for an earlier Project Touge next to it and on your Desktop, Downloads and Documents and copies your data from it. The old folder stays as it was.
 - **The game is not touched.** Touge never writes to the game or its folder. Game physics needs no file from the game.
 
-**Restore a backup.** Touge keeps the previous save of your setups, run times and app data, and one copy per day in `History`. _Settings › Data & backups › Restore a copy_ lists them, newest first, under _Setups_, _Runs_, _Settings_ and _Timer_. _Restore_ first keeps the current file as a copy (`… .before-restore-<time>.json`), so nothing is lost and you can go back. A file Touge could not read is kept as a `.broken` copy and shown on the same page.
+**Restore a backup.** Touge keeps the previous save in `Backups\Previous` and dated daily copies (14 newest per file) in `Backups\Daily`. _Settings › Data & backups › Restore a copy_ lists them, newest first, under _Setups_, _Runs_, _Settings_ and _Timer_. _Restore_ first keeps the current file in `Backups\Recovery` (`… .before-restore-<time>.json`), so nothing is lost and you can go back. A file Touge could not read is kept as a `.broken` copy in `Backups\Recovery` and shown on the same page.
 
 **Not saved to file yet.** While a change is waiting to be written to the Data folder, the Setup button shows a small dot. If a save fails, the words _Not saved to file yet_ appear left of the button: the change is kept, Touge tries again, and pressing them opens Settings › Data & backups.
 
@@ -588,7 +593,7 @@ Project Touge\
 - **Timing does not start**: open Drive › Timer and look at the right bar. It shows what is missing and has a button for it.
 - **A value does not match the game**: check for ◐ first. Click _Weight_, _Power_, _Front_ or _CoG_ in the right bar of Tune and type the game's own reading, and report the difference with _Report a problem_.
 - **Gears or chassis look wrong after a part change**: look whether Tune › Gears & diff or Suspension & brakes is on _Manual_. On Manual your values stay when a part changes; press _Auto ◐_ to let the model set them for the parts you have now.
-- **Lost a setup**: look in _Setups → Trash_, or restore from the dated copies in `Data\Tunes\History`.
+- **Lost a setup**: look in _Setups → Trash_, or restore from the dated copies in `Data\Backups\Daily`.
 
 Found a bug or a value that is off in game? Use _Settings › About › Report a problem_: it saves a diagnostics file to `Shared` and opens a GitHub [issue](https://github.com/aaturaty/project-touge/issues) with your version filled in. Say what you did and attach the file.
 

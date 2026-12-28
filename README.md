@@ -33,6 +33,7 @@ You can also copy the new `Project Touge.exe` over the old one.
 ## Highlights
 
 - **Three pages (◐):** Build, Tune and Drive, each with a page list on the left and the numbers of the open page on the right.
+- **Example car (◐):** no setup yet? Open a model-built C3 AE86 on North Touge v2 from the start page and look around. Nothing is saved until you save it.
 - **Build wizard (◐):** one six-step wizard for a new car: Car & class, Body & aero, Tires, Engine, Gears & diff and Ready. Start from the stock car, the tune you have open, or an import of the build you already have. **Model does the rest** fills only the parts you have not chosen, and your open tune waits while you build.
 - **Car character model (130 cars, ◐):** move a setting in Tune › Suspension & brakes and the right bar and the pictures show what it does to the car: balance, entry rotation, load on each tire and how much travel is left to the bump stop. On **Auto** the model sets the chassis for your parts; one value of your own makes it **Manual**, and your values stay.
 - **Set now:** Tune › Overview lists Touge's value, the game's value and the change, and takes you through the open values one at a time, in the game's own names and units.
@@ -54,25 +55,30 @@ Project Touge\
 ├─ Shared\               files you saved for sharing, and diagnostics files
 │  └─ Inbox\             drop files you receive here
 └─ Data\                 everything Touge keeps for itself
+   ├─ README.txt         short guide to the folders
    ├─ settings.json      window, timer and reader settings
-   ├─ Tunes\             your setups, presets, notes and calibrations
-   │  ├─ History\        automatic backup, one copy per day for 14 days
-   │  └─ Notebook\       one car notebook per car
-   ├─ Routes\            the seven included routes and your own
-   ├─ Runs\              timed runs and their analysis, one folder per route
-   │  ├─ Ghosts\         ghosts you have added
-   │  └─ <route>\Deleted\  runs you deleted, kept 24 hours so you can restore them
+   ├─ layout.json        data layout version (3)
+   ├─ My Data\           everything you created (back this folder up)
+   │  ├─ Tunes\          your setups, presets, notes, calibrations and car notebooks
+   │  ├─ Routes\         the seven included routes, your own routes, and Images\
+   │  ├─ Runs\           timed runs, timing, reference data, and Ghosts\
+   │  └─ Media\          your share and header banner images
+   ├─ Backups\           automatic copies
+   │  ├─ Previous\       previous save of setups, runs, settings, timing and notebooks
+   │  ├─ Daily\          dated daily copies (14 newest per file)
+   │  ├─ Recovery\       copies made before a restore, and files Touge could not read
+   │  └─ Deleted\        copies of deleted runs, ghosts and calibrations (24 hours)
+   ├─ Cache\             files Touge can calculate again (safe to delete)
    ├─ Logs\              attach these when you report a problem
-   │  └─ Reader\         screen reader logs; minimap images only if turned on
-   ├─ Cache\             temporary files (normally empty)
+   │  └─ Reader\         screen reader files; run logs and images only with Reader diagnostics on
    └─ Legacy\            files from older versions that Touge no longer reads
 ```
 
-- **Nothing outside the folder.** Touge writes only here. The one exception is Windows' WebView2, which keeps a browser profile for each Touge folder in `%LOCALAPPDATA%\fi.projecttouge.app\profiilit`. Your tunes and runs are in `Data`, not there.
-- **Updating keeps everything.** Your tunes, runs, routes and settings stay in `Data`, and nothing is deleted.
+- **Nothing outside the folder.** Touge writes only here. The one exception is Windows' WebView2, which keeps a browser profile for each Touge folder in `%LOCALAPPDATA%\fi.projecttouge.app\profiilit`. Your tunes and runs are in `Data\My Data`, not there.
+- **Updating keeps everything.** The first start of 0.51 moves the files in `Data` into the folders above (◐). Your tunes, runs, routes and settings stay. **Going back to 0.50 or older** needs a copy of `Data` made before the update: older versions cannot read the new folders.
 - **Earlier versions are only read.** On first start Touge looks for an earlier Project Touge next to it and on your Desktop, Downloads and Documents and copies your data from it. The old folder stays as it was.
 - **The game is not touched.** Touge never writes to the game or its folder.
-- **Move, back up, remove.** Copy the folder to move or back it up. Delete it to uninstall, and `%LOCALAPPDATA%\fi.projecttouge.app` if you want the browser profile gone too.
+- **Move, back up, remove.** Copy the folder to move it. To back up what you made, copy `Data\My Data`. Delete it to uninstall, and `%LOCALAPPDATA%\fi.projecttouge.app` if you want the browser profile gone too.
 
 ## User guide
 
@@ -124,6 +130,7 @@ A timer with automatic splits, and your runs and records per route. Speed, gear 
 - Open **Drive**, pick the setup, the route and what to race against, and press **F9** at the start. Touge finds the speedometer, gear display and minimap by itself on the first run.
 - **On a second monitor**, Timer follows the car: clock, gap to the run you race against, splits, and your place on the map. With one monitor, **Glance** puts the clock and the gap on top of the game.
 - When something is missing for timing, the right bar shows what to fix, with a button for it.
+- Only a full, measured run counts as a record: at least 90 % of the route and under 250 km/h on average (◐).
 - **Runs & records** has your runs, the leaderboard and a practice list of the corners where you lose most. **Notebook** keeps what every tested change did to the car.
 
 <p>

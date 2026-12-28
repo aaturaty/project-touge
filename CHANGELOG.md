@@ -1,5 +1,48 @@
 # Changelog
 
+## 0.51.0 beta (28 Dec 2026)
+
+**0.51 in short.** Tune sliders that follow your hand again, a cleaner `Data` folder, stricter route-record checks, instant monitor readouts when you release a Tune slider, clearer Tune pages that use a wide window, and a one-click example car on a fresh start.
+
+◐ marks results from the model or the game's physics run outside the game that are not yet confirmed by measured runs, and changes that were built and tested but not yet tried in the game.
+
+**Highlights**
+- **Tune sliders follow the first drag ◐:** a press on a Suspension or Gears & diff slider is no longer lost while the previous change is still being calculated.
+- **Cleaner `Data` folder ◐:** `Data` is now organised into `My Data`, `Backups`, `Cache` and `Logs` with a `Data\README.txt` guide inside. Existing folders move over once at start-up with lock checks, and route pictures and banners move out of browser storage onto disk.
+- **Fairer route records ◐:** only full, measured runs (at least 90 % of the route length and under 250 km/h average) count as records across the timer, Glance, Last run and Runs & records.
+- **Faster Tune feedback ◐:** releasing a slider in Tune updates weight, power, front balance, top speed, acceleration and lateral G in the right bar right away, before the full calculation finishes.
+- **Clearer Tune pages ◐:** each page has one large title, its chart or picture stands out, and one big number shows what the page is about. Engine now starts with the power curve.
+- **Made for wide screens ◐:** in a wide window, Engine, Body & aero and Gears & diff show the controls on the left and a tall chart on the right.
+- **Try an example car on first start ◐:** when you open Touge with no saved setups yet, you can open a ready-made C3 AE86 example on North Touge v2 in one click without saving anything to disk.
+
+**New**
+- **One-click example car ◐:** on a brand-new start (zero saved setups), **Try an example** opens a model-built C3 AE86 on North Touge v2 straight in Tune so you can explore the charts and monitors first. Nothing is saved until you press Save.
+- **Reader diagnostics toggle ◐:** under **Settings › Data & backups**, **Reader diagnostics** is now off by default so Touge does not fill `Data\Logs\Reader\` with session captures unless you turn it on.
+
+**Changed**
+- **`Data` folder layout ◐:** your own files now live in `Data\My Data\` (`Tunes`, `Routes`, `Runs`, `Media`), automatic copies in `Data\Backups\` (`Previous`, `Daily`, `Recovery`, `Deleted`), rebuildable run analysis in `Data\Cache\`, and logs in `Data\Logs\`. Old backups and logs prune automatically without touching your runs or setups.
+- **Banners and route pictures on disk ◐:** custom share banners, header banners and route start/finish pictures move out of browser storage into `Data\My Data\Media\` and `Data\My Data\Routes\Images\` automatically on start-up, freeing browser storage space while still reading older shared route files with embedded images.
+- **Stricter route records ◐:** runs without a measured distance or shorter than 90 % of the route length stay in your run list marked *Not counted* instead of claiming a record in the timer, finish card, Glance or analysis report.
+- **Instant slider-release monitors ◐:** releasing a slider in Tune refreshes the right bar immediately without touching any value you read from the game (`✓`), then settles to the full calculation once it completes.
+- **Easier sliders ◐:** every slider shows a change the same way in yellow, engine sliders have a row each with full names, and numbers and handles move smoothly to a new value.
+- **One look for lists ◐:** the drop-down lists in Drive and the Setups filters now match the rest of Touge and work from the keyboard.
+- **Clearer empty states ◐:** Runs & records and Notebook explain what to do next when a car or route has no runs yet.
+- **Tuning Bible preload note:** updated the preload description to match the current guide.
+
+**Fixed**
+- **Sliders that did not move ◐:** pressing a slider on Suspension or Gears & diff during a calculation did nothing until you let go and pressed again. The drag now starts at once and the value is calculated next.
+- **Braking Force and front differential ◐:** Braking Force can be dragged straight away, and so can the front differential of all-wheel-drive cars. Before, only − and + worked.
+- **Differential slider scale ◐:** the Accel and Decel handles no longer jump when you start or end a drag.
+- **Timer poll overhead ◐:** the route record before a run is cached instead of recalculated on every timer poll, reducing background work while driving.
+- **Background analysis during runs ◐:** rebuilding missing analysis caches is deferred while a run is being timed so it does not compete with the game.
+- **Corner gaps (`Last run`) ◐:** comparing against a run or ghost handles missing or mismatched corners, route switches and aborted runs cleanly, and reports why a comparison is unavailable.
+- **Stretched gear chart ◐:** the chart on Gears & diff no longer looks too tall when you first open the page.
+- **Gearing monitor top speed ◐:** removed a stale top-speed readout that could linger in the right bar.
+- **Backup picker direction names ◐:** reverse-direction routes now keep their direction label in **Restore a copy**.
+- **Run trash and locked files ◐:** deleting a run while analysis is running no longer marks it rejected if you restore it later, and a temporarily locked purge index no longer re-shows permanently deleted runs.
+- **English error messages ◐:** replaced a remaining Finnish error string in the English view.
+- **Ready-to-run build checks ◐:** clearer feedback when a route or file is still loading.
+
 ## 0.50.0 beta (27 Dec 2026)
 
 **0.50 in short.** Touge has a new layout. The three pages are now Build, Tune and Drive, with a page list on the left and the numbers of the open page on the right. Build is one wizard for a new car, Drive takes you from the clock to the next change to try, and the small Glance window is redrawn to match.

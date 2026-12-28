@@ -73,21 +73,27 @@
 ├─ <b>Shared\</b>               <i>files you saved for sharing, and diagnostics files</i>
 │  └─ Inbox\             <i>drop files you receive here</i>
 └─ <b>Data\</b>                 <i>everything Touge keeps for itself</i>
+   ├─ README.txt         <i>short guide to the folders</i>
    ├─ settings.json      <i>window, timer and reader settings</i>
-   ├─ <b>Tunes\</b>             <i>your setups, presets, notes and calibrations</i>
-   │  ├─ History\        <i>automatic backup, one copy per day for 14 days</i>
-   │  └─ Notebook\       <i>one car notebook per car</i>
-   ├─ <b>Routes\</b>            <i>the seven included routes and your own</i>
-   ├─ <b>Runs\</b>              <i>timed runs and their analysis, one folder per route</i>
-   │  ├─ Ghosts\         <i>ghosts you have added</i>
-   │  └─ &lt;route&gt;\Deleted\ <i>runs you deleted, kept 24 hours so you can restore them</i>
+   ├─ layout.json        <i>data layout version (3)</i>
+   ├─ <b>My Data\</b>           <i>everything you created (back this folder up)</i>
+   │  ├─ Tunes\          <i>your setups, presets, notes, calibrations and car notebooks</i>
+   │  ├─ Routes\         <i>the seven included routes, your own routes, and Images\</i>
+   │  ├─ Runs\           <i>timed runs, timing, reference data, and Ghosts\</i>
+   │  └─ Media\          <i>your share and header banner images</i>
+   ├─ <b>Backups\</b>           <i>automatic copies</i>
+   │  ├─ Previous\       <i>previous save of setups, runs, settings, timing and notebooks</i>
+   │  ├─ Daily\          <i>dated daily copies (14 newest per file)</i>
+   │  ├─ Recovery\       <i>copies made before a restore, and files Touge could not read</i>
+   │  └─ Deleted\        <i>copies of deleted runs, ghosts and calibrations (24 hours)</i>
+   ├─ Cache\             <i>files Touge can calculate again (safe to delete)</i>
    ├─ <b>Logs\</b>              <i>attach these when you report a problem</i>
-   ├─ Cache\             <i>temporary files (normally empty)</i>
+   │  └─ Reader\         <i>screen reader files; run logs and images only with Reader diagnostics on</i>
    └─ Legacy\            <i>files from older versions that Touge no longer reads</i></pre>
   <div class="rules">
-    <div class="rule"><b>Nothing outside the folder</b><span>Touge writes only here. The one exception is Windows' WebView2, which keeps a browser profile for each Touge folder in <code>%LOCALAPPDATA%\fi.projecttouge.app\profiilit</code>. Your tunes and runs are in <code>Data</code>, not there.</span></div>
+    <div class="rule"><b>Nothing outside the folder</b><span>Touge writes only here. The one exception is Windows' WebView2, which keeps a browser profile for each Touge folder in <code>%LOCALAPPDATA%\fi.projecttouge.app\profiilit</code>. Your tunes and runs are in <code>Data\My Data</code>, not there.</span></div>
     <div class="rule"><b>Earlier versions are only read</b><span>On first start Touge looks for an earlier Project Touge next to it and on your Desktop, Downloads and Documents and copies your data from it. The old folder stays as it was.</span></div>
     <div class="rule"><b>The game is not touched</b><span>Touge never writes to the game or its folder. Times and telemetry are read from the screen.</span></div>
-    <div class="rule"><b>Move, back up, remove</b><span>Copy the folder to move or back it up. Delete it to uninstall, and <code>%LOCALAPPDATA%\fi.projecttouge.app</code> if you want the browser profile gone too.</span></div>
+    <div class="rule"><b>Move, back up, remove</b><span>Copy the folder to move it. To back up what you made, copy <code>Data\My Data</code>. Going back to 0.50 or older needs a copy of <code>Data</code> made before the update. Delete it to uninstall, and <code>%LOCALAPPDATA%\fi.projecttouge.app</code> if you want the browser profile gone too.</span></div>
   </div>
 </section>

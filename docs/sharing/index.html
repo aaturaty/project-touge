@@ -141,7 +141,7 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
     <div class="brand"><span class="kanji" aria-hidden="true">峠</span><div><small>choriso's</small><b>Project Touge</b></div></div>
     <h1>Share your <em>tune</em>, your <em>route</em> and your <em>run</em></h1>
     <p class="lead">Touge saves what you made as a small file. You send the file however you like, your friend opens it in their own Touge, and a shared run becomes a ghost they can race.</p>
-    <span class="stamp">v0.50.0 BETA</span>
+    <span class="stamp">v0.51.0 BETA</span>
 
     <div class="flow" aria-label="How a shared file travels">
       <div class="stop"><h3>You</h3><p><b>Save</b> a tune, preset, route or run. It lands in the <code>Shared</code> folder.</p></div>
@@ -248,7 +248,7 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
         <ol>
           <li>Preview the <span class="ui">route</span> file and click <kbd>Add and show</kbd>. A route you already have is recognised, even under another name, and is not added twice.</li>
           <li>Preview the <span class="ui">run</span>. Its <span class="ui">Route</span> line should say <i>in your routes</i>. If it says <i>not in your routes</i>, import the route first.</li>
-          <li>Click <kbd>Add and show</kbd>. The ghost is saved in <code>Data\Runs\Ghosts</code> and listed on the <span class="ui">Ghosts</span> tab of the route.</li>
+          <li>Click <kbd>Add and show</kbd>. The ghost is saved in <code>Data\My Data\Runs\Ghosts</code> and listed on the <span class="ui">Ghosts</span> tab of the route.</li>
         </ol>
       </div>
       <figure><span class="shot m"><img src="img/609-run-preview.webp" alt="Preview of a shared run: its route, time, car and who shared it" width="640" height="554" loading="lazy"></span><figcaption>Preview of a run</figcaption></figure>
@@ -279,9 +279,10 @@ footer{border-top:1px solid var(--viiva);margin-top:56px;padding-block:22px 40px
 │     ├─ Imported\       <i>added files move here</i>
 │     └─ Ignored\        <i>ignored files move here</i>
 └─ <b>Data\</b>                <i>everything Touge keeps for itself</i>
-   ├─ <b>Runs\Ghosts\</b>      <i>ghosts you have added</i>
-   ├─ Routes\           <i>your routes, imported ones included</i>
-   └─ Tunes\            <i>your setups and presets</i></pre>
+   └─ <b>My Data\</b>          <i>everything you created</i>
+      ├─ <b>Runs\Ghosts\</b>   <i>ghosts you have added</i>
+      ├─ Routes\        <i>your routes, imported ones included</i>
+      └─ Tunes\         <i>your setups and presets</i></pre>
 
     <div class="rules">
       <div class="rule"><b>Ghost times are unverified</b><span>A shared time cannot be verified, so it never counts as your record.</span></div>
